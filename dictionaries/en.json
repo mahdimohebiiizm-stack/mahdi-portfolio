@@ -9,6 +9,7 @@
     "liveDemo": "Live Demo",
     "downloadRelease": "Download Release",
     "sourceCode": "Source Code",
+    "privateSource": "Private Source · Under Academic Review",
     "viewDetails": "Details"
   },
   "hero": {
@@ -111,6 +112,9 @@
     "viewDetails": "View Details",
     "productionBadge": "Production Live",
     "publicRepoBadge": "Public Repo",
+    "privateSourceBadge": "Private Source · Under Academic Review",
+    "previewUi": "Inspect UI Preview",
+    "closePreview": "Close preview",
     "items": [
       {
         "id": "elevator-ecosystem",
@@ -162,6 +166,35 @@
           "Optimized relational database schema ensuring instant query execution and zero frame drops."
         ],
         "techStack": ["Flutter", "Dart", "BLoC Pattern", "SQLite", "UI/UX"]
+      },
+      {
+        "id": "edgenet-platform",
+        "title": "EdgeNet — Edge Network Access Control & Multi-WAN Management Platform",
+        "role": "Lead Systems Architect & Full-Stack Engineer",
+        "organization": "Edge Networking Platform",
+        "githubUrl": null,
+        "link": null,
+        "liveUrl": null,
+        "demo": null,
+        "releaseUrl": null,
+        "isPrivate": true,
+        "statusBadge": "Production System · Private Source (Under Academic Review)",
+        "privateSourceLabel": "Private Source · Under Academic Review",
+        "previewImage": "/images/projects/edgenet/admin-overview.png",
+        "previewAlt": "EdgeNet sanitized administration dashboard overview showing multi-WAN link health, port telemetry, and system metrics",
+        "description": [
+          "A self-contained network management and access-control platform built with Go and React/TypeScript for resource-constrained edge routers, delivering captive-portal authentication, multi-WAN and VPN orchestration, real-time telemetry, RBAC with 2FA, and an offline-first RTL/LTR interface."
+        ],
+        "techStack": [
+          "Go",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "SQLite",
+          "REST & SSE",
+          "WireGuard",
+          "PWA (RTL/LTR)"
+        ]
       }
     ]
   },

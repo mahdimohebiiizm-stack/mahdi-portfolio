@@ -9,6 +9,7 @@
     "liveDemo": "معاينة حية",
     "downloadRelease": "تحميل الإصدار",
     "sourceCode": "الكود المصدري",
+    "privateSource": "كود مصدري خاص · قيد المراجعة الأكاديمية",
     "viewDetails": "التفاصيل"
   },
   "hero": {
@@ -111,6 +112,9 @@
     "viewDetails": "عرض التفاصيل",
     "productionBadge": "نسخة الإنتاج",
     "publicRepoBadge": "مستودع عام",
+    "privateSourceBadge": "كود مصدري خاص · قيد المراجعة الأكاديمية",
+    "previewUi": "تكبير معاينة الواجهة",
+    "closePreview": "إغلاق المعاينة",
     "items": [
       {
         "id": "elevator-ecosystem",
@@ -162,6 +166,35 @@
           "هيكلة قواعد بيانات علائقية محسنة تضمن سرعة استرجاع فورية للبيانات وأداء سلس بنسبة 60 إطاراً في الثانية."
         ],
         "techStack": ["Flutter", "Dart", "BLoC Pattern", "SQLite", "UI/UX"]
+      },
+      {
+        "id": "edgenet-platform",
+        "title": "EdgeNet — منصة متكاملة للتحكم بالوصول وإدارة شبكات Multi-WAN الطرفية",
+        "role": "مهندس معماري رئيسي ومطور متكامل (Full-Stack)",
+        "organization": "منصة إدارة الشبكات الطرفية",
+        "githubUrl": null,
+        "link": null,
+        "liveUrl": null,
+        "demo": null,
+        "releaseUrl": null,
+        "isPrivate": true,
+        "statusBadge": "نظام إنتاجي · كود مصدري خاص (قيد المراجعة الأكاديمية)",
+        "privateSourceLabel": "كود مصدري خاص · قيد المراجعة الأكاديمية",
+        "previewImage": "/images/projects/edgenet/admin-overview.png",
+        "previewAlt": "لقطة من لوحة تحكم EdgeNet تعرض حالة روابط Multi-WAN والمنافذ والقياس عن بعد في الوقت الفعلي",
+        "description": [
+          "منصة مستقلة لإدارة الشبكات والتحكم بالوصول مطورة بلغة Go وReact/TypeScript لموجهات الحافة محدودة الموارد؛ توفر بوابة مصادقة وإدارة حصص، وتنسيق Multi-WAN وVPN، ولوحات مراقبة فورية، وصلاحيات RBAC مع 2FA، وواجهة مستخدم تدعم العمل دون اتصال وRTL/LTR."
+        ],
+        "techStack": [
+          "Go",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "SQLite",
+          "REST & SSE",
+          "WireGuard",
+          "PWA (RTL/LTR)"
+        ]
       }
     ]
   },

@@ -9,6 +9,7 @@
     "liveDemo": "Демо онлайн",
     "downloadRelease": "Скачать релиз",
     "sourceCode": "Исходный код",
+    "privateSource": "Закрытый исходный код · На академическом рецензировании",
     "viewDetails": "Детали"
   },
   "hero": {
@@ -111,6 +112,9 @@
     "viewDetails": "Подробнее",
     "productionBadge": "Продакшن",
     "publicRepoBadge": "Открытый репозиторий",
+    "privateSourceBadge": "Закрытый исходный код · На академическом рецензировании",
+    "previewUi": "Открыть превью интерфейса",
+    "closePreview": "Закрыть превью",
     "items": [
       {
         "id": "elevator-ecosystem",
@@ -162,6 +166,35 @@
           "Оптимизированная схема реляционной базы данных для мгновенного выполнения запросов без просадки частоты кадров."
         ],
         "techStack": ["Flutter", "Dart", "BLoC Pattern", "SQLite", "UI/UX"]
+      },
+      {
+        "id": "edgenet-platform",
+        "title": "EdgeNet — Платформа контроля доступа и управления Multi-WAN на периферии сети",
+        "role": "Ведущий системный архитектор и Full-Stack инженер",
+        "organization": "Платформа управления периферийной сетью",
+        "githubUrl": null,
+        "link": null,
+        "liveUrl": null,
+        "demo": null,
+        "releaseUrl": null,
+        "isPrivate": true,
+        "statusBadge": "Продакшн-система · Закрытый исходный код (на академическом рецензировании)",
+        "privateSourceLabel": "Закрытый исходный код · На академическом рецензировании",
+        "previewImage": "/images/projects/edgenet/admin-overview.png",
+        "previewAlt": "Обзорная панель администрирования EdgeNet со статусом каналов Multi-WAN, портов и телеметрией в реальном времени",
+        "description": [
+          "Автономная платформа управления сетью и контроля доступа на Go и React/TypeScript для периферийных маршрутизаторов с ограниченными ресурсами: captive-портал аутентификации, оркестрация Multi-WAN и VPN, телеметрия в реальном времени, RBAC с 2FA и offline-first интерфейс с поддержкой RTL/LTR."
+        ],
+        "techStack": [
+          "Go",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "SQLite",
+          "REST & SSE",
+          "WireGuard",
+          "PWA (RTL/LTR)"
+        ]
       }
     ]
   },

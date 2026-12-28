@@ -30,11 +30,16 @@ export interface ProjectItem {
   title: string;
   role: string;
   organization: string;
-  githubUrl?: string;
-  link?: string;
+  githubUrl?: string | null;
+  link?: string | null;
   liveUrl?: string | null;
   demo?: string | null;
   releaseUrl?: string | null;
+  isPrivate?: boolean;
+  statusBadge?: string;
+  privateSourceLabel?: string;
+  previewImage?: string;
+  previewAlt?: string;
   description: string[];
   techStack: string[];
 }
@@ -46,6 +51,9 @@ export type ProjectsDict = Omit<Dictionary["projects"], "items"> & {
   viewDetails?: string;
   productionBadge?: string;
   publicRepoBadge?: string;
+  privateSourceBadge?: string;
+  previewUi?: string;
+  closePreview?: string;
   items: ProjectItem[];
 };
 

@@ -19,3 +19,12 @@ html {
   overflow-x: hidden;
   max-width: 100vw;
 }
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}

@@ -9,6 +9,7 @@
     "liveDemo": "在线演示",
     "downloadRelease": "下载版本",
     "sourceCode": "源代码",
+    "privateSource": "私有源码 · 学术评审中",
     "viewDetails": "详情"
   },
   "hero": {
@@ -111,6 +112,9 @@
     "viewDetails": "查看详情",
     "productionBadge": "生产级上线",
     "publicRepoBadge": "开源仓库",
+    "privateSourceBadge": "私有源码 · 学术评审中",
+    "previewUi": "放大预览界面",
+    "closePreview": "关闭预览",
     "items": [
       {
         "id": "elevator-ecosystem",
@@ -162,6 +166,35 @@
           "深度优化的关系型数据结构设计，保障瞬时查询响应与极致的 60fps 零掉帧丝滑体验。"
         ],
         "techStack": ["Flutter", "Dart", "BLoC Pattern", "SQLite", "UI/UX"]
+      },
+      {
+        "id": "edgenet-platform",
+        "title": "EdgeNet — 边缘网络访问控制与 Multi-WAN 统一管理平台",
+        "role": "首席系统架构师与全栈工程师",
+        "organization": "边缘网络管理平台",
+        "githubUrl": null,
+        "link": null,
+        "liveUrl": null,
+        "demo": null,
+        "releaseUrl": null,
+        "isPrivate": true,
+        "statusBadge": "生产系统 · 私有源码（学术评审中）",
+        "privateSourceLabel": "私有源码 · 学术评审中",
+        "previewImage": "/images/projects/edgenet/admin-overview.png",
+        "previewAlt": "EdgeNet 管理控制台概览界面，展示 Multi-WAN 链路健康度、端口状态与实时遥测数据",
+        "description": [
+          "基于 Go 与 React/TypeScript 为资源受限边缘路由器打造的独立网络管理与访问控制平台，集成了强制门户认证、Multi-WAN 与 VPN 编排、实时遥测监控、支持 2FA 的 RBAC 权限体系，以及离线优先的 RTL/LTR 交互界面。"
+        ],
+        "techStack": [
+          "Go",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "SQLite",
+          "REST & SSE",
+          "WireGuard",
+          "PWA (RTL/LTR)"
+        ]
       }
     ]
   },

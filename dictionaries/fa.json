@@ -9,6 +9,7 @@
     "liveDemo": "پیش‌نمایش زنده",
     "downloadRelease": "دانلود نسخه",
     "sourceCode": "سورس کد",
+    "privateSource": "کد منبع خصوصی · در دست داوری علمی",
     "viewDetails": "جزییات"
   },
   "hero": {
@@ -111,6 +112,9 @@
     "viewDetails": "مشاهده جزییات",
     "productionBadge": "نسخه پروداکشن",
     "publicRepoBadge": "مخزن عمومی",
+    "privateSourceBadge": "کد منبع خصوصی · در دست داوری علمی",
+    "previewUi": "بزرگ‌نمایی پیش‌نمایش رابط کاربری",
+    "closePreview": "بستن پیش‌نمایش",
     "items": [
       {
         "id": "elevator-ecosystem",
@@ -162,6 +166,35 @@
           "مدل‌سازی بهینه داده‌های رابطه‌ای برای اجرای آنی کوئری‌ها بدون افت فریم (Zero Frame Drops)."
         ],
         "techStack": ["Flutter", "Dart", "BLoC Pattern", "SQLite", "UI/UX"]
+      },
+      {
+        "id": "edgenet-platform",
+        "title": "EdgeNet — سامانه یکپارچه مدیریت شبکه، کنترل دسترسی و ارکستراسیون چند-WAN",
+        "role": "معمار ارشد سیستم‌ها و توسعه‌دهنده فول‌استک",
+        "organization": "پلتفرم مدیریت شبکه لبه",
+        "githubUrl": null,
+        "link": null,
+        "liveUrl": null,
+        "demo": null,
+        "releaseUrl": null,
+        "isPrivate": true,
+        "statusBadge": "سامانه عملیاتی · کد منبع خصوصی (در دست داوری علمی)",
+        "privateSourceLabel": "کد منبع خصوصی · در دست داوری علمی",
+        "previewImage": "/images/projects/edgenet/admin-overview.png",
+        "previewAlt": "نمای کلی داشبورد مدیریت EdgeNet شامل وضعیت سلامت لینک‌های چند-WAN، پورت‌های شبکه و تله‌متری لحظه‌ای",
+        "description": [
+          "سامانه یکپارچه مدیریت شبکه و کنترل دسترسی تحت وب با Go و React/TypeScript برای تجهیزات لبه شبکه با منابع محدود؛ شامل پورتال احراز هویت و مدیریت سهمیه، ارکستراسیون چند-WAN و VPN، داشبوردهای پایش لحظه‌ای، RBAC همراه با 2FA و رابط کاربری آفلاین RTL/LTR."
+        ],
+        "techStack": [
+          "Go",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "SQLite",
+          "REST & SSE",
+          "WireGuard",
+          "PWA (RTL/LTR)"
+        ]
       }
     ]
   },
