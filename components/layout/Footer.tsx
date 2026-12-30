@@ -30,7 +30,7 @@ export default function Footer({ dict }: FooterProps) {
       {/* Ambient Glow Blob */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-24 left-1/2 -translate-x-1/2 h-80 w-80 rounded-full bg-gold/5 blur-3xl -z-10"
+        className="pointer-events-none absolute -bottom-24 inset-x-0 mx-auto h-80 w-80 rounded-full bg-gold/5 blur-3xl -z-10"
       />
 
       <Container>
@@ -45,7 +45,7 @@ export default function Footer({ dict }: FooterProps) {
             {dict.description}
           </p>
           <div className="pt-2">
-            <a href="mailto:contact@mahdimohebi.dev">
+            <a href="#contact">
               <Button variant="primary" className="px-8 py-3.5">
                 {dict.ctaBtn}
               </Button>

@@ -17,8 +17,6 @@
     "description": "تصميم وبناء أنظمة برمجية عالية الأداء وقابلة للتوسع وآمنة ترتكز على Clean Architecture، مع التخصص في بيئات Next.js و Go و FastAPI و Flutter للمؤسسات.",
     "projectsBtn": "عرض المشاريع",
     "resumeBtn": "تحميل السيرة الذاتية",
-    "resumePdf": "نسخة PDF",
-    "resumeDocx": "نسخة Word (DOCX)",
     "terminal": {
       "fileName": "architect-profile.ts",
       "comment": "// Enterprise Software Architect Profile",
@@ -104,7 +102,7 @@
           "MQTT & WebSockets",
           "Proteus VSM",
           "Edge Computing",
-          "MikroTik / RouterOS",
+          "Network OS & Routing",
           "Sensors & Telemetry"
         ]
       }
@@ -452,13 +450,17 @@
     },
     "validation": {
       "nameMin": "يجب أن يتكون الاسم من حرفين على الأقل.",
+      "nameMax": "لا يمكن أن يتجاوز الاسم 100 حرف.",
       "emailValid": "يرجى إدخال عنوان بريد إلكتروني صحيح.",
       "messageMin": "يجب أن تتكون الرسالة من 10 أحرف على الأقل.",
       "messageMax": "لا يمكن أن تتجاوز الرسالة 500 حرف."
     },
     "messages": {
       "success": "تم إرسال رسالتك بنجاح، وسيتم الرد عليك في أقرب وقت ممكن.",
-      "error": "حدث خطأ أثناء معالجة الطلب. يرجى المحاولة مرة أخرى لاحقاً."
+      "error": "حدث خطأ أثناء معالجة الطلب. يرجى المحاولة مرة أخرى لاحقاً.",
+      "rateLimited": "تم إرسال عدد كبير من الرسائل مؤخراً. يرجى الانتظار بضع دقائق ثم المحاولة مجدداً.",
+      "serviceUnavailable": "خدمة إرسال البريد غير متوفرة مؤقتاً. يرجى المحاولة مرة أخرى لاحقاً.",
+      "validationFailed": "يرجى مراجعة الحقول المحددة والمحاولة مرة أخرى."
     }
   },
   "footer": {

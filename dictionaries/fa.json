@@ -17,8 +17,6 @@
     "description": "طراحی و پیاده‌سازی سیستم‌های مقیاس‌پذیر، امن و پرفورمنس‌محور مبتنی بر Clean Architecture، با تمرکز بر اکوسیستم‌های Next.js، Go، FastAPI و Flutter در کلاس سازمانی.",
     "projectsBtn": "مشاهده پروژه‌ها",
     "resumeBtn": "دانلود رزومه",
-    "resumePdf": "نسخه PDF",
-    "resumeDocx": "نسخه Word (DOCX)",
     "terminal": {
       "fileName": "architect-profile.ts",
       "comment": "// Enterprise Software Architect Profile",
@@ -104,7 +102,7 @@
           "MQTT & WebSockets",
           "Proteus VSM",
           "Edge Computing",
-          "MikroTik / RouterOS",
+          "Network OS & Routing",
           "Sensors & Telemetry"
         ]
       }
@@ -452,13 +450,17 @@
     },
     "validation": {
       "nameMin": "نام باید حداقل شامل ۲ کاراکتر باشد.",
+      "nameMax": "نام نمی‌تواند بیشتر از ۱۰۰ کاراکتر باشد.",
       "emailValid": "لطفاً یک آدرس ایمیل معتبر وارد کنید.",
       "messageMin": "پیام باید حداقل شامل ۱۰ کاراکتر باشد.",
       "messageMax": "پیام نمی‌تواند بیشتر از ۵۰۰ کاراکتر باشد."
     },
     "messages": {
       "success": "پیام شما با موفقیت ارسال شد و در اسرع وقت پاسخ داده خواهد شد.",
-      "error": "خطایی در پردازش و ارسال ایمیل رخ داد. لطفاً بعداً تلاش فرمایید."
+      "error": "خطایی در پردازش و ارسال ایمیل رخ داد. لطفاً بعداً تلاش فرمایید.",
+      "rateLimited": "تعداد درخواست‌های ارسال پیام بیش از حد مجاز بوده است. لطفاً چند دقیقه دیگر مجدداً تلاش کنید.",
+      "serviceUnavailable": "سرویس ارسال ایمیل به‌طور موقت در دسترس نیست. لطفاً بعداً تلاش فرمایید.",
+      "validationFailed": "لطفاً فیلدهای مشخص‌شده را بررسی کرده و دوباره ارسال کنید."
     }
   },
   "footer": {

@@ -34,7 +34,7 @@ function getPreferredLocale(request: NextRequest): Locale {
   return defaultLocale;
 }
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
 
   // Check if pathname is missing a locale
@@ -65,7 +65,7 @@ export const config = {
      * - _next/image (image optimization files)
      * - favicon.ico (favicon)
      * - sw.js, manifest.json (PWA service worker & manifest)
-     * - Any file path containing an extension (.svg, .png, .jpg, .xml, .txt, etc.)
+     * - Any file path containing an extension (.svg, .png, .jpg, .pdf, .xml, .txt, etc.)
      */
     "/((?!api|_next/static|_next/image|favicon.ico|sw.js|manifest.json|.*\\..*).*)",
   ],

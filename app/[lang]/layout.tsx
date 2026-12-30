@@ -22,6 +22,83 @@ export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
 }
 
+const SITE_URL = "https://mahdi-portfolio-cyan.vercel.app";
+
+function buildStructuredData(validLang: Locale, description: string) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": `${SITE_URL}/#person`,
+        name: "Mahdi Mohebi Nia",
+        alternateName: "مهدی محبی نیا",
+        jobTitle: "Principal Software Architect & Full-Stack Developer",
+        description,
+        url: `${SITE_URL}/${validLang}`,
+        image: `${SITE_URL}/opengraph-image.png`,
+        sameAs: ["https://github.com/mahdimohebiiizm-stack"],
+        knowsAbout: [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Go",
+          "Python",
+          "FastAPI",
+          "Flutter",
+          "PostgreSQL",
+          "Redis",
+          "gRPC",
+          "Docker",
+          "Clean Architecture",
+          "Edge Computing",
+          "IoT Telemetry",
+        ],
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": `${SITE_URL}/#dsea-2026-paper`,
+        name: "Elevator Status Monitoring and Control via Arduino and Flutter",
+        alternateName: "نظارت و کنترل وضعیت آسانسور از طریق آردوینو و فلاتر",
+        author: [
+          {
+            "@type": "Person",
+            "@id": `${SITE_URL}/#person`,
+            name: "Mahdi Mohebi Nia",
+          },
+          {
+            "@type": "Person",
+            name: "Fahimeh Yazdanpanah",
+          },
+        ],
+        datePublished: "2026-11",
+        inLanguage: "fa",
+        publisher: {
+          "@type": "Organization",
+          name: "Birjand University of Technology",
+        },
+        isPartOf: {
+          "@type": "PublicationEvent",
+          name: "The 3rd National Conference and 1st International Conference on Data Science in Engineering Applications (DSEA 2026)",
+        },
+        identifier: [
+          {
+            "@type": "PropertyValue",
+            propertyID: "ISC",
+            value: "05260-86330",
+          },
+          {
+            "@type": "PropertyValue",
+            propertyID: "DOR",
+            value: "20.1001.2.0526086330.1405.3.1.17.7",
+          },
+        ],
+        url: "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
+      },
+    ],
+  };
+}
+
 export async function generateMetadata({
   params,
 }: {
@@ -37,12 +114,23 @@ export async function generateMetadata({
   const description = dict.hero.description;
 
   return {
-    metadataBase: new URL("https://mahdi-portfolio-cyan.vercel.app"),
+    metadataBase: new URL(SITE_URL),
     title: {
       default: title,
       template: "%s | Mahdi Mohebi Nia",
     },
     description,
+    alternates: {
+      canonical: `${SITE_URL}/${validLang}`,
+      languages: {
+        fa: `${SITE_URL}/fa`,
+        en: `${SITE_URL}/en`,
+        ar: `${SITE_URL}/ar`,
+        zh: `${SITE_URL}/zh`,
+        ru: `${SITE_URL}/ru`,
+        "x-default": `${SITE_URL}/${defaultLocale}`,
+      },
+    },
     keywords: [
       "Mahdi Mohebi Nia",
       "Software Architect",
@@ -115,6 +203,9 @@ export default async function RootLayout({
   ) as Locale;
   const isRtl = isRtlLang(validLang);
   const dict = await getDictionary(validLang);
+  const structuredDataJson = JSON.stringify(
+    buildStructuredData(validLang, dict.hero.description)
+  ).replace(/</g, "\\u003c");
 
   return (
     <html
@@ -125,6 +216,10 @@ export default async function RootLayout({
       <body
         className={`${vazirmatn.className} min-h-screen flex flex-col font-sans overflow-x-hidden max-w-full`}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: structuredDataJson }}
+        />
         <Navbar
           dict={dict.navbar}
           currentLang={validLang}

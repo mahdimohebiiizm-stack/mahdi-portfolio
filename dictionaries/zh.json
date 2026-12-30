@@ -17,8 +17,6 @@
     "description": "基于整洁架构（Clean Architecture）设计与实现高扩展、高安全与高性能系统，深耕企业级 Next.js、Go、FastAPI 与 Flutter 生态。",
     "projectsBtn": "查看项目",
     "resumeBtn": "下载简历",
-    "resumePdf": "PDF 版本",
-    "resumeDocx": "Word (DOCX) 版本",
     "terminal": {
       "fileName": "architect-profile.ts",
       "comment": "// Enterprise Software Architect Profile",
@@ -104,7 +102,7 @@
           "MQTT & WebSockets",
           "Proteus VSM",
           "Edge Computing",
-          "MikroTik / RouterOS",
+          "Network OS & Routing",
           "Sensors & Telemetry"
         ]
       }
@@ -452,13 +450,17 @@
     },
     "validation": {
       "nameMin": "姓名至少包含 2 个字符。",
+      "nameMax": "姓名不能超过 100 个字符。",
       "emailValid": "请输入有效的电子邮箱地址。",
       "messageMin": "留言内容至少需要 10 个字符。",
       "messageMax": "留言内容不能超过 500 个字符。"
     },
     "messages": {
       "success": "您的信息已成功送达，我将尽快回复。",
-      "error": "处理邮件时出现错误，请稍后重试。"
+      "error": "处理邮件时出现错误，请稍后重试。",
+      "rateLimited": "近期提交次数过多，请稍候几分钟后再试。",
+      "serviceUnavailable": "邮件服务暂时不可用，请稍后再试。",
+      "validationFailed": "请检查标红字段并重新提交。"
     }
   },
   "footer": {

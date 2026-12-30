@@ -17,8 +17,6 @@
     "description": "Designing and implementing scalable, secure, and performance-driven systems based on Clean Architecture, specializing in enterprise Next.js, Go, FastAPI, and Flutter ecosystems.",
     "projectsBtn": "View Projects",
     "resumeBtn": "Download Resume",
-    "resumePdf": "PDF Version",
-    "resumeDocx": "Word (DOCX)",
     "terminal": {
       "fileName": "architect-profile.ts",
       "comment": "// Enterprise Software Architect Profile",
@@ -104,7 +102,7 @@
           "MQTT & WebSockets",
           "Proteus VSM",
           "Edge Computing",
-          "MikroTik / RouterOS",
+          "Network OS & Routing",
           "Sensors & Telemetry"
         ]
       }
@@ -452,13 +450,17 @@
     },
     "validation": {
       "nameMin": "Name must be at least 2 characters.",
+      "nameMax": "Name cannot exceed 100 characters.",
       "emailValid": "Please enter a valid email address.",
       "messageMin": "Message must be at least 10 characters.",
       "messageMax": "Message cannot exceed 500 characters."
     },
     "messages": {
       "success": "Your message has been sent successfully. I will respond as soon as possible.",
-      "error": "An error occurred while processing your request. Please try again later."
+      "error": "An error occurred while processing your request. Please try again later.",
+      "rateLimited": "Too many messages sent recently. Please wait a few minutes before trying again.",
+      "serviceUnavailable": "The contact email service is temporarily unavailable. Please try again later.",
+      "validationFailed": "Please review the highlighted fields and try again."
     }
   },
   "footer": {

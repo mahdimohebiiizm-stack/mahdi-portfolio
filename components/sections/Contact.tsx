@@ -4,10 +4,14 @@ import React, { useActionState, useEffect, useMemo } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import type { ContactFormData } from "@/lib/validations/contact";
+import type {
+  ContactFieldErrorCode,
+  ContactFormData,
+} from "@/lib/validations/contact";
 import {
   submitContactForm,
   type ContactActionState,
+  type ContactStatusCode,
 } from "@/app/actions/contact";
 import Container from "@/components/ui/Container";
 import SectionHeader from "@/components/ui/SectionHeader";
@@ -24,6 +28,46 @@ const initialActionState: ContactActionState = {
   success: false,
 };
 
+function resolveFieldError(
+  code: ContactFieldErrorCode | undefined,
+  validation: ContactDict["validation"]
+): string | undefined {
+  switch (code) {
+    case "NAME_MIN":
+      return validation.nameMin;
+    case "NAME_MAX":
+      return validation.nameMax;
+    case "EMAIL_VALID":
+      return validation.emailValid;
+    case "MESSAGE_MIN":
+      return validation.messageMin;
+    case "MESSAGE_MAX":
+      return validation.messageMax;
+    default:
+      return undefined;
+  }
+}
+
+function resolveStatusMessage(
+  code: ContactStatusCode | undefined,
+  messages: ContactDict["messages"]
+): string | undefined {
+  switch (code) {
+    case "SENT":
+      return messages.success;
+    case "RATE_LIMITED":
+      return messages.rateLimited;
+    case "SERVICE_UNAVAILABLE":
+      return messages.serviceUnavailable;
+    case "VALIDATION_ERROR":
+      return messages.validationFailed;
+    case "DELIVERY_FAILED":
+      return messages.error;
+    default:
+      return undefined;
+  }
+}
+
 export default function Contact({ dict }: ContactProps) {
   const [state, formAction, isPending] = useActionState(
     submitContactForm,
@@ -33,13 +77,22 @@ export default function Contact({ dict }: ContactProps) {
   const localizedSchema = useMemo(
     () =>
       z.object({
-        name: z.string().trim().min(2, dict.validation.nameMin),
-        email: z.string().trim().email(dict.validation.emailValid),
+        name: z
+          .string()
+          .trim()
+          .min(2, dict.validation.nameMin)
+          .max(100, dict.validation.nameMax),
+        email: z
+          .string()
+          .trim()
+          .max(254, dict.validation.emailValid)
+          .email(dict.validation.emailValid),
         message: z
           .string()
           .trim()
           .min(10, dict.validation.messageMin)
           .max(500, dict.validation.messageMax),
+        website: z.string().optional(),
       }),
     [dict.validation]
   );
@@ -55,6 +108,7 @@ export default function Contact({ dict }: ContactProps) {
       name: "",
       email: "",
       message: "",
+      website: "",
     },
   });
 
@@ -63,6 +117,7 @@ export default function Contact({ dict }: ContactProps) {
     formData.append("name", data.name);
     formData.append("email", data.email);
     formData.append("message", data.message);
+    formData.append("website", data.website || "");
 
     React.startTransition(() => {
       formAction(formData);
@@ -75,6 +130,17 @@ export default function Contact({ dict }: ContactProps) {
     }
   }, [state.success, reset]);
 
+  const statusMessage = resolveStatusMessage(state.code, dict.messages);
+  const nameError =
+    errors.name?.message ||
+    resolveFieldError(state.fieldErrors?.name?.[0], dict.validation);
+  const emailError =
+    errors.email?.message ||
+    resolveFieldError(state.fieldErrors?.email?.[0], dict.validation);
+  const messageError =
+    errors.message?.message ||
+    resolveFieldError(state.fieldErrors?.message?.[0], dict.validation);
+
   return (
     <section id="contact" className="relative py-24 md:py-32 overflow-hidden">
       <Container>
@@ -86,9 +152,12 @@ export default function Contact({ dict }: ContactProps) {
           />
         </FadeInUp>
 
-        <FadeInUp delay={0.15} className="max-w-2xl mx-auto mt-14 min-w-0 max-w-full">
+        <FadeInUp
+          delay={0.15}
+          className="max-w-2xl mx-auto mt-14 min-w-0 max-w-full"
+        >
           <GlassCard className="p-5 sm:p-8 md:p-10 min-w-0 max-w-full border border-gold/20 shadow-2xl shadow-navy-dark/60">
-            {state.success && (
+            {state.success && statusMessage && (
               <div
                 role="status"
                 className="mb-6 rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-4 text-emerald-400 text-sm flex items-center gap-3"
@@ -107,13 +176,11 @@ export default function Contact({ dict }: ContactProps) {
                     d="M5 13l4 4L19 7"
                   />
                 </svg>
-                <span className="font-medium">
-                  {state.message || dict.messages.success}
-                </span>
+                <span className="font-medium">{statusMessage}</span>
               </div>
             )}
 
-            {state.message && !state.success && (
+            {!state.success && statusMessage && (
               <div
                 role="alert"
                 className="mb-6 rounded-xl border border-rose-500/30 bg-rose-500/10 p-4 text-rose-400 text-sm flex items-center gap-3"
@@ -132,7 +199,7 @@ export default function Contact({ dict }: ContactProps) {
                     d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
                   />
                 </svg>
-                <span className="font-medium">{state.message}</span>
+                <span className="font-medium">{statusMessage}</span>
               </div>
             )}
 
@@ -141,6 +208,21 @@ export default function Contact({ dict }: ContactProps) {
               noValidate
               className="flex flex-col gap-6"
             >
+              {/* Silent Honeypot Anti-Spam Field (Hidden from humans & screen readers) */}
+              <div
+                className="sr-only"
+                aria-hidden="true"
+              >
+                <label htmlFor="contact-website">Website</label>
+                <input
+                  id="contact-website"
+                  type="text"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  {...register("website")}
+                />
+              </div>
+
               {/* Name Field */}
               <div className="flex flex-col gap-2">
                 <label
@@ -153,21 +235,17 @@ export default function Contact({ dict }: ContactProps) {
                   id="contact-name"
                   type="text"
                   placeholder={dict.form.namePlaceholder}
-                  aria-invalid={Boolean(errors.name || state.errors?.name)}
-                  aria-describedby={
-                    errors.name || state.errors?.name
-                      ? "name-error"
-                      : undefined
-                  }
+                  aria-invalid={Boolean(nameError)}
+                  aria-describedby={nameError ? "name-error" : undefined}
                   {...register("name")}
                   className="w-full rounded-xl bg-navy/80 border border-gold/20 px-4 py-3 text-white placeholder-slate-500 transition-all duration-200 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/50 focus:bg-navy/95"
                 />
-                {(errors.name?.message || state.errors?.name?.[0]) && (
+                {nameError && (
                   <p
                     id="name-error"
                     className="text-xs text-rose-400 font-medium"
                   >
-                    {errors.name?.message || state.errors?.name?.[0]}
+                    {nameError}
                   </p>
                 )}
               </div>
@@ -185,21 +263,17 @@ export default function Contact({ dict }: ContactProps) {
                   type="email"
                   dir="ltr"
                   placeholder={dict.form.emailPlaceholder}
-                  aria-invalid={Boolean(errors.email || state.errors?.email)}
-                  aria-describedby={
-                    errors.email || state.errors?.email
-                      ? "email-error"
-                      : undefined
-                  }
+                  aria-invalid={Boolean(emailError)}
+                  aria-describedby={emailError ? "email-error" : undefined}
                   {...register("email")}
                   className="w-full rounded-xl bg-navy/80 border border-gold/20 px-4 py-3 text-left font-mono text-white placeholder-slate-500 transition-all duration-200 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/50 focus:bg-navy/95"
                 />
-                {(errors.email?.message || state.errors?.email?.[0]) && (
+                {emailError && (
                   <p
                     id="email-error"
                     className="text-xs text-rose-400 font-medium"
                   >
-                    {errors.email?.message || state.errors?.email?.[0]}
+                    {emailError}
                   </p>
                 )}
               </div>
@@ -216,25 +290,17 @@ export default function Contact({ dict }: ContactProps) {
                   id="contact-message"
                   rows={4}
                   placeholder={dict.form.messagePlaceholder}
-                  aria-invalid={Boolean(
-                    errors.message || state.errors?.message
-                  )}
-                  aria-describedby={
-                    errors.message || state.errors?.message
-                      ? "message-error"
-                      : undefined
-                  }
+                  aria-invalid={Boolean(messageError)}
+                  aria-describedby={messageError ? "message-error" : undefined}
                   {...register("message")}
                   className="w-full rounded-xl bg-navy/80 border border-gold/20 px-4 py-3 text-white placeholder-slate-500 transition-all duration-200 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/50 focus:bg-navy/95 resize-none"
                 />
-                {(errors.message?.message ||
-                  state.errors?.message?.[0]) && (
+                {messageError && (
                   <p
                     id="message-error"
                     className="text-xs text-rose-400 font-medium"
                   >
-                    {errors.message?.message ||
-                      state.errors?.message?.[0]}
+                    {messageError}
                   </p>
                 )}
               </div>
