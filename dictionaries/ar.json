@@ -6,15 +6,15 @@
     "contact": "اتصل بي",
     "allProjects": "جميع المشاريع",
     "liveDemo": "معاينة حية",
-    "sourceCode": "الكود المصدري",
-    "architectureBtn": "المعمارية والوثائق (ADRs)",
+    "sourceCode": "الكود المصدري (GitHub)",
+    "architectureBtn": "عرض المعمارية (GitHub)",
     "viewDetails": "التفاصيل"
   },
   "hero": {
     "statusBadge": "متاح للمشاريع المؤسسية",
     "titlePrefix": "مهندس برمجيات و ",
     "titleHighlight": "مطور متكامل (Full-Stack)",
-    "description": "تصميم وبناء أنظمة برمجية عالية الأداء وقابلة للتوسع وآمنة ترتكز على Clean Architecture، مع التخصص في بيئات Next.js و Go و FastAPI و Flutter للمؤسسات.",
+    "description": "تصميم وبناء أنظمة برمجية عالية الأداء وقابلة للتوسع وآمنة ترتكز على Clean Architecture، مع التخصص في بيئات Next.js و NestJS و Go و FastAPI و Flutter للمؤسسات.",
     "projectsBtn": "عرض المشاريع",
     "resumeBtn": "تحميل السيرة الذاتية",
     "terminal": {
@@ -38,7 +38,7 @@
     "offlineFirstDesc": "تصميم أنظمة متقدمة للهواتف والحافة تعمل بسلاسة تامة دون اتصال بالإنترنت مع مزامنة حتمية ومستقرة عند عودة الاتصال.",
     "hardwareCloudBadge": "تكامل End-to-End",
     "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "خبرة متكاملة تبدأ من إشارات العتاد منخفضة المستوى بلغة C++ و Arduino وصولاً إلى النشر الحاوي لخدمات Go و FastAPI و Next.js."
+    "hardwareCloudDesc": "خبرة متكاملة تبدأ من إشارات العتاد منخفضة المستوى بلغة C++ و Arduino وصولاً إلى النشر الحاوي لخدمات Go و NestJS و FastAPI و Next.js."
   },
   "skills": {
     "header": {
@@ -81,6 +81,7 @@
         "skills": [
           "Python",
           "FastAPI",
+          "NestJS",
           "Go",
           "PostgreSQL",
           "Redis",
@@ -112,16 +113,15 @@
     "header": {
       "title": "المشاريع البارزة",
       "accentWord": "البارزة",
-      "subtitle": "معماريات مؤسسية مدققة، أبحاث IoT منشورة، وأنظمة حافة عالية الموثوقية"
+      "subtitle": "معماريات مؤسسية مدققة، منصات ذكاء اصطناعي محوكمة، أبحاث IoT منشورة، وأنظمة حافة عالية الموثوقية"
     },
-    "sourceCode": "الكود المصدري",
-    "architectureBtn": "المعمارية والوثائق (ADRs)",
+    "flagshipLabel": "المشروع الرائد",
+    "sourceCode": "الكود المصدري (GitHub)",
+    "showcaseBtn": "عرض المعمارية (GitHub)",
     "liveDemo": "معاينة حية",
-    "downloadRelease": "تحميل الإصدار",
-    "viewDetails": "عرض التفاصيل",
-    "productionBadge": "إنتاجي • عرض معماري",
-    "publicRepoBadge": "مستودع عام • Offline-First",
-    "privateSourceBadge": "كود خاص · مراجعة علمية",
+    "inspectGalleryBtn": "استعراض معرض الواجهات",
+    "dseaCertBtn": "معرض وشهادة DSEA 2026",
+    "walkthroughBtn": "طلب جلسة تقنية وعرض",
     "previewUi": "استعراض معرض الواجهات",
     "closePreview": "إغلاق المعاينة",
     "prevSlide": "الشريحة السابقة",
@@ -129,22 +129,136 @@
     "blueprintBadge": "مخطط المعمارية",
     "items": [
       {
+        "id": "meridian",
+        "featured": true,
+        "title": "Meridian — نظام حجز مؤسسي متعدد المستأجرين ومساعد ذكاء اصطناعي محوكم",
+        "shortTitle": "Meridian",
+        "domainLabel": "SaaS متعدد المستأجرين و AI محوكم",
+        "role": "مهندس معماري رئيسي وقائد Full-Stack",
+        "organization": "منصة SaaS مؤسسية (v3.0.0)",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
+        "liveUrl": null,
+        "repoCtaType": "showcase",
+        "secondaryActionType": "gallery",
+        "secondarySlideIndex": 0,
+        "statusBadge": "منصة مؤسسية رائدة · نواة تجارية خاصة",
+        "statusTone": "gold",
+        "kpis": [
+          {
+            "value": "274 / 274",
+            "label": "اختبارات CI (Vitest + E2E)"
+          },
+          {
+            "value": "45 RLS",
+            "label": "جداول معزولة FORCE RLS"
+          },
+          {
+            "value": ">= 100 RPS",
+            "label": "صفر حجز مزدوج"
+          },
+          {
+            "value": "124 Paths",
+            "label": "OpenAPI 3.1 · 291 فحص بنية"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/images/projects/meridian/01-public-booking-portal.png",
+            "alt": "بوابة الحجز White-Label لمنصة Meridian على سطح المكتب مع دعم RTL",
+            "caption": "بوابة الحجز White-Label (1440×900) — مسار حجز متعدد المراحل وحساب العربون وتقويم ثنائي هجري شمسي وميلادي.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/02-operational-timeline.png",
+            "alt": "الجدول الزمني التشغيلي لعدة مختصين وتدفق الحجز الحضوري في Meridian",
+            "caption": "الجدول الزمني التشغيلي — شبكة مواعيد يومية وأسبوعية لعدة مختصين مع تدفق الحجز الحضوري ومنع التعارض.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/03-governed-ai-copilot.png",
+            "alt": "لوحة مساعد الذكاء الاصطناعي المحوكم في Meridian مع تقييم مخاطر عدم الحضور وميزانية FinOps",
+            "caption": "مساعد الذكاء الاصطناعي المحوكم — RAG معزول بـ pg_trgm و RLS، تنقيح PII قبل الإرسال، تحليل مخاطر عدم الحضور وقفل ميزانية FinOps.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/04-financial-reports.png",
+            "alt": "التقارير المالية متعددة العملات المبنية على دفتر أستاذ غير قابل للتعديل في Meridian",
+            "caption": "تقارير مالية متعددة العملات — رسوم بيانية دقيقة بـ bigint MoneyAmount دون أخطاء عشرية عبر mv_daily_tenant_metrics.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/05-enterprise-settings-vault.png",
+            "alt": "إعدادات المؤسسة وخزنة الأسرار AES-256-GCM والمصادقة الثنائية TOTP والويب هوك في Meridian",
+            "caption": "إعدادات الأمان والخزنة — خزنة أسرار Write-Only بتشفير AES-256-GCM، مصادقة TOTP MFA وويب هوك محمية ضد SSRF.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/06-super-admin-plane.png",
+            "alt": "لوحة التحكم المعزولة للمشرف العام SaaS في Meridian لمراقبة FinOps والمستأجرين",
+            "caption": "لوحة تحكم المشرف العام المعزولة — طبقة JWT وكوكيز مستقلة لمؤشرات FinOps MRR وخطط المستأجرين وسجلات التدقيق.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/01b-public-booking-mobile-rtl.png",
+            "alt": "عرض الجوال المستجيب لبوابة حجز Meridian بدقة 360x800 و RTL",
+            "caption": "تطبيق PWA للجوال RTL (360×800) — صفر تجاوز أفقي مع Nonce CSP لكل طلب وصفر تخزين محلي في المتصفح.",
+            "width": 360,
+            "height": 800,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
+        ],
+        "blueprint": null,
+        "description": [
+          "نظام تشغيل حجوزات مؤسسي متعدد المستأجرين ومساعد ذكاء اصطناعي محوكم مبني كمستودع TypeScript صارم باستخدام NestJS 11 و Fastify 5 و Next.js 15 / React 19 و PostgreSQL 16 و PgBouncer و Redis 7 و Nginx TLS 1.3.",
+          "عزل قواعد بيانات متعدد المستأجرين بنهج fail-closed يضم 45 جدول FORCE RLS و 6 جداول لوحة تحكم، 16 ترحيل Pure-LF، دفتر أستاذ مالي متعدد العملات غير قابل للتعديل من نوع bigint بـ 8 مشغلات، وصفر حجز مزدوج عبر btree_gist بمعدل >= 100 RPS.",
+          "مساعد ذكاء اصطناعي محوكم (RAG معزول بـ pg_trgm، تنقيح PII، قفل ميزانية FinOps عبر pg_advisory_xact_lock)، بوابة Telegram/Bale بدون قاعدة بيانات، 274 / 274 اختبار CI ناجح (262 Vitest و 12 Chromium E2E)، 124 مسار OpenAPI 3.1.0 و 291 فحص بنية أخضر (OVER_450 = 0)."
+        ],
+        "techStack": [
+          "NestJS 11",
+          "Fastify 5",
+          "Next.js 15",
+          "React 19",
+          "PostgreSQL 16",
+          "PgBouncer",
+          "Redis 7",
+          "Nginx TLS 1.3"
+        ]
+      },
+      {
         "id": "elevator-ecosystem",
+        "featured": false,
         "title": "Elevator Ecosystem Monorepo",
         "shortTitle": "منظومة المصاعد",
         "domainLabel": "ERP مؤسسي وتجارة إلكترونية",
         "role": "مطور رئيسي ومهندس أنظمة",
         "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
-        "link": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
-        "demo": "https://web-portal-ivory-nine.vercel.app/",
-        "releaseUrl": null,
-        "repoLabelKey": "architectureBtn",
-        "isPrivate": false,
-        "statusBadge": "إنتاجي • عرض معماري",
+        "repoCtaType": "showcase",
+        "secondaryActionType": "live",
+        "secondarySlideIndex": null,
+        "statusBadge": "إنتاجي · نواة تجارية خاصة",
         "statusTone": "emerald",
-        "privateSourceLabel": null,
+        "kpis": [],
         "gallery": [
           {
             "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
@@ -204,8 +318,8 @@
         "blueprint": null,
         "description": [
           "مستودع تجاري متعدد اللغات يوحّد بوابة ويب Next.js 14 وتطبيق Flutter الميداني الداعم للعمل دون اتصال (Offline-First) ونواة FastAPI ERP وخدمة بوت Telegram/Bale.",
-          "قواعد بيانات معزولة Dual-DB على PostgreSQL 16 (elevator_db و shopbot_db — 0 استعلامات عابرة للقواعد، 17 ترحيل Alembic) مربوطة عبر جسر Zero-Trust S2S REST Bridge (مزامنة طواقم بـ bcrypt و hmac.compare_digest وتهيئة مدير من متغيرات البيئة).",
-          "مرونة عالية التزامن عبر Redis 7 Redlock (سكربت Lua ذري)، نمط Transactional Outbox (SKIP LOCKED)، 83 نقطة REST و 2 خدمة gRPC، و 40 ملف اختبار مؤتمت (146 حالة اختبار)."
+          "قواعد بيانات معزولة Dual-DB على PostgreSQL 16 بقاعدتي elevator_db و shopbot_db مع 0 استعلامات عابرة و 17 ترحيل Alembic، مربوطة عبر جسر Zero-Trust S2S REST Bridge بمزامنة bcrypt ومقارنة hmac.compare_digest وتهيئة مدير من متغيرات البيئة.",
+          "مرونة عالية التزامن عبر Redis 7 Redlock بسكربت Lua ذري ونمط Transactional Outbox مع SKIP LOCKED، بإجمالي 83 نقطة REST و 2 خدمة gRPC و 40 ملف اختبار مؤتمت يضم 146 حالة اختبار."
         ],
         "techStack": [
           "Next.js 14",
@@ -219,21 +333,20 @@
       },
       {
         "id": "elevator-iot-telemetry",
+        "featured": false,
         "title": "IoT Elevator Telemetry",
         "shortTitle": "تتبع المصاعد IoT",
-        "domainLabel": "بحث منشور • DSEA 2026",
+        "domainLabel": "بحث DSEA 2026 و IoT",
         "role": "مهندس برمجيات وعتاد",
         "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
-        "link": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
-        "demo": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry/releases",
-        "repoLabelKey": "architectureBtn",
-        "isPrivate": false,
-        "statusBadge": "بحث منشور • DSEA 2026",
+        "repoCtaType": "showcase",
+        "secondaryActionType": "certificate",
+        "secondarySlideIndex": 5,
+        "statusBadge": "بحث DSEA 2026 · نواة تجارية خاصة",
         "statusTone": "cyan",
-        "privateSourceLabel": null,
+        "kpis": [],
         "gallery": [
           {
             "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
@@ -283,7 +396,7 @@
           {
             "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
             "alt": "شهادة عرض البحث الرسمية في مؤتمر DSEA 2026 الموثقة برقم ISC و DOR",
-            "caption": "شهادة مؤتمر DSEA 2026 الرسمية — بحث محكم ومسجل في ISC برمز 05260-86330 ومعرف DOR موثق.",
+            "caption": "شهادة مؤتمر DSEA 2026 الرسمية — بحث منشور ومسجل في ISC برمز 05260-86330 ومعرف DOR موثق.",
             "width": 1800,
             "height": 1273,
             "orientation": "desktop",
@@ -292,7 +405,7 @@
         ],
         "blueprint": null,
         "description": [
-          "معمارية قياس عن بعد (Hardware-to-Cloud) محكمة ومنشورة في مؤتمر DSEA 2026 تدمج العزل الغلفاني PC817 بـ 8 قنوات وفك التشفير البتي بلغة C++ على Arduino (أقل من 2 ms وخطأ 0%) مع بث MQTT و WebSockets بأقل من 50 ms.",
+          "معمارية قياس عن بعد (Hardware-to-Cloud) منشورة في مؤتمر DSEA 2026 تدمج العزل الغلفاني PC817 بـ 8 قنوات وفك التشفير البتي بلغة C++ على Arduino بتأخير أقل من 2 ms وخطأ 0% مع بث MQTT و WebSockets بأقل من 50 ms.",
           "حزمة حاويات طرفية تضم Mosquitto و FastAPI و Nginx غير جذري مع عميل Flutter 3 بقاموس 38 رمز عطل، ومراقب Watchdog لمدة 30 s وعمليات (Non-blocking I/O).",
           "خزنة نسخ احتياطي Encrypt-then-MAC بصيغة .iotbak (PBKDF2-100k + AES-256-CBC + HMAC-SHA256) وتحقق كامل عبر المحاكاة في Proteus VSM."
         ],
@@ -307,21 +420,20 @@
       },
       {
         "id": "taskflow-app",
+        "featured": false,
         "title": "TaskFlow Workspace",
         "shortTitle": "TaskFlow Workspace",
-        "domainLabel": "تطبيق جوال Offline-First",
+        "domainLabel": "تطبيق مفتوح المصدر Offline-First",
         "role": "مطور تطبيقات الهواتف الذكية",
-        "organization": "Productivity Application",
+        "organization": "Open-Source Productivity App",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
-        "link": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
         "liveUrl": null,
-        "demo": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases",
-        "repoLabelKey": "sourceCode",
-        "isPrivate": false,
-        "statusBadge": "مستودع عام • Offline-First",
+        "repoCtaType": "source",
+        "secondaryActionType": "none",
+        "secondarySlideIndex": null,
+        "statusBadge": "مفتوح المصدر · Offline-First",
         "statusTone": "gold",
-        "privateSourceLabel": null,
+        "kpis": [],
         "gallery": [],
         "blueprint": {
           "heading": "مخطط المعمارية النظيفة لتطبيق TaskFlow",
@@ -362,21 +474,20 @@
       },
       {
         "id": "edgenet-platform",
+        "featured": false,
         "title": "EdgeNet — منصة متكاملة للتحكم بالوصول وإدارة شبكات Multi-WAN الطرفية",
         "shortTitle": "EdgeNet",
         "domainLabel": "الشبكات الطرفية و Multi-WAN",
         "role": "مهندس معماري رئيسي ومطور متكامل (Full-Stack)",
         "organization": "منصة إدارة الشبكات الطرفية",
         "githubUrl": null,
-        "link": null,
         "liveUrl": null,
-        "demo": null,
-        "releaseUrl": null,
-        "repoLabelKey": "privateSourceBadge",
-        "isPrivate": true,
-        "statusBadge": "تشغيلي • كود خاص (مراجعة علمية)",
-        "statusTone": "gold",
-        "privateSourceLabel": "كود مصدري خاص · قيد المراجعة العلمية",
+        "repoCtaType": "none",
+        "secondaryActionType": "walkthrough",
+        "secondarySlideIndex": null,
+        "statusBadge": "تشغيلي · نواة تجارية خاصة",
+        "statusTone": "emerald",
+        "kpis": [],
         "gallery": [
           {
             "src": "/images/projects/edgenet/admin-overview.png",
@@ -417,7 +528,7 @@
         ],
         "blueprint": null,
         "description": [
-          "منصة مستقلة لإدارة الشبكات والتحكم بالوصول مطورة بلغة Go و React/TypeScript لموجهات الحافة محدودة الموارد؛ توفر بوابة مصادقة وإدارة حصص، وتنسيق Multi-WAN و VPN، ولوحات مراقبة فورية، وصلاحيات (RBAC) مع 2FA، وواجهة مستخدم تدعم العمل دون اتصال و (RTL/LTR)."
+          "منصة مستقلة لإدارة الشبكات والتحكم بالوصول مطورة بلغة Go و React/TypeScript لموجهات الحافة محدودة الموارد؛ توفر بوابة مصادقة وإدارة حصص، وتنسيق Multi-WAN و VPN، ولوحات مراقبة فورية، والتحكم بالصلاحيات (RBAC) مع 2FA، وواجهة مستخدم تدعم العمل دون اتصال و (RTL/LTR)."
         ],
         "techStack": [
           "Go",

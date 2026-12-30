@@ -47,38 +47,41 @@ export interface ProjectBlueprintSpec {
   metrics: string[];
 }
 
+export interface ProjectKpi {
+  value: string;
+  label: string;
+}
+
 export interface ProjectItem {
   id: string;
+  featured: boolean;
   title: string;
   shortTitle: string;
   domainLabel: string;
   role: string;
   organization: string;
-  githubUrl?: string | null;
-  link?: string | null;
-  liveUrl?: string | null;
-  demo?: string | null;
-  releaseUrl?: string | null;
-  repoLabelKey?: string;
-  isPrivate?: boolean;
+  githubUrl: string | null;
+  liveUrl: string | null;
+  repoCtaType: string;
+  secondaryActionType: string;
+  secondarySlideIndex: number | null;
   statusBadge: string;
   statusTone: string;
-  privateSourceLabel?: string | null;
+  kpis: ProjectKpi[];
   gallery: ProjectGallerySlide[];
-  blueprint?: ProjectBlueprintSpec | null;
+  blueprint: ProjectBlueprintSpec | null;
   description: string[];
   techStack: string[];
 }
 
 export type ProjectsDict = Omit<Dictionary["projects"], "items"> & {
+  flagshipLabel: string;
   sourceCode: string;
-  architectureBtn: string;
+  showcaseBtn: string;
   liveDemo: string;
-  downloadRelease: string;
-  viewDetails: string;
-  productionBadge: string;
-  publicRepoBadge: string;
-  privateSourceBadge: string;
+  inspectGalleryBtn: string;
+  dseaCertBtn: string;
+  walkthroughBtn: string;
   previewUi: string;
   closePreview: string;
   prevSlide: string;

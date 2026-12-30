@@ -6,15 +6,15 @@
     "contact": "Связаться",
     "allProjects": "Все проекты",
     "liveDemo": "Демо онлайн",
-    "sourceCode": "Исходный код",
-    "architectureBtn": "Архитектура и ADR",
+    "sourceCode": "Исходный код (GitHub)",
+    "architectureBtn": "Архитектурная витрина",
     "viewDetails": "Детали"
   },
   "hero": {
     "statusBadge": "Открыт для корпоративных проектов",
     "titlePrefix": "Архитектор ПО и ",
     "titleHighlight": "Full-Stack разработчик",
-    "description": "Проектирование и разработка масштабируемых, безопасных и высокопроизводительных систем на базе Clean Architecture с фокусом на Next.js, Go, FastAPI и Flutter.",
+    "description": "Проектирование и разработка масштабируемых, безопасных и высокопроизводительных систем на базе Clean Architecture с фокусом на Next.js, NestJS, Go, FastAPI и Flutter.",
     "projectsBtn": "Смотреть проекты",
     "resumeBtn": "Скачать резюме",
     "terminal": {
@@ -38,7 +38,7 @@
     "offlineFirstDesc": "Проектирование отказоустойчивых мобильных и периферийных систем, бесперебойно работающих автономно с детерминированной синхронизацией.",
     "hardwareCloudBadge": "Сквозная синергия",
     "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "Сквозная экспертиза от низкоуровневой телеметрии C++/Arduino до контейнеризированного продакшн-деплоя на Go, FastAPI и Next.js."
+    "hardwareCloudDesc": "Сквозная экспертиза от низкоуровневой телеметрии C++/Arduino до контейнеризированного продакшн-деплоя на Go, NestJS, FastAPI и Next.js."
   },
   "skills": {
     "header": {
@@ -81,6 +81,7 @@
         "skills": [
           "Python",
           "FastAPI",
+          "NestJS",
           "Go",
           "PostgreSQL",
           "Redis",
@@ -112,16 +113,15 @@
     "header": {
       "title": "Избранные проекты",
       "accentWord": "проекты",
-      "subtitle": "Аудированные корпоративные архитектуры, опубликованные IoT-исследования и отказоустойчивые периферийные системы"
+      "subtitle": "Аудированные корпоративные архитектуры, управляемый AI, опубликованные IoT-исследования и периферийные системы"
     },
-    "sourceCode": "Исходный код",
-    "architectureBtn": "Архитектура и ADR",
+    "flagshipLabel": "ФЛАГМАНСКИЙ ПРОЕКТ",
+    "sourceCode": "Исходный код (GitHub)",
+    "showcaseBtn": "Архитектурная витрина",
     "liveDemo": "Демо онлайн",
-    "downloadRelease": "Скачать релиз",
-    "viewDetails": "Подробнее",
-    "productionBadge": "Продакшн • Архитектурная витрина",
-    "publicRepoBadge": "Открытый репозиторий • Offline-First",
-    "privateSourceBadge": "Закрытый код · Рецензирование",
+    "inspectGalleryBtn": "Смотреть галерею UI",
+    "dseaCertBtn": "Галерея и сертификат DSEA 2026",
+    "walkthroughBtn": "Запросить техническое демо",
     "previewUi": "Открыть галерею интерфейса",
     "closePreview": "Закрыть превью",
     "prevSlide": "Предыдущий слайд",
@@ -129,22 +129,136 @@
     "blueprintBadge": "Архитектурная схема",
     "items": [
       {
+        "id": "meridian",
+        "featured": true,
+        "title": "Meridian — Мультитенантная Booking OS и управляемый AI Copilot",
+        "shortTitle": "Meridian",
+        "domainLabel": "Мультитенантный SaaS и Governed AI",
+        "role": "Ведущий системный архитектор и Full-Stack лид",
+        "organization": "Корпоративная SaaS-платформа (v3.0.0)",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
+        "liveUrl": null,
+        "repoCtaType": "showcase",
+        "secondaryActionType": "gallery",
+        "secondarySlideIndex": 0,
+        "statusBadge": "Флагманская платформа · Проприетарное ядро",
+        "statusTone": "gold",
+        "kpis": [
+          {
+            "value": "274 / 274",
+            "label": "CI-тестов (Vitest + E2E)"
+          },
+          {
+            "value": "45 RLS",
+            "label": "Таблиц FORCE RLS"
+          },
+          {
+            "value": ">= 100 RPS",
+            "label": "Ноль двойных броней"
+          },
+          {
+            "value": "124 Paths",
+            "label": "OpenAPI 3.1 · 291 инфра-чек"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/images/projects/meridian/01-public-booking-portal.png",
+            "alt": "White-label портал бронирования Meridian на десктопе с поддержкой RTL",
+            "caption": "White-Label портал бронирования (1440×900) — Многошаговая запись, расчет депозита и двуязычное расписание.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/02-operational-timeline.png",
+            "alt": "Операционная временная шкала специалистов и запись Walk-in в Meridian",
+            "caption": "Операционная шкала — Дневное и недельное расписание специалистов, быстрая запись Walk-in и защита от конфликтов.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/03-governed-ai-copilot.png",
+            "alt": "Панель управляемого AI Copilot в Meridian с объяснимой оценкой риска неявки и FinOps-контролем",
+            "caption": "Управляемый AI Copilot — Изолированный pg_trgm RAG, очистка PII перед отправкой, риск No-Show (84/100) и FinOps-бюджет.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/04-financial-reports.png",
+            "alt": "Мультивалютные финансовые отчеты Meridian на базе неизменяемого реестра",
+            "caption": "Мультивалютная отчетность — Графики на неизменяемом bigint-реестре MoneyAmount и mv_daily_tenant_metrics.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/05-enterprise-settings-vault.png",
+            "alt": "Корпоративные настройки Meridian: write-only хранилище AES-256-GCM, TOTP MFA и вебхуки",
+            "caption": "Безопасность и хранилище — Write-only хранилище секретов AES-256-GCM, TOTP MFA и вебхуки с двойной защитой SSRF.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/06-super-admin-plane.png",
+            "alt": "Изолированная панель супер-администратора SaaS в Meridian с аналитикой FinOps",
+            "caption": "Изолированный Control Plane — Отдельные JWT и cookie для управления FinOps MRR, тарифами тенантов и аудит-логами.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/01b-public-booking-mobile-rtl.png",
+            "alt": "Мобильная RTL-версия портала бронирования Meridian (360x800)",
+            "caption": "Мобильный RTL PWA (360×800) — Без горизонтального скролла, per-request Nonce CSP и нулевое использование Web Storage.",
+            "width": 360,
+            "height": 800,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
+        ],
+        "blueprint": null,
+        "description": [
+          "Мультитенантная корпоративная Booking OS и управляемый AI Copilot в строгом TypeScript-монорепозитории (NestJS 11, Fastify 5, Next.js 15 / React 19, PostgreSQL 16, PgBouncer, Redis 7, Nginx TLS 1.3).",
+          "Fail-closed изоляция БД: 45 таблиц FORCE RLS + 6 таблиц control-plane, 16 Pure-LF миграций, неизменяемый мультивалютный bigint-реестр (8 триггеров) и нулевые двойные бронирования через btree_gist (>= 100 RPS, 0 наложений).",
+          "Управляемый AI Copilot (pg_trgm RAG с RLS, PII-редактор, блокировка FinOps-бюджета через pg_advisory_xact_lock), Zero-DB шлюз Telegram/Bale, 274 / 274 зеленых CI-теста (262 Vitest + 12 Chromium E2E), 124 пути OpenAPI 3.1.0 и 291 проверка инфраструктуры (OVER_450 = 0)."
+        ],
+        "techStack": [
+          "NestJS 11",
+          "Fastify 5",
+          "Next.js 15",
+          "React 19",
+          "PostgreSQL 16",
+          "PgBouncer",
+          "Redis 7",
+          "Nginx TLS 1.3"
+        ]
+      },
+      {
         "id": "elevator-ecosystem",
+        "featured": false,
         "title": "Elevator Ecosystem Monorepo",
         "shortTitle": "Экосистема лифтов",
         "domainLabel": "Корпоративный ERP и портал",
         "role": "Ведущий Full-Stack разработчик и архитектор",
         "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
-        "link": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
-        "demo": "https://web-portal-ivory-nine.vercel.app/",
-        "releaseUrl": null,
-        "repoLabelKey": "architectureBtn",
-        "isPrivate": false,
-        "statusBadge": "Продакшн • Архитектурная витрина",
+        "repoCtaType": "showcase",
+        "secondaryActionType": "live",
+        "secondarySlideIndex": null,
+        "statusBadge": "Продакшн · Проприетарное ядро",
         "statusTone": "emerald",
-        "privateSourceLabel": null,
+        "kpis": [],
         "gallery": [
           {
             "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
@@ -219,21 +333,20 @@
       },
       {
         "id": "elevator-iot-telemetry",
+        "featured": false,
         "title": "IoT Elevator Telemetry",
         "shortTitle": "IoT Телеметрия лифтов",
-        "domainLabel": "Публикация • DSEA 2026",
+        "domainLabel": "Исследование DSEA 2026 и IoT",
         "role": "Инженер программного и аппаратного обеспечения",
         "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
-        "link": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
-        "demo": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry/releases",
-        "repoLabelKey": "architectureBtn",
-        "isPrivate": false,
-        "statusBadge": "Опубликованное исследование • DSEA 2026",
+        "repoCtaType": "showcase",
+        "secondaryActionType": "certificate",
+        "secondarySlideIndex": 5,
+        "statusBadge": "Исследование DSEA 2026 · Проприетарное ядро",
         "statusTone": "cyan",
-        "privateSourceLabel": null,
+        "kpis": [],
         "gallery": [
           {
             "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
@@ -283,7 +396,7 @@
           {
             "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
             "alt": "Официальный сертификат презентации доклада DSEA 2026 с регистрацией ISC и DOR",
-            "caption": "Сертификат конференции DSEA 2026 — Рецензируемая публикация с официальной регистрацией ISC (05260-86330) и верифицированным DOR.",
+            "caption": "Сертификат конференции DSEA 2026 — Опубликованное исследование с регистрацией ISC (05260-86330) и верифицированным DOR.",
             "width": 1800,
             "height": 1273,
             "orientation": "desktop",
@@ -292,7 +405,7 @@
         ],
         "blueprint": null,
         "description": [
-          "Рецензируемая архитектура телеметрии Hardware-to-Cloud (DSEA 2026), объединяющая 8-канальную опторазвязку PC817 и битовое декодирование C++/Arduino (< 2 мс, 0% ошибок извлечения) с доставкой по MQTT и WebSockets менее 50 мс.",
+          "Опубликованная архитектура телеметрии Hardware-to-Cloud (DSEA 2026), объединяющая 8-канальную опторазвязку PC817 и битовое декодирование C++/Arduino (< 2 мс, 0% ошибок извлечения) с доставкой по MQTT и WebSockets менее 50 мс.",
           "Контейнерный периферийный стек (Mosquitto, FastAPI, non-root Nginx) в связке с клиентом Flutter 3 Dark NOC: словарь 38 кодов сбоев, 30-секундный Watchdog и неблокирующий ввод-вывод.",
           "Криптографическое хранилище резервных копий .iotbak по схеме Encrypt-then-MAC (PBKDF2-100k + AES-256-CBC + HMAC-SHA256) и HIL-верификация в Proteus VSM."
         ],
@@ -307,21 +420,20 @@
       },
       {
         "id": "taskflow-app",
+        "featured": false,
         "title": "TaskFlow Workspace",
         "shortTitle": "TaskFlow Workspace",
-        "domainLabel": "Мобильное Offline-First приложение",
+        "domainLabel": "Open-Source Offline-First приложение",
         "role": "Архитектор мобильных приложений",
-        "organization": "Productivity Application",
+        "organization": "Open-Source Productivity App",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
-        "link": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
         "liveUrl": null,
-        "demo": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases",
-        "repoLabelKey": "sourceCode",
-        "isPrivate": false,
-        "statusBadge": "Открытый репозиторий • Offline-First",
+        "repoCtaType": "source",
+        "secondaryActionType": "none",
+        "secondarySlideIndex": null,
+        "statusBadge": "Open Source · Offline-First",
         "statusTone": "gold",
-        "privateSourceLabel": null,
+        "kpis": [],
         "gallery": [],
         "blueprint": {
           "heading": "Архитектурная схема Clean Architecture TaskFlow",
@@ -362,21 +474,20 @@
       },
       {
         "id": "edgenet-platform",
+        "featured": false,
         "title": "EdgeNet — Платформа контроля доступа и управления Multi-WAN на периферии сети",
         "shortTitle": "EdgeNet",
         "domainLabel": "Периферийная сеть и Multi-WAN",
         "role": "Ведущий системный архитектор и Full-Stack инженер",
         "organization": "Платформа управления периферийной сетью",
         "githubUrl": null,
-        "link": null,
         "liveUrl": null,
-        "demo": null,
-        "releaseUrl": null,
-        "repoLabelKey": "privateSourceBadge",
-        "isPrivate": true,
-        "statusBadge": "В эксплуатации • Закрытый код (рецензирование)",
-        "statusTone": "gold",
-        "privateSourceLabel": "Закрытый исходный код · Рецензирование",
+        "repoCtaType": "none",
+        "secondaryActionType": "walkthrough",
+        "secondarySlideIndex": null,
+        "statusBadge": "В эксплуатации · Проприетарное ядро",
+        "statusTone": "emerald",
+        "kpis": [],
         "gallery": [
           {
             "src": "/images/projects/edgenet/admin-overview.png",

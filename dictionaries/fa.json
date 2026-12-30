@@ -6,15 +6,15 @@
     "contact": "تماس با من",
     "allProjects": "همه پروژه‌ها",
     "liveDemo": "پیش‌نمایش زنده",
-    "sourceCode": "سورس کد",
-    "architectureBtn": "معماری و مستندات",
+    "sourceCode": "کد منبع (GitHub)",
+    "architectureBtn": "ویترین معماری (GitHub)",
     "viewDetails": "جزییات"
   },
   "hero": {
     "statusBadge": "آماده همکاری در پروژه‌های سازمانی",
     "titlePrefix": "معمار نرم‌افزار و ",
     "titleHighlight": "توسعه‌دهنده فول‌استک",
-    "description": "طراحی و پیاده‌سازی سیستم‌های مقیاس‌پذیر، امن و پرفورمنس‌محور مبتنی بر Clean Architecture، با تمرکز بر اکوسیستم‌های Next.js، Go، FastAPI و Flutter در کلاس سازمانی.",
+    "description": "طراحی و پیاده‌سازی سیستم‌های مقیاس‌پذیر، امن و پرفورمنس‌محور مبتنی بر Clean Architecture، با تمرکز بر اکوسیستم‌های Next.js، NestJS، Go، FastAPI و Flutter در کلاس سازمانی.",
     "projectsBtn": "مشاهده پروژه‌ها",
     "resumeBtn": "دانلود رزومه",
     "terminal": {
@@ -38,7 +38,7 @@
     "offlineFirstDesc": "طراحی سیستم‌های موبایل و کلاینت تاب‌آور که در شرایط قطع اتصال شبکه بدون اختلال عمل کرده و پس از بازگشت ارتباط، همگام‌سازی قطعی دارند.",
     "hardwareCloudBadge": "هم‌افزایی End-to-End",
     "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "تسلط یکپارچه End-to-End از پردازش سیگنال‌های سطح‌پایین سخت‌افزار با C++ و Arduino تا استقرار کانتینری Go، FastAPI و Next.js در کلاس سازمانی."
+    "hardwareCloudDesc": "تسلط یکپارچه End-to-End از پردازش سیگنال‌های سطح‌پایین سخت‌افزار با C++ و Arduino تا استقرار کانتینری Go، NestJS، FastAPI و Next.js در کلاس سازمانی."
   },
   "skills": {
     "header": {
@@ -81,6 +81,7 @@
         "skills": [
           "Python",
           "FastAPI",
+          "NestJS",
           "Go",
           "PostgreSQL",
           "Redis",
@@ -112,16 +113,15 @@
     "header": {
       "title": "پروژه‌های برجسته",
       "accentWord": "برجسته",
-      "subtitle": "معماری‌های سازمانی ممیزی‌شده، پژوهش‌های منتشرشده IoT و سامانه‌های تاب‌آور لبه"
+      "subtitle": "معماری‌های سازمانی ممیزی‌شده، دستیار هوشمند حاکمیتی، پژوهش‌های منتشرشده IoT و سامانه‌های تاب‌آور لبه"
     },
-    "sourceCode": "سورس کد",
-    "architectureBtn": "معماری و مستندات",
+    "flagshipLabel": "پروژه شاخص پرچم‌دار",
+    "sourceCode": "کد منبع (GitHub)",
+    "showcaseBtn": "ویترین معماری (GitHub)",
     "liveDemo": "پیش‌نمایش زنده",
-    "downloadRelease": "دانلود نسخه (Release)",
-    "viewDetails": "مشاهده جزییات",
-    "productionBadge": "پروداکشن • ویترین معماری",
-    "publicRepoBadge": "مخزن عمومی • Offline-First",
-    "privateSourceBadge": "کد منبع خصوصی · داوری علمی",
+    "inspectGalleryBtn": "مشاهده گالری رابط کاربری",
+    "dseaCertBtn": "گالری و گواهی DSEA 2026",
+    "walkthroughBtn": "درخواست جلسه فنی و دمو",
     "previewUi": "بزرگ‌نمایی پیش‌نمایش رابط کاربری",
     "closePreview": "بستن پیش‌نمایش",
     "prevSlide": "اسلاید قبلی",
@@ -129,22 +129,136 @@
     "blueprintBadge": "معماری و مشخصات فنی",
     "items": [
       {
+        "id": "meridian",
+        "featured": true,
+        "title": "Meridian — سیستم‌عامل رزرواسیون سازمانی چندمستأجری و دستیار هوش مصنوعی حاکمیتی",
+        "shortTitle": "Meridian",
+        "domainLabel": "SaaS چندمستأجری و AI حاکمیتی",
+        "role": "معمار ارشد سیستم‌ها و راهبر فول‌استک",
+        "organization": "پلتفرم سازمانی SaaS (v3.0.0)",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
+        "liveUrl": null,
+        "repoCtaType": "showcase",
+        "secondaryActionType": "gallery",
+        "secondarySlideIndex": 0,
+        "statusBadge": "پرچم‌دار سازمانی · هسته تجاری خصوصی",
+        "statusTone": "gold",
+        "kpis": [
+          {
+            "value": "274 / 274",
+            "label": "تست CI (Vitest + E2E)"
+          },
+          {
+            "value": "45 RLS",
+            "label": "جدول ایزوله FORCE RLS"
+          },
+          {
+            "value": ">= 100 RPS",
+            "label": "صفر تداخل رزرو"
+          },
+          {
+            "value": "124 Paths",
+            "label": "OpenAPI 3.1 · 291 چک زیرساخت"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/images/projects/meridian/01-public-booking-portal.png",
+            "alt": "نمای دسکتاپ پورتال رزرواسیون اختصاصی Meridian با گردش کار چندمرحله‌ای و تقویم جلالی",
+            "caption": "پورتال رزرواسیون White-Label (1440×900) — انتخاب چندمرحله‌ای خدمات، محاسبه بیعانه و زمان‌بندی دوزبانه جلالی و میلادی.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/02-operational-timeline.png",
+            "alt": "تایم‌لاین عملیاتی رزرواسیون چندمتخصصی و ثبت نوبت حضوری در Meridian",
+            "caption": "تایم‌لاین عملیاتی نوبت‌ها — نمای روزانه و هفتگی چندمتخصصی، ثبت سریع نوبت حضوری و جلوگیری قطعی از تداخل زمانی.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/03-governed-ai-copilot.png",
+            "alt": "پنل دستیار هوشمند حاکمیتی Meridian شامل تحلیل شفاف ریسک عدم حضور و کنترل بودجه FinOps",
+            "caption": "دستیار هوش مصنوعی حاکمیتی — RAG ایزوله‌شده با pg_trgm و RLS، حذف PII پیش از ارسال، تحلیل شفاف ریسک عدم حضور و قفل بودجه FinOps.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/04-financial-reports.png",
+            "alt": "گزارش‌های مالی چندارزی مبتنی بر دفترکل تغییرناپذیر در Meridian",
+            "caption": "گزارش‌های مالی چندارزی تغییرناپذیر — نمودارهای درآمدی بر پایه MoneyAmount از نوع bigint بدون خطای اعشار و نمای mv_daily_tenant_metrics.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/05-enterprise-settings-vault.png",
+            "alt": "تنظیمات سازمانی Meridian شامل گاوصندوق AES-256-GCM، احراز هویت TOTP و وب‌هوک‌های امن",
+            "caption": "تنظیمات امنیتی و گاوصندوق — مخزن کلیدهای Write-Only با AES-256-GCM، احراز هویت دوعاملی TOTP و وب‌هوک‌های محافظت‌شده با SSRF Guard.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/06-super-admin-plane.png",
+            "alt": "کنسول ایزوله سوپرادمین SaaS در Meridian شامل نمای FinOps و ممیزی سراسری",
+            "caption": "کنترل‌پلین ایزوله سوپرادمین — لایه مجزای JWT و کوکی برای پایش درآمد FinOps، مدیریت پلن مستأجران و لاگ‌های ممیزی تغییرناپذیر.",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/01b-public-booking-mobile-rtl.png",
+            "alt": "نمای موبایل RTL پورتال رزرواسیون Meridian در عرض 360 پیکسل",
+            "caption": "اپلیکیشن PWA موبایل RTL (360×800) — بدون سرریز افقی، دارای Nonce CSP اختصاصی به ازای هر درخواست و صفر ذخیره در مرورگر.",
+            "width": 360,
+            "height": 800,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
+        ],
+        "blueprint": null,
+        "description": [
+          "سیستم‌عامل رزرواسیون سازمانی چندمستأجری و دستیار هوش مصنوعی حاکمیتی در قالب مونوریپوی سخت‌گیرانه TypeScript با NestJS 11، Fastify 5، Next.js 15، React 19، PostgreSQL 16، PgBouncer، Redis 7 و Nginx TLS 1.3.",
+          "ایزولاسیون fail-closed چندمستأجری در دیتابیس با 45 جدول FORCE RLS به همراه 6 جدول کنترل‌پلین، 16 مایگریشن Pure-LF، دفترکل چندارزی تغییرناپذیر bigint با 8 تریگر و صفر تداخل رزرو به کمک btree_gist تحت بار بالای 100 RPS.",
+          "دستیار هوش مصنوعی حاکمیتی با RAG ایزوله pg_trgm، فیلتر PII پیش از خروج، قفل بودجه FinOps با pg_advisory_xact_lock، گیت‌وی بدون دیتابیس Telegram/Bale، تعداد 274 تست سبز CI شامل 262 تست Vitest و 12 تست Chromium E2E، تعداد 124 مسیر OpenAPI 3.1.0 و 291 چک زیرساخت سبز با OVER_450 = 0."
+        ],
+        "techStack": [
+          "NestJS 11",
+          "Fastify 5",
+          "Next.js 15",
+          "React 19",
+          "PostgreSQL 16",
+          "PgBouncer",
+          "Redis 7",
+          "Nginx TLS 1.3"
+        ]
+      },
+      {
         "id": "elevator-ecosystem",
+        "featured": false,
         "title": "Elevator Ecosystem Monorepo",
         "shortTitle": "اکوسیستم آسانرو",
         "domainLabel": "ERP سازمانی و تجارت الکترونیک",
         "role": "Lead Full-Stack Developer & System Architect",
         "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
-        "link": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
-        "demo": "https://web-portal-ivory-nine.vercel.app/",
-        "releaseUrl": null,
-        "repoLabelKey": "architectureBtn",
-        "isPrivate": false,
-        "statusBadge": "پروداکشن • ویترین معماری",
+        "repoCtaType": "showcase",
+        "secondaryActionType": "live",
+        "secondarySlideIndex": null,
+        "statusBadge": "پروداکشن · هسته تجاری خصوصی",
         "statusTone": "emerald",
-        "privateSourceLabel": null,
+        "kpis": [],
         "gallery": [
           {
             "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
@@ -204,8 +318,8 @@
         "blueprint": null,
         "description": [
           "مونوریپوی تجاری چندزبانه یکپارچه‌کننده پورتال وب Next.js 14، اپلیکیشن موبایل Offline-First با Flutter برای تکنسین‌های میدانی، هسته ERP با FastAPI و سرویس ربات Telegram/Bale.",
-          "معماری ایزوله Dual-DB روی PostgreSQL 16 (دیتابیس‌های elevator_db و shopbot_db با 0 کوئری بین‌دیتابیسی و 17 مایگریشن Alembic) متصل‌شده از طریق پل Zero-Trust S2S REST Bridge (همگام‌سازی پرسنل مبتنی بر bcrypt، مقایسه امن hmac.compare_digest و بوت‌استرپ ادمین از محیط).",
-          "تاب‌آوری هم‌زمانی بالا با Redis 7 Redlock (اسکریپت اتمیک Lua)، الگوی Transactional Outbox (SKIP LOCKED)، 83 اندپوینت REST به همراه 2 سرویس gRPC و 40 فایل تست خودکار (146 کیس تست)."
+          "معماری ایزوله Dual-DB روی PostgreSQL 16 با دو پایگاه‌داده مجزای elevator_db و shopbot_db، صفر کوئری بین‌دیتابیسی و 17 مایگریشن Alembic؛ متصل‌شده از طریق پل Zero-Trust S2S REST Bridge با همگام‌سازی پرسنل مبتنی بر bcrypt، مقایسه امن hmac.compare_digest و بوت‌استرپ ادمین از محیط.",
+          "تاب‌آوری هم‌زمانی بالا با قفل توزیع‌شده Redis 7 Redlock مبتنی بر اسکریپت اتمیک Lua، الگوی Transactional Outbox با قفل ردیفی SKIP LOCKED، مجموعاً 83 اندپوینت REST به همراه 2 سرویس gRPC و 40 فایل تست خودکار شامل 146 کیس تست."
         ],
         "techStack": [
           "Next.js 14",
@@ -219,21 +333,20 @@
       },
       {
         "id": "elevator-iot-telemetry",
+        "featured": false,
         "title": "IoT Elevator Telemetry",
         "shortTitle": "تله‌متری IoT آسانسور",
-        "domainLabel": "پژوهش منتشرشده • DSEA 2026",
+        "domainLabel": "پژوهش DSEA 2026 و IoT",
         "role": "Hardware & IoT Systems Engineer",
         "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
-        "link": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
-        "demo": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry/releases",
-        "repoLabelKey": "architectureBtn",
-        "isPrivate": false,
-        "statusBadge": "پژوهش منتشرشده • DSEA 2026",
+        "repoCtaType": "showcase",
+        "secondaryActionType": "certificate",
+        "secondarySlideIndex": 5,
+        "statusBadge": "پژوهش DSEA 2026 · هسته تجاری خصوصی",
         "statusTone": "cyan",
-        "privateSourceLabel": null,
+        "kpis": [],
         "gallery": [
           {
             "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
@@ -283,7 +396,7 @@
           {
             "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
             "alt": "گواهی رسمی ارائه مقاله در کنفرانس بین‌المللی DSEA 2026 با شناسه ISC و DOR",
-            "caption": "گواهی رسمی کنفرانس DSEA 2026 — مقاله داوری‌شده و ثبت‌شده در ISC (مجوز 05260-86330 و شناسه DOR تاییدشده).",
+            "caption": "گواهی رسمی کنفرانس DSEA 2026 — پژوهش منتشرشده و ثبت‌شده در ISC با مجوز 05260-86330 و شناسه DOR تاییدشده.",
             "width": 1800,
             "height": 1273,
             "orientation": "desktop",
@@ -292,9 +405,9 @@
         ],
         "blueprint": null,
         "description": [
-          "معماری تله‌متری Hardware-to-Cloud داوری و منتشرشده در کنفرانس DSEA 2026 با ایزولاسیون گالوانیک ۸کاناله PC817، رمزگشایی بیتی C++ در Arduino (تاخیر زیر 2 ms و نرخ خطای 0%) و مخابره زیر 50 ms روی MQTT و WebSockets.",
+          "معماری تله‌متری Hardware-to-Cloud منتشرشده در کنفرانس DSEA 2026 با ایزولاسیون گالوانیک ۸کاناله PC817، رمزگشایی بیتی C++ در Arduino با تاخیر زیر 2 ms و نرخ خطای 0% و مخابره زیر 50 ms روی MQTT و WebSockets.",
           "استک کانتینری لبه متشکل از Mosquitto، FastAPI و Nginx غیرریشه‌ای در کنار کلاینت Flutter 3 با فرهنگ 38 کد خطا، Watchdog تولیدی 30 s و روتین‌های (Non-blocking I/O).",
-          "گاوصندوق پشتیبان Encrypt-then-MAC با فرمت .iotbak (PBKDF2-100k + AES-256-CBC + HMAC-SHA256) و راستی‌آزمایی سخت‌افزار در حلقه در محیط Proteus VSM."
+          "گاوصندوق پشتیبان Encrypt-then-MAC با فرمت .iotbak مبتنی بر PBKDF2-100k، AES-256-CBC و HMAC-SHA256 به همراه راستی‌آزمایی سخت‌افزار در حلقه در محیط Proteus VSM."
         ],
         "techStack": [
           "C++",
@@ -307,21 +420,20 @@
       },
       {
         "id": "taskflow-app",
+        "featured": false,
         "title": "TaskFlow Workspace",
         "shortTitle": "TaskFlow Workspace",
-        "domainLabel": "اپلیکیشن موبایل Offline-First",
+        "domainLabel": "اپلیکیشن متن‌باز Offline-First",
         "role": "Mobile Application Architect",
-        "organization": "Productivity Application",
+        "organization": "Open-Source Productivity App",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
-        "link": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
         "liveUrl": null,
-        "demo": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases",
-        "repoLabelKey": "sourceCode",
-        "isPrivate": false,
-        "statusBadge": "مخزن عمومی • Offline-First",
+        "repoCtaType": "source",
+        "secondaryActionType": "none",
+        "secondarySlideIndex": null,
+        "statusBadge": "متن‌باز · آفلاین‌فرست",
         "statusTone": "gold",
-        "privateSourceLabel": null,
+        "kpis": [],
         "gallery": [],
         "blueprint": {
           "heading": "بلوپرینت معماری تمیز TaskFlow",
@@ -362,21 +474,20 @@
       },
       {
         "id": "edgenet-platform",
+        "featured": false,
         "title": "EdgeNet — سامانه یکپارچه مدیریت شبکه، کنترل دسترسی و ارکستراسیون چند-WAN",
         "shortTitle": "EdgeNet",
         "domainLabel": "شبکه لبه و ارکستراسیون چند-WAN",
         "role": "معمار ارشد سیستم‌ها و توسعه‌دهنده فول‌استک",
         "organization": "پلتفرم مدیریت شبکه لبه",
         "githubUrl": null,
-        "link": null,
         "liveUrl": null,
-        "demo": null,
-        "releaseUrl": null,
-        "repoLabelKey": "privateSourceBadge",
-        "isPrivate": true,
-        "statusBadge": "عملیاتی • سورس خصوصی (داوری علمی)",
-        "statusTone": "gold",
-        "privateSourceLabel": "کد منبع خصوصی · در دست داوری علمی",
+        "repoCtaType": "none",
+        "secondaryActionType": "walkthrough",
+        "secondarySlideIndex": null,
+        "statusBadge": "عملیاتی · هسته تجاری خصوصی",
+        "statusTone": "emerald",
+        "kpis": [],
         "gallery": [
           {
             "src": "/images/projects/edgenet/admin-overview.png",
@@ -417,7 +528,7 @@
         ],
         "blueprint": null,
         "description": [
-          "سامانه یکپارچه مدیریت شبکه و کنترل دسترسی تحت وب با Go و React/TypeScript برای تجهیزات لبه شبکه با منابع محدود؛ شامل پورتال احراز هویت و مدیریت سهمیه، ارکستراسیون چند-WAN و VPN، داشبوردهای پایش لحظه‌ای، (RBAC) همراه با 2FA و رابط کاربری آفلاین (RTL/LTR)."
+          "سامانه یکپارچه مدیریت شبکه و کنترل دسترسی تحت وب با Go و React/TypeScript برای تجهیزات لبه شبکه با منابع محدود؛ شامل پورتال احراز هویت و مدیریت سهمیه، ارکستراسیون چند-WAN و VPN، داشبوردهای پایش لحظه‌ای، کنترل دسترسی (RBAC) و 2FA و رابط کاربری آفلاین (RTL/LTR)."
         ],
         "techStack": [
           "Go",

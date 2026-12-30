@@ -5,22 +5,33 @@ import Image from "next/image";
 import HighlightedText from "@/components/ui/HighlightedText";
 import type { ProjectGallerySlide } from "@/lib/dictionary";
 
+export const OPEN_PROJECT_GALLERY_EVENT = "open-project-gallery";
+
+export interface OpenProjectGalleryDetail {
+  galleryId: string;
+  slideIndex?: number;
+}
+
 export interface ProjectGalleryLightboxProps {
+  galleryId: string;
   slides: ProjectGallerySlide[];
   title: string;
   previewLabel: string;
   closeLabel: string;
   prevLabel: string;
   nextLabel: string;
+  isFlagship?: boolean;
 }
 
 export default function ProjectGalleryLightbox({
+  galleryId,
   slides,
   title,
   previewLabel,
   closeLabel,
   prevLabel,
   nextLabel,
+  isFlagship = false,
 }: ProjectGalleryLightboxProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const titleId = useId();
@@ -31,6 +42,19 @@ export default function ProjectGalleryLightbox({
   const coverSlide = slides[0];
   const activeSlide = slides[safeIndex];
 
+  const openDialog = useCallback(
+    (startIndex = 0) => {
+      if (totalSlides === 0) return;
+      const bounded = Math.max(0, Math.min(startIndex, totalSlides - 1));
+      setActiveIndex(bounded);
+      const dialog = dialogRef.current;
+      if (dialog && !dialog.open) {
+        dialog.showModal();
+      }
+    },
+    [totalSlides]
+  );
+
   const goPrev = useCallback(() => {
     if (totalSlides <= 1) return;
     setActiveIndex((prev) => (prev - 1 + totalSlides) % totalSlides);
@@ -40,6 +64,23 @@ export default function ProjectGalleryLightbox({
     if (totalSlides <= 1) return;
     setActiveIndex((prev) => (prev + 1) % totalSlides);
   }, [totalSlides]);
+
+  useEffect(() => {
+    const handleExternalOpen = (event: Event) => {
+      const customEvent = event as CustomEvent<OpenProjectGalleryDetail>;
+      if (customEvent.detail?.galleryId === galleryId) {
+        openDialog(customEvent.detail.slideIndex ?? 0);
+      }
+    };
+
+    window.addEventListener(OPEN_PROJECT_GALLERY_EVENT, handleExternalOpen);
+    return () => {
+      window.removeEventListener(
+        OPEN_PROJECT_GALLERY_EVENT,
+        handleExternalOpen
+      );
+    };
+  }, [galleryId, openDialog]);
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -117,14 +158,6 @@ export default function ProjectGalleryLightbox({
     return null;
   }
 
-  const openDialog = (startIndex = 0) => {
-    setActiveIndex(startIndex);
-    const dialog = dialogRef.current;
-    if (dialog && !dialog.open) {
-      dialog.showModal();
-    }
-  };
-
   const isCoverContain = coverSlide.fit === "contain";
   const isActiveMobile =
     activeSlide.orientation === "mobile" ||
@@ -137,7 +170,11 @@ export default function ProjectGalleryLightbox({
         type="button"
         onClick={() => openDialog(0)}
         aria-label={`${previewLabel}: ${title}`}
-        className="group/preview relative block w-full min-w-0 overflow-hidden rounded-xl border border-gold/20 bg-navy-dark/90 shadow-md shadow-navy-dark/60 transition-all duration-300 hover:border-gold/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold cursor-zoom-in text-start"
+        className={`group/preview relative block w-full min-w-0 overflow-hidden rounded-xl border bg-navy-dark/90 shadow-md shadow-navy-dark/60 transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold cursor-zoom-in text-start ${
+          isFlagship
+            ? "border-gold/35 hover:border-gold/70 shadow-xl shadow-black/50"
+            : "border-gold/20 hover:border-gold/50"
+        }`}
       >
         <div
           className={`relative aspect-[16/10] w-full overflow-hidden ${
@@ -149,7 +186,12 @@ export default function ProjectGalleryLightbox({
             alt={coverSlide.alt}
             width={coverSlide.width}
             height={coverSlide.height}
-            sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 560px"
+            sizes={
+              isFlagship
+                ? "(max-width: 1024px) 100vw, 680px"
+                : "(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 560px"
+            }
+            priority={isFlagship}
             className={`block h-full w-full transition-transform duration-500 group-hover/preview:scale-[1.03] ${
               isCoverContain
                 ? "object-contain p-2 bg-[#e8e8df]/95"
@@ -164,7 +206,7 @@ export default function ProjectGalleryLightbox({
           {/* Slide Count Badge */}
           <span
             dir="ltr"
-            className="pointer-events-none absolute top-2.5 start-2.5 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-navy-dark/85 px-2.5 py-1 text-[11px] font-mono font-semibold text-slate-200 backdrop-blur-md"
+            className="pointer-events-none absolute top-2.5 start-2.5 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-navy-dark/90 px-2.5 py-1 text-[11px] font-mono font-semibold text-slate-200 backdrop-blur-md"
           >
             <svg
               className="h-3.5 w-3.5 text-gold shrink-0"

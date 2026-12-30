@@ -6,15 +6,15 @@
     "contact": "联系我",
     "allProjects": "全部项目",
     "liveDemo": "在线演示",
-    "sourceCode": "源代码",
-    "architectureBtn": "架构与设计文档",
+    "sourceCode": "源代码 (GitHub)",
+    "architectureBtn": "架构展示仓库 (GitHub)",
     "viewDetails": "详情"
   },
   "hero": {
     "statusBadge": "可承接企业级项目",
     "titlePrefix": "软件架构师 & ",
     "titleHighlight": "全栈开发工程师",
-    "description": "基于整洁架构（Clean Architecture）设计与实现高扩展、高安全与高性能系统，深耕企业级 Next.js、Go、FastAPI 与 Flutter 生态。",
+    "description": "基于整洁架构（Clean Architecture）设计与实现高扩展、高安全与高性能系统，深耕企业级 Next.js、NestJS、Go、FastAPI 与 Flutter 生态。",
     "projectsBtn": "查看项目",
     "resumeBtn": "下载简历",
     "terminal": {
@@ -38,7 +38,7 @@
     "offlineFirstDesc": "构建离线优先的高韧性移动与边缘系统，在断网环境下无缝运行并在网络恢复后实现确定性同步。",
     "hardwareCloudBadge": "端云一体化",
     "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "全栈打通从 C++/Arduino 底层硬件遥测到 Go、FastAPI 与 Next.js 容器化生产部署。"
+    "hardwareCloudDesc": "全栈打通从 C++/Arduino 底层硬件遥测到 Go、NestJS、FastAPI 与 Next.js 容器化生产部署。"
   },
   "skills": {
     "header": {
@@ -81,6 +81,7 @@
         "skills": [
           "Python",
           "FastAPI",
+          "NestJS",
           "Go",
           "PostgreSQL",
           "Redis",
@@ -112,16 +113,15 @@
     "header": {
       "title": "精选项目",
       "accentWord": "精选",
-      "subtitle": "经过审计的企业级架构、已发表物联网研究与高韧性边缘系统"
+      "subtitle": "经过审计的企业级架构、治理型 AI 平台、已发表物联网研究与高韧性边缘系统"
     },
-    "sourceCode": "源代码",
-    "architectureBtn": "架构与设计文档",
+    "flagshipLabel": "旗舰代表作品",
+    "sourceCode": "源代码 (GitHub)",
+    "showcaseBtn": "架构展示仓库 (GitHub)",
     "liveDemo": "在线演示",
-    "downloadRelease": "下载发布版本",
-    "viewDetails": "查看详情",
-    "productionBadge": "生产级 • 架构展示",
-    "publicRepoBadge": "开源仓库 • Offline-First",
-    "privateSourceBadge": "私有源码 · 同行评审",
+    "inspectGalleryBtn": "查看界面画廊",
+    "dseaCertBtn": "DSEA 2026 证书与画廊",
+    "walkthroughBtn": "预约技术演示与交流",
     "previewUi": "放大预览界面画廊",
     "closePreview": "关闭预览",
     "prevSlide": "上一张",
@@ -129,22 +129,136 @@
     "blueprintBadge": "架构蓝图",
     "items": [
       {
+        "id": "meridian",
+        "featured": true,
+        "title": "Meridian — 多租户企业级预约操作系统与治理型 AI 副驾驶",
+        "shortTitle": "Meridian",
+        "domainLabel": "多租户 SaaS 与治理型 AI",
+        "role": "首席系统架构师与全栈负责人",
+        "organization": "企业级 SaaS 平台 (v3.0.0)",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
+        "liveUrl": null,
+        "repoCtaType": "showcase",
+        "secondaryActionType": "gallery",
+        "secondarySlideIndex": 0,
+        "statusBadge": "企业级旗舰系统 · 专有商业核心",
+        "statusTone": "gold",
+        "kpis": [
+          {
+            "value": "274 / 274",
+            "label": "CI 测试通过 (Vitest + E2E)"
+          },
+          {
+            "value": "45 RLS",
+            "label": "FORCE RLS 隔离表"
+          },
+          {
+            "value": ">= 100 RPS",
+            "label": "零重复预约冲突"
+          },
+          {
+            "value": "124 Paths",
+            "label": "OpenAPI 3.1 · 291 项基建校验"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/images/projects/meridian/01-public-booking-portal.png",
+            "alt": "Meridian 白标预约门户桌面端界面，支持多步骤服务预订与 RTL 布局",
+            "caption": "白标预约门户（1440×900）— 多步骤服务预约、定金核算与波斯/公历双语排期。",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/02-operational-timeline.png",
+            "alt": "Meridian 多服务人员运营时间轴与现场预约排程看板",
+            "caption": "运营排期时间轴 — 多专家日/周视图排班、到店快速建单与实时时段冲突防护。",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/03-governed-ai-copilot.png",
+            "alt": "Meridian 治理型 AI 副驾驶面板，展示可解释爽约风险评分与 FinOps 预算管控",
+            "caption": "治理型 AI 副驾驶 — 基于 RLS 隔离的 pg_trgm RAG、出站 PII 脱敏、可解释爽约风险（84/100）与 FinOps 预算熔断。",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/04-financial-reports.png",
+            "alt": "Meridian 基于不可变多币种账本的财务分析仪表盘",
+            "caption": "不可变多币种财务报表 — 零浮点 bigint MoneyAmount 账本与 mv_daily_tenant_metrics 物化视图驱动图表。",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/05-enterprise-settings-vault.png",
+            "alt": "Meridian 企业级设置与只写 AES-256-GCM 密钥库、TOTP MFA 及出站 Webhook",
+            "caption": "企业安全与密钥库 — 只写 AES-256-GCM 租户密钥库、RFC 6238 TOTP MFA 与双阶段 SSRF 防护 Webhook。",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/06-super-admin-plane.png",
+            "alt": "Meridian 隔离的 SaaS 超级管理员控制平面与 FinOps 审计台",
+            "caption": "隔离 SaaS 控制平面 — 独立 JWT 受众与 Cookie 域，统管平台 FinOps MRR、租户套餐与不可变审计日志。",
+            "width": 1440,
+            "height": 900,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/meridian/01b-public-booking-mobile-rtl.png",
+            "alt": "Meridian 360x800 移动端 RTL 响应式预约界面",
+            "caption": "移动端 RTL 客户 PWA（360×800）— 零横向溢出、逐请求 Nonce CSP 与零浏览器本地存储痕迹。",
+            "width": 360,
+            "height": 800,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
+        ],
+        "blueprint": null,
+        "description": [
+          "多租户企业级预约操作系统与治理型 AI 副驾驶，采用严格 TypeScript Monorepo 架构（NestJS 11、Fastify 5、Next.js 15 / React 19、PostgreSQL 16、PgBouncer、Redis 7 与 Nginx TLS 1.3）。",
+          "失效闭环多租户数据库隔离：45 张 FORCE RLS 表 + 6 张控制平面表、16 次 Pure-LF 迁移、不可变多币种 bigint 账本（8 个触发器），并通过 btree_gist 保障高并发零重叠预约（>= 100 RPS、0 冲突）。",
+          "集成治理型 AI 副驾驶（pg_trgm RLS 隔离 RAG、出站 PII 脱敏、pg_advisory_xact_lock FinOps 预算锁）、零数据库 Telegram/Bale 渠道网关、274 / 274 项 CI 测试全绿（262 Vitest + 12 Chromium E2E）、124 个 OpenAPI 3.1.0 接口与 291 项基建校验通过（OVER_450 = 0）。"
+        ],
+        "techStack": [
+          "NestJS 11",
+          "Fastify 5",
+          "Next.js 15",
+          "React 19",
+          "PostgreSQL 16",
+          "PgBouncer",
+          "Redis 7",
+          "Nginx TLS 1.3"
+        ]
+      },
+      {
         "id": "elevator-ecosystem",
+        "featured": false,
         "title": "Elevator Ecosystem Monorepo",
         "shortTitle": "智能电梯生态",
         "domainLabel": "企业级 ERP 与电商",
         "role": "全栈开发负责人兼系统架构师",
         "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
-        "link": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
-        "demo": "https://web-portal-ivory-nine.vercel.app/",
-        "releaseUrl": null,
-        "repoLabelKey": "architectureBtn",
-        "isPrivate": false,
-        "statusBadge": "生产级 • 架构展示",
+        "repoCtaType": "showcase",
+        "secondaryActionType": "live",
+        "secondarySlideIndex": null,
+        "statusBadge": "生产系统 · 专有商业核心",
         "statusTone": "emerald",
-        "privateSourceLabel": null,
+        "kpis": [],
         "gallery": [
           {
             "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
@@ -219,21 +333,20 @@
       },
       {
         "id": "elevator-iot-telemetry",
+        "featured": false,
         "title": "IoT Elevator Telemetry",
         "shortTitle": "电梯 IoT 遥测",
-        "domainLabel": "已发表研究 • DSEA 2026",
+        "domainLabel": "DSEA 2026 研究与 IoT",
         "role": "软硬件与物联网系统工程师",
         "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
-        "link": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
-        "demo": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry/releases",
-        "repoLabelKey": "architectureBtn",
-        "isPrivate": false,
-        "statusBadge": "已发表研究 • DSEA 2026",
+        "repoCtaType": "showcase",
+        "secondaryActionType": "certificate",
+        "secondarySlideIndex": 5,
+        "statusBadge": "DSEA 2026 论文研究 · 专有商业核心",
         "statusTone": "cyan",
-        "privateSourceLabel": null,
+        "kpis": [],
         "gallery": [
           {
             "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
@@ -283,7 +396,7 @@
           {
             "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
             "alt": "DSEA 2026 国际会议官方报告证书（ISC 与 DOR 认证）",
-            "caption": "DSEA 2026 官方学术会议证书 — 同行评审发表并通过 ISC（05260-86330）及 DOR 认证。",
+            "caption": "DSEA 2026 官方学术会议证书 — 已发表并通过 ISC（05260-86330）及 DOR 官方认证。",
             "width": 1800,
             "height": 1273,
             "orientation": "desktop",
@@ -307,21 +420,20 @@
       },
       {
         "id": "taskflow-app",
+        "featured": false,
         "title": "TaskFlow Workspace",
         "shortTitle": "TaskFlow Workspace",
-        "domainLabel": "离线优先移动应用",
+        "domainLabel": "开源离线优先移动应用",
         "role": "移动应用架构师",
-        "organization": "Productivity Application",
+        "organization": "Open-Source Productivity App",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
-        "link": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
         "liveUrl": null,
-        "demo": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases",
-        "repoLabelKey": "sourceCode",
-        "isPrivate": false,
-        "statusBadge": "开源仓库 • Offline-First",
+        "repoCtaType": "source",
+        "secondaryActionType": "none",
+        "secondarySlideIndex": null,
+        "statusBadge": "开源项目 · Offline-First",
         "statusTone": "gold",
-        "privateSourceLabel": null,
+        "kpis": [],
         "gallery": [],
         "blueprint": {
           "heading": "TaskFlow 整洁架构蓝图",
@@ -362,21 +474,20 @@
       },
       {
         "id": "edgenet-platform",
+        "featured": false,
         "title": "EdgeNet — 边缘网络访问控制与 Multi-WAN 统一管理平台",
         "shortTitle": "EdgeNet",
         "domainLabel": "边缘网络与 Multi-WAN",
         "role": "首席系统架构师与全栈工程师",
         "organization": "边缘网络管理平台",
         "githubUrl": null,
-        "link": null,
         "liveUrl": null,
-        "demo": null,
-        "releaseUrl": null,
-        "repoLabelKey": "privateSourceBadge",
-        "isPrivate": true,
-        "statusBadge": "运行中 • 私有源码（同行评审）",
-        "statusTone": "gold",
-        "privateSourceLabel": "私有源码 · 同行评审中",
+        "repoCtaType": "none",
+        "secondaryActionType": "walkthrough",
+        "secondarySlideIndex": null,
+        "statusBadge": "运行中 · 专有商业核心",
+        "statusTone": "emerald",
+        "kpis": [],
         "gallery": [
           {
             "src": "/images/projects/edgenet/admin-overview.png",

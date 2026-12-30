@@ -77,9 +77,9 @@ export default function Navbar({
                   </svg>
                 </a>
 
-                {/* Clean, Scannable Projects Dropdown (Concise Name + Short Domain Label) */}
+                {/* Clean, High-Opacity Scannable Projects Dropdown (Concise Name + Short Domain Label) */}
                 <div className="absolute top-full end-0 sm:end-auto sm:start-0 pt-3 hidden group-hover:block group-focus-within:block z-50">
-                  <div className="flex flex-col w-[calc(100vw-2rem)] max-w-[340px] sm:w-[340px] max-h-[75dvh] overflow-y-auto bg-navy-light/95 backdrop-blur-2xl border border-gold/20 rounded-2xl shadow-2xl p-2 gap-1.5">
+                  <div className="flex flex-col w-[calc(100vw-2rem)] max-w-[340px] sm:w-[340px] max-h-[75dvh] overflow-y-auto bg-slate-950/95 backdrop-blur-xl border border-gold/25 rounded-2xl shadow-2xl shadow-black/80 p-2 gap-1.5">
                     {/* All Projects Header Link */}
                     <a
                       href="#projects"
