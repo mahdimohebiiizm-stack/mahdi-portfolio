@@ -78,7 +78,7 @@ function buildStructuredData(validLang: Locale, description: string) {
         inLanguage: "fa",
         publisher: {
           "@type": "Organization",
-          name: "Birjand University of Technology",
+          name: "DSEA 2026 Conference Proceedings",
         },
         isPartOf: {
           "@type": "PublicationEvent",

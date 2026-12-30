@@ -267,7 +267,7 @@ export default function Projects({ dict }: ProjectsProps) {
           />
         </FadeInUp>
 
-        {/* Full-Width Featured Flagship Project Card(s) (Meridian v3.0.0) */}
+        {/* Full-Width Featured Flagship Project Card(s) (Meridian v4.1.0) */}
         {featuredProjects.length > 0 && (
           <div className="mt-16 flex flex-col gap-8 min-w-0 max-w-full">
             {featuredProjects.map((project) => {

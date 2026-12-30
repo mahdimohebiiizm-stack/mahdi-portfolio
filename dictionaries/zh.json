@@ -139,7 +139,7 @@
         "shortTitle": "Meridian",
         "domainLabel": "多租户 SaaS 与治理型 AI",
         "role": "首席系统架构师与全栈负责人",
-        "organization": "企业级 SaaS 平台 (v3.0.0)",
+        "organization": "企业级 SaaS 平台 (v4.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
         "liveUrl": null,
         "releaseUrl": null,
@@ -150,20 +150,20 @@
         "statusTone": "gold",
         "kpis": [
           {
-            "value": "274 / 274",
-            "label": "CI 测试通过 (Vitest + E2E)"
+            "value": "55 FORCE RLS",
+            "label": "61 张表 · 23 次迁移"
           },
           {
-            "value": "45 RLS",
-            "label": "FORCE RLS 隔离表"
+            "value": "384 Tests",
+            "label": "137 测试文件 · CodeQL 0 错"
           },
           {
-            "value": ">= 100 RPS",
-            "label": "零重复预约冲突"
+            "value": "337× Write p95",
+            "label": "k6 读 6.89ms · 0 泄漏"
           },
           {
-            "value": "124 Paths",
-            "label": "OpenAPI 3.1 · 291 项基建校验"
+            "value": "403 Checks",
+            "label": "OpenAPI 3.3 (157) · AEAD S3"
           }
         ],
         "gallery": [
@@ -233,9 +233,9 @@
         ],
         "blueprint": null,
         "description": [
-          "多租户企业级预约操作系统与治理型 AI 副驾驶，采用严格 TypeScript Monorepo 架构（NestJS 11、Fastify 5、Next.js 15 / React 19、PostgreSQL 16、PgBouncer、Redis 7 与 Nginx TLS 1.3）。",
-          "失效闭环多租户数据库隔离：45 张 FORCE RLS 表 + 6 张控制平面表、16 次 Pure-LF 迁移、不可变多币种 bigint 账本（8 个触发器），并通过 btree_gist 保障高并发零重叠预约（>= 100 RPS、0 冲突）。",
-          "集成治理型 AI 副驾驶（pg_trgm RLS 隔离 RAG、出站 PII 脱敏、pg_advisory_xact_lock FinOps 预算锁）、零数据库 Telegram/Bale 渠道网关、274 / 274 项 CI 测试全绿（262 Vitest + 12 Chromium E2E）、124 个 OpenAPI 3.1.0 接口与 291 项基建校验通过（OVER_450 = 0）。"
+          "v4.1.0 多租户企业级预约操作系统与治理型 AI 副驾驶，采用严格 TypeScript Monorepo 架构（NestJS 11、Fastify 5、Next.js 15 / React 19、PostgreSQL 16、PgBouncer、Redis 7 与 Nginx TLS 1.3），提供 fa/en/ar 三语与 WCAG 2.2 AA 体验。",
+          "失效闭环数据库隔离：61 张表（55 张 FORCE RLS + 6 张控制平面表）、23 次 Pure-LF SQL 迁移、10 个不可变触发器（SQLSTATE 55000）、2 个 btree_gist 零冲突预约约束，以及 OpenAPI 3.3.0（145 个公开 / 157 个总路径、173 个操作）。",
+          "集成企业级 OIDC SSO（7/7 红队缺陷关闭）与 Partner API Keys、治理型 AI 副驾驶（pg_trgm RLS RAG + pg_advisory_xact_lock FinOps 预算锁）、实测 k6 压测（读 p95 6.89ms、0 跨租户泄漏、写 p95 提速 337×）、实测 DR 容灾演练（18/18 表 MD5 校验一致）、v4.1.0 交钥匙发布套件（403 项基建校验、双通道 tmpfs Alertmanager 与 3-2-1-1-0 AES-256-GCM 双 S3 备份），137 个测试文件 / 384 项自动化测试与 CI、CodeQL SAST 全绿。"
         ],
         "techStack": [
           "NestJS 11",
@@ -463,13 +463,13 @@
           "metrics": [
             "SQLCipher AES-256",
             "Hardware KeyStore",
-            "60 FPS UI"
+            "119 Dart Tests"
           ]
         },
         "description": [
           "基于 Flutter 与 Dart 严格遵循整洁架构（Clean Architecture）、BLoC 状态管理与 GetIt 依赖注入构建的离线优先高性能任务应用。",
           "本地 ACID 关系型存储采用 SQLCipher AES-256 静态加密，并结合 Android KeyStore 与 iOS Keychain 实现硬件级密钥保护。",
-          "流畅手势交互与动态深浅主题，零云端延迟依赖，提供自动化构建的 v1.0.0 APK 发布包与 60 FPS 零掉帧（Zero Frame Drops）体验。"
+          "通过 33 个测试文件 / 119 项自动化 Dart 测试验证，零云端延迟依赖，提供 v1.0.0 APK 发布包与 60 FPS 零掉帧体验。"
         ],
         "techStack": [
           "Flutter",

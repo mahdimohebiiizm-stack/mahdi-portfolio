@@ -139,7 +139,7 @@
         "shortTitle": "Meridian",
         "domainLabel": "SaaS چندمستأجری و AI حاکمیتی",
         "role": "معمار ارشد سیستم‌ها و راهبر فول‌استک",
-        "organization": "پلتفرم سازمانی SaaS (v3.0.0)",
+        "organization": "پلتفرم سازمانی SaaS (v4.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
         "liveUrl": null,
         "releaseUrl": null,
@@ -150,20 +150,20 @@
         "statusTone": "gold",
         "kpis": [
           {
-            "value": "274 / 274",
-            "label": "تست CI (Vitest + E2E)"
+            "value": "55 FORCE RLS",
+            "label": "61 جدول · 23 مایگریشن"
           },
           {
-            "value": "45 RLS",
-            "label": "جدول ایزوله FORCE RLS"
+            "value": "384 Tests",
+            "label": "137 فایل · CodeQL صفر خطا"
           },
           {
-            "value": ">= 100 RPS",
-            "label": "صفر تداخل رزرو"
+            "value": "337× Write p95",
+            "label": "k6 خواندن 6.89ms · صفر نشت"
           },
           {
-            "value": "124 Paths",
-            "label": "OpenAPI 3.1 · 291 چک زیرساخت"
+            "value": "403 Checks",
+            "label": "OpenAPI 3.3 (157) · بکاپ AEAD S3"
           }
         ],
         "gallery": [
@@ -233,9 +233,9 @@
         ],
         "blueprint": null,
         "description": [
-          "سیستم‌عامل رزرواسیون سازمانی چندمستأجری و دستیار هوش مصنوعی حاکمیتی در قالب مونوریپوی سخت‌گیرانه TypeScript با NestJS 11، Fastify 5، Next.js 15، React 19، PostgreSQL 16، PgBouncer، Redis 7 و Nginx TLS 1.3.",
-          "ایزولاسیون fail-closed چندمستأجری در دیتابیس با 45 جدول FORCE RLS به همراه 6 جدول کنترل‌پلین، 16 مایگریشن Pure-LF، دفترکل چندارزی تغییرناپذیر bigint با 8 تریگر و صفر تداخل رزرو به کمک btree_gist تحت بار بالای 100 RPS.",
-          "دستیار هوش مصنوعی حاکمیتی با RAG ایزوله pg_trgm، فیلتر PII پیش از خروج، قفل بودجه FinOps با pg_advisory_xact_lock، گیت‌وی بدون دیتابیس Telegram/Bale، تعداد 274 تست سبز CI شامل 262 تست Vitest و 12 تست Chromium E2E، تعداد 124 مسیر OpenAPI 3.1.0 و 291 چک زیرساخت سبز با OVER_450 = 0."
+          "نسخه v4.1.0 سیستم‌عامل رزرواسیون سازمانی چندمستأجری و دستیار هوش مصنوعی حاکمیتی در مونوریپوی سخت‌گیرانه TypeScript با NestJS 11، Fastify 5، Next.js 15، React 19، PostgreSQL 16، PgBouncer، Redis 7 و Nginx TLS 1.3 همراه با رابط سه‌زبانه fa/en/ar استاندارد WCAG 2.2 AA.",
+          "ایزولاسیون fail-closed روی 61 جدول شامل 55 جدول FORCE RLS و 6 جدول کنترل‌پلین، 23 مایگریشن Pure-LF، تعداد 10 تریگر تغییرناپذیری SQLSTATE 55000، تعداد 2 قید btree_gist ضد رزرو مضاعف و قرارداد OpenAPI 3.3.0 با 145 مسیر عمومی، 157 مسیر کل و 173 عملیات.",
+          "احراز هویت Enterprise OIDC SSO با بستن 7/7 یافته Red-Team و Partner API Keys، دستیار AI حاکمیتی با RAG ایزوله pg_trgm و قفل بودجه pg_advisory_xact_lock، اثبات زنده k6 با p95 خواندن 6.89ms، صفر نشت و بهبود 337× در p95 نوشتن، تمرین زنده DR با برابری MD5 در 18/18 جدول، کیت لانچ v4.1.0 با 403 چک زیرساخت، Alertmanager دوکاناله روی tmpfs و بکاپ 3-2-1-1-0 با AES-256-GCM دوگانه S3 به همراه 137 فایل تست و 384 تست خودکار با CI و CodeQL SAST سبز."
         ],
         "techStack": [
           "NestJS 11",
@@ -463,13 +463,13 @@
           "metrics": [
             "SQLCipher AES-256",
             "Hardware KeyStore",
-            "60 FPS UI"
+            "119 Dart Tests"
           ]
         },
         "description": [
           "اپلیکیشن موبایل Offline-First مدیریت هوشمند وظایف مبتنی بر Flutter و Dart با معماری سخت‌گیرانه Clean Architecture، مدیریت وضعیت BLoC و تزریق وابستگی GetIt DI.",
           "ماندگاری محلی ACID ایمن‌شده با رمزنگاری SQLCipher AES-256 در حالت سکون و مدیریت کلید مبتنی بر Android KeyStore و iOS Keychain.",
-          "رابط کاربری روان با تم پویا، صفر وابستگی به تاخیر ابری، انتشار خودکار APK نسخه v1.0.0 و اجرای بدون افت فریم (Zero Frame Drops) در نرخ 60 FPS."
+          "راستی‌آزمایی‌شده با 33 فایل تست و 119 تست خودکار Dart؛ بدون وابستگی به تاخیر ابری، همراه با انتشار APK نسخه v1.0.0 و اجرای روان 60 FPS."
         ],
         "techStack": [
           "Flutter",

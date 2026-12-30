@@ -139,7 +139,7 @@
         "shortTitle": "Meridian",
         "domainLabel": "SaaS متعدد المستأجرين و AI محوكم",
         "role": "مهندس معماري رئيسي وقائد Full-Stack",
-        "organization": "منصة SaaS مؤسسية (v3.0.0)",
+        "organization": "منصة SaaS مؤسسية (v4.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
         "liveUrl": null,
         "releaseUrl": null,
@@ -150,20 +150,20 @@
         "statusTone": "gold",
         "kpis": [
           {
-            "value": "274 / 274",
-            "label": "اختبارات CI (Vitest + E2E)"
+            "value": "55 FORCE RLS",
+            "label": "61 جدولاً · 23 ترحيلاً"
           },
           {
-            "value": "45 RLS",
-            "label": "جداول معزولة FORCE RLS"
+            "value": "384 Tests",
+            "label": "137 ملفاً · CodeQL صفر أخطاء"
           },
           {
-            "value": ">= 100 RPS",
-            "label": "صفر حجز مزدوج"
+            "value": "337× Write p95",
+            "label": "k6 قراءة 6.89ms · صفر تسرب"
           },
           {
-            "value": "124 Paths",
-            "label": "OpenAPI 3.1 · 291 فحص بنية"
+            "value": "403 Checks",
+            "label": "OpenAPI 3.3 (157) · AEAD S3"
           }
         ],
         "gallery": [
@@ -233,9 +233,9 @@
         ],
         "blueprint": null,
         "description": [
-          "نظام تشغيل حجوزات مؤسسي متعدد المستأجرين ومساعد ذكاء اصطناعي محوكم مبني كمستودع TypeScript صارم باستخدام NestJS 11 و Fastify 5 و Next.js 15 / React 19 و PostgreSQL 16 و PgBouncer و Redis 7 و Nginx TLS 1.3.",
-          "عزل قواعد بيانات متعدد المستأجرين بنهج fail-closed يضم 45 جدول FORCE RLS و 6 جداول لوحة تحكم، 16 ترحيل Pure-LF، دفتر أستاذ مالي متعدد العملات غير قابل للتعديل من نوع bigint بـ 8 مشغلات، وصفر حجز مزدوج عبر btree_gist بمعدل >= 100 RPS.",
-          "مساعد ذكاء اصطناعي محوكم (RAG معزول بـ pg_trgm، تنقيح PII، قفل ميزانية FinOps عبر pg_advisory_xact_lock)، بوابة Telegram/Bale بدون قاعدة بيانات، 274 / 274 اختبار CI ناجح (262 Vitest و 12 Chromium E2E)، 124 مسار OpenAPI 3.1.0 و 291 فحص بنية أخضر (OVER_450 = 0)."
+          "إصدار v4.1.0 من نظام الحجز المؤسسي متعدد المستأجرين ومساعد الذكاء الاصطناعي المحوكم في مستودع TypeScript صارم باستخدام NestJS 11 و Fastify 5 و Next.js 15 / React 19 و PostgreSQL 16 و PgBouncer و Redis 7 و Nginx TLS 1.3 مع واجهة ثلاثية اللغات fa/en/ar متوافقة مع WCAG 2.2 AA.",
+          "عزل قواعد بيانات fail-closed عبر 61 جدولاً تضم 55 جدول FORCE RLS و 6 جداول لوحة تحكم، 23 ترحيل Pure-LF، و 10 مشغلات عدم قابلية للتعديل SQLSTATE 55000، وقيدي btree_gist لمنع الحجز المزدوج، وعقود OpenAPI 3.3.0 بـ 145 مساراً عاماً و 157 مساراً إجمالياً و 173 عملية.",
+          "مصادقة Enterprise OIDC SSO بإغلاق 7/7 نتائج Red-Team ومفاتيح Partner API Keys، ومساعد AI محوكم عبر pg_trgm RLS RAG وقفل ميزانية pg_advisory_xact_lock، وإثبات k6 حي بزمن قراءة p95 = 6.89ms وصفر تسرب وتسريع 337× للكتابة، وتمرين DR حي بمطابقة MD5 لـ 18/18 جدولاً، وحزمة إطلاق v4.1.0 بـ 403 فحوص بنية و Alertmanager ثنائي القناة في tmpfs ونسخ احتياطي 3-2-1-1-0 بـ AES-256-GCM على S3 مزدوج، مع 137 ملف اختبار و 384 اختباراً و CI و CodeQL SAST خضراء."
         ],
         "techStack": [
           "NestJS 11",
@@ -463,13 +463,13 @@
           "metrics": [
             "SQLCipher AES-256",
             "Hardware KeyStore",
-            "60 FPS UI"
+            "119 Dart Tests"
           ]
         },
         "description": [
           "تطبيق جوال Offline-First عالي الأداء لإدارة المهام مطور بـ Flutter و Dart وفق Clean Architecture الصارمة وإدارة حالة BLoC وحقن التبعيات عبر GetIt DI.",
           "تخزين محلي ACID مؤمّن بتشفير SQLCipher AES-256 في حالة السكون مع إدارة مفاتيح عتادية عبر Android KeyStore و iOS Keychain.",
-          "واجهة مستخدم مرنة بسمات ديناميكية، صفر اعتماد على زمن استجابة السحابة، إصدارات APK مؤتمتة v1.0.0 وأداء مستقر بمعدل 60 FPS."
+          "موثّق بـ 33 ملف اختبار و 119 اختبار Dart مؤتمت، دون اعتماد على زمن استجابة السحابة، مع إصدارات APK v1.0.0 وأداء ثابت 60 FPS."
         ],
         "techStack": [
           "Flutter",
