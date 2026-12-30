@@ -5,18 +5,16 @@
     "projects": "پروژه‌ها",
     "contact": "تماس با من",
     "allProjects": "همه پروژه‌ها",
-    "elevatorProject": "اکوسیستم آسانرو",
     "liveDemo": "پیش‌نمایش زنده",
-    "downloadRelease": "دانلود نسخه",
     "sourceCode": "سورس کد",
-    "privateSource": "کد منبع خصوصی · در دست داوری علمی",
+    "architectureBtn": "معماری و مستندات",
     "viewDetails": "جزییات"
   },
   "hero": {
-    "statusBadge": "Available for Enterprise Projects",
+    "statusBadge": "آماده همکاری در پروژه‌های سازمانی",
     "titlePrefix": "معمار نرم‌افزار و ",
     "titleHighlight": "توسعه‌دهنده فول‌استک",
-    "description": "طراحی و پیاده‌سازی سیستم‌های مقیاس‌پذیر، امن و پرفورمنس‌محور مبتنی بر Clean Architecture، با تمرکز بر اکوسیستم‌های Next.js و Flutter در کلاس سازمانی.",
+    "description": "طراحی و پیاده‌سازی سیستم‌های مقیاس‌پذیر، امن و پرفورمنس‌محور مبتنی بر Clean Architecture، با تمرکز بر اکوسیستم‌های Next.js، Go، FastAPI و Flutter در کلاس سازمانی.",
     "projectsBtn": "مشاهده پروژه‌ها",
     "resumeBtn": "دانلود رزومه",
     "resumePdf": "نسخه PDF",
@@ -33,12 +31,16 @@
   "mindset": {
     "sectionTitle": "فلسفه و رویکرد مهندسی",
     "subtitle": "اصول معماری زیربنایی در طراحی و پیاده‌سازی سیستم‌های مقیاس‌پذیر، تاب‌آور و پایدار",
+    "pillarLabel": "اصل مهندسی",
+    "zeroDebtBadge": "کیفیت و امنیت",
     "zeroDebtTitle": "Zero Technical Debt",
-    "zeroDebtDesc": "تعهد خدشه‌ناپذیر به معماری تمیز (Clean Architecture)، Type-Safety کامل و کدبیس‌های بدون باگ و با مقیاس‌پذیری بالا.",
+    "zeroDebtDesc": "تعهد به معماری تمیز (Clean Architecture)، Type-Safety سخت‌گیرانه، راستی‌آزمایی با تست‌های خودکار و امنیت دفاع در عمق برای خلق سیستم‌های پایدار و بدون بدهی فنی.",
+    "offlineFirstBadge": "پایداری لبه",
     "offlineFirstTitle": "Offline-First Architecture",
-    "offlineFirstDesc": "طراحی سیستم‌های موبایل و کلاینت تاب‌آور که در شرایط قطع اتصال شبکه بدون اختلال کار کرده و هماهنگ‌سازی پایدار دارند.",
+    "offlineFirstDesc": "طراحی سیستم‌های موبایل و کلاینت تاب‌آور که در شرایط قطع اتصال شبکه بدون اختلال عمل کرده و پس از بازگشت ارتباط، همگام‌سازی قطعی دارند.",
+    "hardwareCloudBadge": "هم‌افزایی End-to-End",
     "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "تسلط یکپارچه End-to-End از پردازش سیگنال‌های سطح‌پایین سخت‌افزار با C++ و Arduino تا استقرار ابری در کلاس جهانی با Next.js و FastAPI."
+    "hardwareCloudDesc": "تسلط یکپارچه End-to-End از پردازش سیگنال‌های سطح‌پایین سخت‌افزار با C++ و Arduino تا استقرار کانتینری Go، FastAPI و Next.js در کلاس سازمانی."
   },
   "skills": {
     "header": {
@@ -54,47 +56,55 @@
         "skills": [
           "Next.js",
           "React",
-          "Tailwind v4",
           "TypeScript",
-          "PWA (Progressive Web App)",
+          "Tailwind v4",
+          "Multi-Locale i18n",
+          "PWA",
           "UI/UX Design"
         ]
       },
       {
         "id": "mobile-ecosystem",
         "title": "Mobile Ecosystem",
-        "description": "توسعه اپلیکیشن‌های چندسکویی با معماری BLoC، عملکرد آفلاین و مهندسی سیستم‌های مقیاس‌پذیر.",
+        "description": "توسعه اپلیکیشن‌های چندسکویی با معماری BLoC، عملکرد آفلاین (Offline-First) و مهندسی سیستم‌های مقیاس‌پذیر.",
         "skills": [
           "Flutter",
           "Dart",
           "BLoC Pattern",
           "Offline-First",
+          "SQLite",
           "Clean Architecture"
         ]
       },
       {
         "id": "backend-architecture",
         "title": "Backend & Architecture",
-        "description": "طراحی سرویس‌های با پایداری بالا، مهندسی دیتابیس‌های رابطه‌ای، امنیت سازمانی و پایپ‌لاین‌های خودکار استقرار.",
+        "description": "طراحی سرویس‌های با پایداری بالا، دیتابیس‌های رابطه‌ای ایزوله، امنیت Zero-Trust، قفل توزیع‌شده و پایپ‌لاین‌های خودکار CI/CD.",
         "skills": [
-          "FastAPI",
           "Python",
-          "Clean Architecture",
+          "FastAPI",
+          "Go",
           "PostgreSQL",
+          "Redis",
+          "gRPC",
           "Docker",
+          "Clean Architecture",
+          "Zero-Trust / RBAC",
           "CI/CD"
         ]
       },
       {
         "id": "hardware-iot",
         "title": "Hardware & IoT",
-        "description": "مهندسی سیستم‌های امبدد، برنامه‌نویسی میکروکنترلرها، رایانش لبه‌ای (Edge Computing) و پروتکل‌های تله‌متری.",
+        "description": "مهندسی سیستم‌های امبدد، برنامه‌نویسی میکروکنترلرها، رایانش لبه‌ای (Edge Computing)، سیستم‌های مسیریابی و پروتکل‌های تله‌متری بی‌درنگ.",
         "skills": [
-          "Arduino",
-          "IoT",
-          "Edge Computing",
           "C++",
+          "Arduino",
           "ESP32",
+          "MQTT & WebSockets",
+          "Proteus VSM",
+          "Edge Computing",
+          "MikroTik / RouterOS",
           "Sensors & Telemetry"
         ]
       }
@@ -104,55 +114,204 @@
     "header": {
       "title": "پروژه‌های برجسته",
       "accentWord": "برجسته",
-      "subtitle": "تجربیات سازمانی و معماری سیستم‌های مقیاس‌پذیر"
+      "subtitle": "معماری‌های سازمانی ممیزی‌شده، پژوهش‌های منتشرشده IoT و سامانه‌های تاب‌آور لبه"
     },
     "sourceCode": "سورس کد",
+    "architectureBtn": "معماری و مستندات",
     "liveDemo": "پیش‌نمایش زنده",
     "downloadRelease": "دانلود نسخه (Release)",
     "viewDetails": "مشاهده جزییات",
-    "productionBadge": "نسخه پروداکشن",
-    "publicRepoBadge": "مخزن عمومی",
-    "privateSourceBadge": "کد منبع خصوصی · در دست داوری علمی",
+    "productionBadge": "پروداکشن • ویترین معماری",
+    "publicRepoBadge": "مخزن عمومی • Offline-First",
+    "privateSourceBadge": "کد منبع خصوصی · داوری علمی",
     "previewUi": "بزرگ‌نمایی پیش‌نمایش رابط کاربری",
     "closePreview": "بستن پیش‌نمایش",
+    "prevSlide": "اسلاید قبلی",
+    "nextSlide": "اسلاید بعدی",
+    "blueprintBadge": "معماری و مشخصات فنی",
     "items": [
       {
         "id": "elevator-ecosystem",
         "title": "Elevator Ecosystem Monorepo",
+        "shortTitle": "اکوسیستم آسانرو",
+        "domainLabel": "ERP سازمانی و تجارت الکترونیک",
         "role": "Lead Full-Stack Developer & System Architect",
-        "organization": "Enterprise Monorepo",
+        "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "link": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
-        "liveUrl": "https://asanro.com",
-        "demo": "https://asanro.com",
+        "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
+        "demo": "https://web-portal-ivory-nine.vercel.app/",
         "releaseUrl": null,
-        "description": [
-          "معماری هیبریدی سازمانی یکپارچه‌کننده پورتال وب مشتریان با Next.js، بک‌اند مرکزی FastAPI و اپلیکیشن موبایل Offline-First با Flutter برای تکنسین‌های فنی.",
-          "پیاده‌سازی دقیق Clean Architecture با الگوی BLoC و سیستم صف‌بندی آفلاین با ساختار FIFO.",
-          "پایگاه داده تک‌مرجع (Single Source of Truth) با PostgreSQL و کنترل دسترسی سطوح سازمانی (RBAC)."
+        "repoLabelKey": "architectureBtn",
+        "isPrivate": false,
+        "statusBadge": "پروداکشن • ویترین معماری",
+        "statusTone": "emerald",
+        "privateSourceLabel": null,
+        "gallery": [
+          {
+            "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
+            "alt": "نمای صفحه اصلی پورتال وب اکوسیستم آسانرو شامل قراردادهای سرویس و خدمات مهندسی",
+            "caption": "پورتال وب تجاری Next.js 14 — معرفی قراردادهای سرویس و نگهداری شبانه‌روزی و کاتالوگ تخصصی قطعات آسانسور.",
+            "width": 1440,
+            "height": 914,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/01-web-admin-orders.png",
+            "alt": "صفحه مدیریت سفارش‌ها در پنل ERP با گردش کار ۴ مرحله‌ای و فاکتور ریزقطعات",
+            "caption": "چرخه مدیریت سفارش‌های ERP — گام‌شمار ۴ مرحله‌ای، فاکتور تفکیکی قطعات و یکپارچه‌سازی پرداخت ZarinPal v4.",
+            "width": 1440,
+            "height": 1225,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/05-web-admin-command-center.png",
+            "alt": "مرکز فرماندهی ERP و CRM با شاخص‌های کلیدی عملکرد لحظه‌ای",
+            "caption": "مرکز فرماندهی ERP و CRM — پایش شاخص‌های کلیدی عملیات، وضعیت قراردادها و دسترسی سریع اعزام نیرو.",
+            "width": 1440,
+            "height": 1223,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/03-mobile-admin-panel.png",
+            "alt": "پنل مدیریت موبایل Flutter با کنترل دسترسی RBAC برای پرسنل، ساختمان‌ها و قراردادها",
+            "caption": "هاب مدیریت موبایل Flutter — محیط ADMIN مبتنی بر RBAC و بوت‌استرپ متغیرمحیطی برای مدیریت پرسنل، ساختمان‌ها و قراردادها.",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/04-mobile-technician-workbench.png",
+            "alt": "میز کار تکنسین میدانی در اپلیکیشن Flutter با اسکن QR کابین و شمارنده همگام‌سازی آفلاین",
+            "caption": "میز کار تکنسین Offline-First — لیست ماموریت‌های روزانه، اسکن QR کابین، اعزام اضطراری و شمارنده صف همگام‌سازی آفلاین.",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/06-mobile-finance-dashboard.png",
+            "alt": "داشبورد مالی موبایل شامل دفتر مطالبات قراردادها و شاخص درآمد ۳۰ روزه",
+            "caption": "داشبورد مالی و دفتر مطالبات — تحلیل درآمد ۳۰ روزه، پیگیری مطالبات قراردادهای سرویس و ثبت سریع پرداخت‌ها.",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
         ],
-        "techStack": ["Next.js", "FastAPI", "Flutter", "PostgreSQL", "Clean Architecture"]
+        "blueprint": null,
+        "description": [
+          "مونوریپوی تجاری چندزبانه یکپارچه‌کننده پورتال وب Next.js 14، اپلیکیشن موبایل Offline-First با Flutter برای تکنسین‌های میدانی، هسته ERP با FastAPI و سرویس ربات Telegram/Bale.",
+          "معماری ایزوله Dual-DB روی PostgreSQL 16 (دیتابیس‌های elevator_db و shopbot_db با 0 کوئری بین‌دیتابیسی و 17 مایگریشن Alembic) متصل‌شده از طریق پل Zero-Trust S2S REST Bridge (همگام‌سازی پرسنل مبتنی بر bcrypt، مقایسه امن hmac.compare_digest و بوت‌استرپ ادمین از محیط).",
+          "تاب‌آوری هم‌زمانی بالا با Redis 7 Redlock (اسکریپت اتمیک Lua)، الگوی Transactional Outbox (SKIP LOCKED)، 83 اندپوینت REST به همراه 2 سرویس gRPC و 40 فایل تست خودکار (146 کیس تست)."
+        ],
+        "techStack": [
+          "Next.js 14",
+          "FastAPI",
+          "Flutter",
+          "PostgreSQL 16",
+          "Redis 7",
+          "gRPC",
+          "Zero-Trust S2S"
+        ]
       },
       {
         "id": "elevator-iot-telemetry",
         "title": "IoT Elevator Telemetry",
+        "shortTitle": "تله‌متری IoT آسانسور",
+        "domainLabel": "پژوهش منتشرشده • DSEA 2026",
         "role": "Hardware & IoT Systems Engineer",
-        "organization": "Hardware-to-Cloud System",
+        "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "link": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
         "demo": null,
         "releaseUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry/releases",
-        "description": [
-          "سیستم تله‌متری Hardware-to-Cloud مبتنی بر C++ (نود لبه آردوینو) جهت استخراج پرسرعت سیگنال‌ها با تکنیک Bit-Masking و مخابره بلادرنگ خطاهای آسانسور از طریق MQTT و WebSockets با تأخیر زیر ۵۰ میلی‌ثانیه.",
-          "توسعه سفت‌افزار صنعتی مقاوم با واچ‌داگ‌های سخت‌افزاری و روتین‌های غیرمسدودکننده (Non-blocking I/O).",
-          "طراحی مدارهای الکترونیکی و شبیه‌سازی کامل سیگنال‌ها در محیط Proteus VSM."
+        "repoLabelKey": "architectureBtn",
+        "isPrivate": false,
+        "statusBadge": "پژوهش منتشرشده • DSEA 2026",
+        "statusTone": "cyan",
+        "privateSourceLabel": null,
+        "gallery": [
+          {
+            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
+            "alt": "شماتیک سخت‌افزار در حلقه Proteus VSM با ایزولاسیون گالوانیک ۸کاناله PC817 و اسنیفر Arduino UNO",
+            "caption": "شماتیک HIL در Proteus VSM — ایزولاسیون گالوانیک غیرتهاجمی ۸کاناله PC817 (تبدیل 24V به 5V)، تغذیه LM7805، اسنیفر Arduino UNO و حسگر DHT11.",
+            "width": 736,
+            "height": 697,
+            "orientation": "desktop",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
+            "alt": "نمای ناوگان دستگاه‌ها در کلاینت موبایل Flutter با تم تاریک NOC و وضعیت MQTT",
+            "caption": "نمای ناوگان Dark NOC در Flutter — شاخص‌های سلامت آسانسورها، فیلترهای وضعیت و پایش زنده اتصال استخر MQTT/TLS.",
+            "width": 645,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
+            "alt": "داشبورد موبایل در وضعیت تشخیص تایم‌اوت سخت‌افزار Watchdog",
+            "caption": "تایمر نگهبان عملیاتی (Watchdog) — تشخیص خودکار HARDWARE TIMEOUT، نمایشگر کد خطای ۷-سگمنت و راهنمای عیب‌یابی فارسی.",
+            "width": 618,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
+            "alt": "تنظیمات آستانه دمایی، انتخاب پروتکل MQTT/WebSocket و گاوصندوق رمزنگاری‌شده .iotbak",
+            "caption": "سوییچ پروتکل و گاوصندوق رمزنگاری‌شده — تنظیم آستانه دما، انتخاب MQTT/WebSocket و پشتیبان امن .iotbak با PBKDF2 و AES-256-HMAC.",
+            "width": 629,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
+            "alt": "صفحه اعلان‌های موبایل شامل پایش پس‌زمینه، حالت فضای باز و بنر زنده Watchdog",
+            "caption": "عملیات میدانی و هشداردهی — پایش پس‌زمینه، حالت پُرکنتراست فضای باز (Outdoor Mode) و بنر زنده اعلان Watchdog.",
+            "width": 620,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
+            "alt": "گواهی رسمی ارائه مقاله در کنفرانس بین‌المللی DSEA 2026 با شناسه ISC و DOR",
+            "caption": "گواهی رسمی کنفرانس DSEA 2026 — مقاله داوری‌شده و ثبت‌شده در ISC (مجوز 05260-86330 و شناسه DOR تاییدشده).",
+            "width": 1800,
+            "height": 1273,
+            "orientation": "desktop",
+            "fit": "contain"
+          }
         ],
-        "techStack": ["C++", "Arduino", "MQTT", "WebSockets", "Proteus VSM"]
+        "blueprint": null,
+        "description": [
+          "معماری تله‌متری Hardware-to-Cloud داوری و منتشرشده در کنفرانس DSEA 2026 با ایزولاسیون گالوانیک ۸کاناله PC817، رمزگشایی بیتی C++ در Arduino (تاخیر زیر 2 ms و نرخ خطای 0%) و مخابره زیر 50 ms روی MQTT و WebSockets.",
+          "استک کانتینری لبه متشکل از Mosquitto، FastAPI و Nginx غیرریشه‌ای در کنار کلاینت Flutter 3 با فرهنگ 38 کد خطا، Watchdog تولیدی 30 s و روتین‌های (Non-blocking I/O).",
+          "گاوصندوق پشتیبان Encrypt-then-MAC با فرمت .iotbak (PBKDF2-100k + AES-256-CBC + HMAC-SHA256) و راستی‌آزمایی سخت‌افزار در حلقه در محیط Proteus VSM."
+        ],
+        "techStack": [
+          "C++",
+          "Arduino",
+          "Flutter",
+          "MQTT / TLS",
+          "WebSockets",
+          "Proteus VSM"
+        ]
       },
       {
         "id": "taskflow-app",
         "title": "TaskFlow Workspace",
+        "shortTitle": "TaskFlow Workspace",
+        "domainLabel": "اپلیکیشن موبایل Offline-First",
         "role": "Mobile Application Architect",
         "organization": "Productivity Application",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
@@ -160,16 +319,54 @@
         "liveUrl": null,
         "demo": null,
         "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases",
+        "repoLabelKey": "sourceCode",
+        "isPrivate": false,
+        "statusBadge": "مخزن عمومی • Offline-First",
+        "statusTone": "gold",
+        "privateSourceLabel": null,
+        "gallery": [],
+        "blueprint": {
+          "heading": "بلوپرینت معماری تمیز TaskFlow",
+          "tag": "CLEAN ARCH · BLoC",
+          "layers": [
+            {
+              "name": "Presentation",
+              "detail": "Flutter UI · BLoC"
+            },
+            {
+              "name": "Domain",
+              "detail": "Entities · UseCases"
+            },
+            {
+              "name": "Data Layer",
+              "detail": "SQLite · Offline Sync"
+            }
+          ],
+          "metrics": [
+            "Offline-First",
+            "ACID Local DB",
+            "60 FPS UI"
+          ]
+        },
         "description": [
-          "اپلیکیشن موبایل مدیریت هوشمند وظایف با عملکرد بالا و معماری واکنش‌گرا مبتنی بر Flutter و Dart، مجهز به منطق پردازش بک‌اند محلی، ماندگاری داده‌ها با SQLite و الگوی BLoC.",
+          "اپلیکیشن موبایل مدیریت هوشمند وظایف با عملکرد بالا و معماری واکنش‌گرا مبتنی بر Flutter و Dart، مجهز به منطق پردازش محلی، ماندگاری ACID در SQLite و الگوی BLoC.",
           "رابط کاربری روان مبتنی بر جسچر و انیمیشن‌های سفارشی همراه با سیستم تم پویا و طراحی واکنش‌گرا.",
-          "مدل‌سازی بهینه داده‌های رابطه‌ای برای اجرای آنی کوئری‌ها بدون افت فریم (Zero Frame Drops)."
+          "مدل‌سازی بهینه داده‌های رابطه‌ای برای اجرای آنی کوئری‌ها بدون افت فریم (Zero Frame Drops) در نرخ 60 FPS."
         ],
-        "techStack": ["Flutter", "Dart", "BLoC Pattern", "SQLite", "UI/UX"]
+        "techStack": [
+          "Flutter",
+          "Dart",
+          "BLoC Pattern",
+          "SQLite",
+          "Clean Architecture",
+          "UI/UX"
+        ]
       },
       {
         "id": "edgenet-platform",
         "title": "EdgeNet — سامانه یکپارچه مدیریت شبکه، کنترل دسترسی و ارکستراسیون چند-WAN",
+        "shortTitle": "EdgeNet",
+        "domainLabel": "شبکه لبه و ارکستراسیون چند-WAN",
         "role": "معمار ارشد سیستم‌ها و توسعه‌دهنده فول‌استک",
         "organization": "پلتفرم مدیریت شبکه لبه",
         "githubUrl": null,
@@ -177,13 +374,52 @@
         "liveUrl": null,
         "demo": null,
         "releaseUrl": null,
+        "repoLabelKey": "privateSourceBadge",
         "isPrivate": true,
-        "statusBadge": "سامانه عملیاتی · کد منبع خصوصی (در دست داوری علمی)",
+        "statusBadge": "عملیاتی • سورس خصوصی (داوری علمی)",
+        "statusTone": "gold",
         "privateSourceLabel": "کد منبع خصوصی · در دست داوری علمی",
-        "previewImage": "/images/projects/edgenet/admin-overview.png",
-        "previewAlt": "نمای کلی داشبورد مدیریت EdgeNet شامل وضعیت سلامت لینک‌های چند-WAN، پورت‌های شبکه و تله‌متری لحظه‌ای",
+        "gallery": [
+          {
+            "src": "/images/projects/edgenet/admin-overview.png",
+            "alt": "نمای کلی داشبورد مدیریت EdgeNet شامل وضعیت سلامت لینک‌های چند-WAN، پورت‌های شبکه و تله‌متری لحظه‌ای",
+            "caption": "نمای کلی پنل مدیریت — امتیاز سلامت شبکه، وضعیت پورت‌های اترنت، پایش لینک اصلی و پشتیبان چند-WAN و کنترل‌های بی‌سیم.",
+            "width": 2545,
+            "height": 1279,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-home.png",
+            "alt": "صفحه اصلی پورتال کاربران EdgeNet شامل سهمیه حجم، انتخاب مسیر چند-WAN و کلید VPN",
+            "caption": "پورتال احراز هویت و کنترل کاربران — نمایش سهمیه مصرف، سرعت لحظه‌ای، انتخاب مسیر چند-WAN و سوییچ تونل امن VPN.",
+            "width": 2559,
+            "height": 1064,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-usage.png",
+            "alt": "نمای تحلیل مصرف ۳۰ روزه به تفکیک دستگاه و نمودار ترافیک لحظه‌ای در EdgeNet",
+            "caption": "تحلیل مصرف و مدیریت نشست‌ها — تفکیک مصرف ۳۰ روزه به تفکیک هر دستگاه، نمودار زمانی ترافیک و قطع فوری دسترسی نشست‌ها.",
+            "width": 2551,
+            "height": 1271,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-support.png",
+            "alt": "بخش پشتیبانی درون‌پورتالی و راهنمای نصب سریع PWA در EdgeNet",
+            "caption": "پشتیبانی و نصب آفلاین PWA — ارسال پیام مستقیم به مدیر شبکه و راهنمای افزودن میانبر PWA روی اندروید، iOS و دسکتاپ.",
+            "width": 2481,
+            "height": 1244,
+            "orientation": "desktop",
+            "fit": "cover"
+          }
+        ],
+        "blueprint": null,
         "description": [
-          "سامانه یکپارچه مدیریت شبکه و کنترل دسترسی تحت وب با Go و React/TypeScript برای تجهیزات لبه شبکه با منابع محدود؛ شامل پورتال احراز هویت و مدیریت سهمیه، ارکستراسیون چند-WAN و VPN، داشبوردهای پایش لحظه‌ای، RBAC همراه با 2FA و رابط کاربری آفلاین RTL/LTR."
+          "سامانه یکپارچه مدیریت شبکه و کنترل دسترسی تحت وب با Go و React/TypeScript برای تجهیزات لبه شبکه با منابع محدود؛ شامل پورتال احراز هویت و مدیریت سهمیه، ارکستراسیون چند-WAN و VPN، داشبوردهای پایش لحظه‌ای، (RBAC) همراه با 2FA و رابط کاربری آفلاین (RTL/LTR)."
         ],
         "techStack": [
           "Go",

@@ -226,18 +226,18 @@ export default function Hero({ dict }: HeroProps) {
                 </p>
                 <p className="ps-8">
                   <span className="text-emerald-400">&quot;Next.js&quot;</span>,{" "}
-                  <span className="text-emerald-400">&quot;React&quot;</span>,{" "}
-                  <span className="text-emerald-400">&quot;Tailwind v4&quot;</span>,
+                  <span className="text-emerald-400">&quot;TypeScript&quot;</span>,{" "}
+                  <span className="text-emerald-400">&quot;Go&quot;</span>,
                 </p>
                 <p className="ps-8">
+                  <span className="text-emerald-400">&quot;Python / FastAPI&quot;</span>,{" "}
                   <span className="text-emerald-400">&quot;Flutter&quot;</span>,{" "}
-                  <span className="text-emerald-400">&quot;FastAPI&quot;</span>,{" "}
-                  <span className="text-emerald-400">&quot;Python&quot;</span>,
+                  <span className="text-emerald-400">&quot;PostgreSQL 16&quot;</span>,
                 </p>
                 <p className="ps-8">
-                  <span className="text-emerald-400">&quot;Arduino&quot;</span>,{" "}
-                  <span className="text-emerald-400">&quot;IoT&quot;</span>,{" "}
-                  <span className="text-emerald-400">&quot;Edge Computing&quot;</span>
+                  <span className="text-emerald-400">&quot;Redis&quot;</span>,{" "}
+                  <span className="text-emerald-400">&quot;Docker&quot;</span>,{" "}
+                  <span className="text-emerald-400">&quot;Edge &amp; IoT&quot;</span>
                 </p>
                 <p className="ps-4">],</p>
                 <p className="ps-4">

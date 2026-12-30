@@ -5,18 +5,16 @@
     "projects": "Проекты",
     "contact": "Связаться",
     "allProjects": "Все проекты",
-    "elevatorProject": "Экосистема лифтов",
     "liveDemo": "Демо онлайн",
-    "downloadRelease": "Скачать релиз",
     "sourceCode": "Исходный код",
-    "privateSource": "Закрытый исходный код · На академическом рецензировании",
+    "architectureBtn": "Архитектура и ADR",
     "viewDetails": "Детали"
   },
   "hero": {
     "statusBadge": "Открыт для корпоративных проектов",
     "titlePrefix": "Архитектор ПО и ",
     "titleHighlight": "Full-Stack разработчик",
-    "description": "Проектирование и разработка масштабируемых, безопасных и высокопроизводительных систем на базе Clean Architecture с фокусом на Next.js и Flutter.",
+    "description": "Проектирование и разработка масштабируемых, безопасных и высокопроизводительных систем на базе Clean Architecture с фокусом на Next.js, Go, FastAPI и Flutter.",
     "projectsBtn": "Смотреть проекты",
     "resumeBtn": "Скачать резюме",
     "resumePdf": "Версия PDF",
@@ -33,12 +31,16 @@
   "mindset": {
     "sectionTitle": "Инженерная философия",
     "subtitle": "Фундаментальные архитектурные принципы проектирования отказоустойчивых и масштабируемых систем",
+    "pillarLabel": "ПРИНЦИП",
+    "zeroDebtBadge": "Качество и безопасность",
     "zeroDebtTitle": "Zero Technical Debt",
-    "zeroDebtDesc": "Приверженность чистой архитектуре (Clean Architecture), строгой типизации и масштабируемой кодовой базе без дефектов.",
+    "zeroDebtDesc": "Приверженность Clean Architecture, строгой типизации, автоматизированному тестированию и эшелонированной безопасности для создания поддерживаемых систем без технического долга.",
+    "offlineFirstBadge": "Надежность на периферии",
     "offlineFirstTitle": "Offline-First Architecture",
-    "offlineFirstDesc": "Проектирование надежных мобильных систем, бесперебойно работающих в автономном режиме с гарантированной синхронизацией.",
+    "offlineFirstDesc": "Проектирование отказоустойчивых мобильных и периферийных систем, бесперебойно работающих автономно с детерминированной синхронизацией.",
+    "hardwareCloudBadge": "Сквозная синергия",
     "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "Сквозная экспертиза от низкоуровневых сигналов C++/Arduino до масштабируемого облачного деплоя на Next.js и FastAPI."
+    "hardwareCloudDesc": "Сквозная экспертиза от низкоуровневой телеметрии C++/Arduino до контейнеризированного продакшн-деплоя на Go, FastAPI и Next.js."
   },
   "skills": {
     "header": {
@@ -54,9 +56,10 @@
         "skills": [
           "Next.js",
           "React",
-          "Tailwind v4",
           "TypeScript",
-          "PWA (Progressive Web App)",
+          "Tailwind v4",
+          "Multi-Locale i18n",
+          "PWA",
           "UI/UX Design"
         ]
       },
@@ -69,32 +72,39 @@
           "Dart",
           "BLoC Pattern",
           "Offline-First",
+          "SQLite",
           "Clean Architecture"
         ]
       },
       {
         "id": "backend-architecture",
         "title": "Backend & Architecture",
-        "description": "Проектирование высоконадежных сервисов, реляционных БД, корпоративной безопасности и CI/CD пайплайнов.",
+        "description": "Проектирование высоконадежных сервисов, изолированных реляционных БД, Zero-Trust безопасности, распределенных блокировок и CI/CD пайплайнов.",
         "skills": [
-          "FastAPI",
           "Python",
-          "Clean Architecture",
+          "FastAPI",
+          "Go",
           "PostgreSQL",
+          "Redis",
+          "gRPC",
           "Docker",
+          "Clean Architecture",
+          "Zero-Trust / RBAC",
           "CI/CD"
         ]
       },
       {
         "id": "hardware-iot",
         "title": "Hardware & IoT",
-        "description": "Инженерия встраиваемых систем, программирование микроконтроллеров, Edge Computing и телеметрия.",
+        "description": "Инженерия встраиваемых систем, программирование микроконтроллеров, Edge Computing, маршрутизация и телеметрия в реальном времени.",
         "skills": [
-          "Arduino",
-          "IoT",
-          "Edge Computing",
           "C++",
+          "Arduino",
           "ESP32",
+          "MQTT & WebSockets",
+          "Proteus VSM",
+          "Edge Computing",
+          "MikroTik / RouterOS",
           "Sensors & Telemetry"
         ]
       }
@@ -104,55 +114,204 @@
     "header": {
       "title": "Избранные проекты",
       "accentWord": "проекты",
-      "subtitle": "Корпоративный опыт и архитектура масштабируемых систем"
+      "subtitle": "Аудированные корпоративные архитектуры, опубликованные IoT-исследования и отказоустойчивые периферийные системы"
     },
     "sourceCode": "Исходный код",
+    "architectureBtn": "Архитектура и ADR",
     "liveDemo": "Демо онлайн",
     "downloadRelease": "Скачать релиз",
     "viewDetails": "Подробнее",
-    "productionBadge": "Продакшن",
-    "publicRepoBadge": "Открытый репозиторий",
-    "privateSourceBadge": "Закрытый исходный код · На академическом рецензировании",
-    "previewUi": "Открыть превью интерфейса",
+    "productionBadge": "Продакшн • Архитектурная витрина",
+    "publicRepoBadge": "Открытый репозиторий • Offline-First",
+    "privateSourceBadge": "Закрытый код · Рецензирование",
+    "previewUi": "Открыть галерею интерфейса",
     "closePreview": "Закрыть превью",
+    "prevSlide": "Предыдущий слайд",
+    "nextSlide": "Следующий слайд",
+    "blueprintBadge": "Архитектурная схема",
     "items": [
       {
         "id": "elevator-ecosystem",
         "title": "Elevator Ecosystem Monorepo",
+        "shortTitle": "Экосистема лифтов",
+        "domainLabel": "Корпоративный ERP и портал",
         "role": "Ведущий Full-Stack разработчик и архитектор",
-        "organization": "Enterprise Monorepo",
+        "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "link": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
-        "liveUrl": "https://asanro.com",
-        "demo": "https://asanro.com",
+        "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
+        "demo": "https://web-portal-ivory-nine.vercel.app/",
         "releaseUrl": null,
-        "description": [
-          "Гибридная архитектура корпоративного уровня, объединяющая клиентский веб-портал на Next.js, масштабируемый бэкенд на FastAPI и мобильное приложение Flutter с поддержкой Offline-First для выездных специалистов.",
-          "Строгая реализация Clean Architecture с управлением состоянием через BLoC и надежной FIFO-очередью офлайн-синхронизации.",
-          "Единый источник истины (Single Source of Truth) на базе PostgreSQL с матрицей разграничения прав доступа (RBAC)."
+        "repoLabelKey": "architectureBtn",
+        "isPrivate": false,
+        "statusBadge": "Продакшн • Архитектурная витрина",
+        "statusTone": "emerald",
+        "privateSourceLabel": null,
+        "gallery": [
+          {
+            "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
+            "alt": "Главная страница веб-портала экосистемы лифтов с сервисными контрактами",
+            "caption": "Веб-витрина Next.js 14 — Позиционирование сервисных контрактов 24/7 и каталог инженерных услуг.",
+            "width": 1440,
+            "height": 914,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/01-web-admin-orders.png",
+            "alt": "Управление заказами ERP с 4-этапным трекером и детализированным счетом",
+            "caption": "Жизненный цикл заказов ERP — 4-этапный степпер, детализация запчастей и интеграция оплаты ZarinPal v4.",
+            "width": 1440,
+            "height": 1225,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/05-web-admin-command-center.png",
+            "alt": "Центр управления ERP и CRM с операционными KPI",
+            "caption": "Командный центр ERP & CRM — Операционные KPI в реальном времени, контракты и быстрые действия диспетчера.",
+            "width": 1440,
+            "height": 1223,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/03-mobile-admin-panel.png",
+            "alt": "Мобильная панель администратора Flutter с управлением RBAC",
+            "caption": "Мобильный центр администратора Flutter — RBAC-панель ADMIN для управления персоналом, объектами и контрактами.",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/04-mobile-technician-workbench.png",
+            "alt": "Рабочее место выездного техника Flutter со сканированием QR и офлайн-очередью",
+            "caption": "Рабочее место техника Offline-First — Дневные заявки, сканирование QR кабины, экстренный выезд и счетчик офлайн-синхронизации.",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/06-mobile-finance-dashboard.png",
+            "alt": "Мобильная финансовая панель с дебиторской задолженностью и выручкой за 30 дней",
+            "caption": "Финансовый реестр и дебиторка — Выручка за 30 дней, учет платежей по договорам и мгновенная регистрация оплат.",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
         ],
-        "techStack": ["Next.js", "FastAPI", "Flutter", "PostgreSQL", "Clean Architecture"]
+        "blueprint": null,
+        "description": [
+          "Полиглотный коммерческий монорепозиторий, объединяющий веб-портал Next.js 14, мобильное Offline-First приложение Flutter для выездных техников, ядро ERP на FastAPI и бот-сервис Telegram/Bale.",
+          "Изолированная архитектура Dual-DB на PostgreSQL 16 (elevator_db и shopbot_db — 0 кросс-БД SQL-запросов, 17 миграций Alembic), связанная через Zero-Trust S2S REST Bridge (синхронизация персонала на bcrypt, hmac.compare_digest и env-инициализация администратора).",
+          "Отказоустойчивость под нагрузкой: Redis 7 Redlock (атомарный Lua), Transactional Outbox (SKIP LOCKED), 83 REST-эндпоинта + 2 gRPC RPC и 40 файлов автотестов (146 тест-кейсов)."
+        ],
+        "techStack": [
+          "Next.js 14",
+          "FastAPI",
+          "Flutter",
+          "PostgreSQL 16",
+          "Redis 7",
+          "gRPC",
+          "Zero-Trust S2S"
+        ]
       },
       {
         "id": "elevator-iot-telemetry",
         "title": "IoT Elevator Telemetry",
+        "shortTitle": "IoT Телеметрия лифтов",
+        "domainLabel": "Публикация • DSEA 2026",
         "role": "Инженер программного и аппаратного обеспечения",
-        "organization": "Hardware-to-Cloud System",
+        "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "link": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
         "demo": null,
         "releaseUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry/releases",
-        "description": [
-          "Телеметрическая система Hardware-to-Cloud на C++ (периферийный узел Arduino) для высокоскоростного извлечения сигналов через битовые маски и трансляции сбоев в реальном времени через MQTT и WebSockets с задержкой менее 50 мс.",
-          "Отказоустойчивая промышленная прошивка с аппаратными сторожевыми таймерами (Watchdog) и неблокирующим вводом-выводом.",
-          "Полный цикл проектирования электронных схем и верификация в среде виртуального моделирования Proteus VSM."
+        "repoLabelKey": "architectureBtn",
+        "isPrivate": false,
+        "statusBadge": "Опубликованное исследование • DSEA 2026",
+        "statusTone": "cyan",
+        "privateSourceLabel": null,
+        "gallery": [
+          {
+            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
+            "alt": "HIL-схема Proteus VSM с 8-канальной гальванической развязкой PC817 и узлом Arduino UNO",
+            "caption": "HIL-схема Proteus VSM — Неинвазивная 8-канальная опторазвязка PC817 (24V → 5V), стабилизатор LM7805, сниффер Arduino UNO и датчик DHT11.",
+            "width": 736,
+            "height": 697,
+            "orientation": "desktop",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
+            "alt": "Мобильный клиент Flutter Dark NOC со списком лифтов и статусом MQTT",
+            "caption": "Обзор парка устройств (Dark NOC) — Живые KPI состояния лифтов, фильтры статуса и пул подключений MQTT/TLS.",
+            "width": 645,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
+            "alt": "Дашборд Flutter с активным состоянием Watchdog HARDWARE TIMEOUT",
+            "caption": "Диагностика Watchdog — Мгновенное обнаружение HARDWARE TIMEOUT, индикатор 7-сегментного кода и диагностические подсказки.",
+            "width": 618,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
+            "alt": "Настройки порогов температуры, выбор MQTT/WebSocket и зашифрованное хранилище .iotbak",
+            "caption": "Выбор протокола и крипто-хранилище — Пороги температуры, переключение MQTT/WebSocket и зашифрованный бэкап .iotbak (PBKDF2 + AES-256-HMAC).",
+            "width": 629,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
+            "alt": "Экран уведомлений с фоновым мониторингом, режимом Outdoor Mode и баннером Watchdog",
+            "caption": "Полевая эксплуатация и оповещения — Фоновый мониторинг, контрастный режим Outdoor Mode и живой баннер тревоги Watchdog.",
+            "width": 620,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
+            "alt": "Официальный сертификат презентации доклада DSEA 2026 с регистрацией ISC и DOR",
+            "caption": "Сертификат конференции DSEA 2026 — Рецензируемая публикация с официальной регистрацией ISC (05260-86330) и верифицированным DOR.",
+            "width": 1800,
+            "height": 1273,
+            "orientation": "desktop",
+            "fit": "contain"
+          }
         ],
-        "techStack": ["C++", "Arduino", "MQTT", "WebSockets", "Proteus VSM"]
+        "blueprint": null,
+        "description": [
+          "Рецензируемая архитектура телеметрии Hardware-to-Cloud (DSEA 2026), объединяющая 8-канальную опторазвязку PC817 и битовое декодирование C++/Arduino (< 2 мс, 0% ошибок извлечения) с доставкой по MQTT и WebSockets менее 50 мс.",
+          "Контейнерный периферийный стек (Mosquitto, FastAPI, non-root Nginx) в связке с клиентом Flutter 3 Dark NOC: словарь 38 кодов сбоев, 30-секундный Watchdog и неблокирующий ввод-вывод.",
+          "Криптографическое хранилище резервных копий .iotbak по схеме Encrypt-then-MAC (PBKDF2-100k + AES-256-CBC + HMAC-SHA256) и HIL-верификация в Proteus VSM."
+        ],
+        "techStack": [
+          "C++",
+          "Arduino",
+          "Flutter",
+          "MQTT / TLS",
+          "WebSockets",
+          "Proteus VSM"
+        ]
       },
       {
         "id": "taskflow-app",
         "title": "TaskFlow Workspace",
+        "shortTitle": "TaskFlow Workspace",
+        "domainLabel": "Мобильное Offline-First приложение",
         "role": "Архитектор мобильных приложений",
         "organization": "Productivity Application",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
@@ -160,16 +319,54 @@
         "liveUrl": null,
         "demo": null,
         "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases",
+        "repoLabelKey": "sourceCode",
+        "isPrivate": false,
+        "statusBadge": "Открытый репозиторий • Offline-First",
+        "statusTone": "gold",
+        "privateSourceLabel": null,
+        "gallery": [],
+        "blueprint": {
+          "heading": "Архитектурная схема Clean Architecture TaskFlow",
+          "tag": "CLEAN ARCH · BLoC",
+          "layers": [
+            {
+              "name": "Presentation",
+              "detail": "Flutter UI · BLoC"
+            },
+            {
+              "name": "Domain",
+              "detail": "Entities · UseCases"
+            },
+            {
+              "name": "Data Layer",
+              "detail": "SQLite · Offline Sync"
+            }
+          ],
+          "metrics": [
+            "Offline-First",
+            "ACID Local DB",
+            "60 FPS UI"
+          ]
+        },
         "description": [
-          "Высокопроизводительное реактивное мобильное приложение для управления задачами на Flutter и Dart с локальной бизнес-логикой, персистентным хранилищем на базе SQLite и надежной архитектурой BLoC.",
+          "Высокопроизводительное реактивное мобильное приложение для управления задачами на Flutter и Dart с локальной бизнес-логикой, ACID-хранилищем на базе SQLite и архитектурой BLoC.",
           "Плавный интерфейс с жестовым управлением, кастомными микроанимациями и поддержкой динамических тем оформления.",
-          "Оптимизированная схема реляционной базы данных для мгновенного выполнения запросов без просадки частоты кадров."
+          "Оптимизированная схема реляционной БД для мгновенного выполнения запросов без просадки кадров (Zero Frame Drops) при 60 FPS."
         ],
-        "techStack": ["Flutter", "Dart", "BLoC Pattern", "SQLite", "UI/UX"]
+        "techStack": [
+          "Flutter",
+          "Dart",
+          "BLoC Pattern",
+          "SQLite",
+          "Clean Architecture",
+          "UI/UX"
+        ]
       },
       {
         "id": "edgenet-platform",
         "title": "EdgeNet — Платформа контроля доступа и управления Multi-WAN на периферии сети",
+        "shortTitle": "EdgeNet",
+        "domainLabel": "Периферийная сеть и Multi-WAN",
         "role": "Ведущий системный архитектор и Full-Stack инженер",
         "organization": "Платформа управления периферийной сетью",
         "githubUrl": null,
@@ -177,11 +374,50 @@
         "liveUrl": null,
         "demo": null,
         "releaseUrl": null,
+        "repoLabelKey": "privateSourceBadge",
         "isPrivate": true,
-        "statusBadge": "Продакшн-система · Закрытый исходный код (на академическом рецензировании)",
-        "privateSourceLabel": "Закрытый исходный код · На академическом рецензировании",
-        "previewImage": "/images/projects/edgenet/admin-overview.png",
-        "previewAlt": "Обзорная панель администрирования EdgeNet со статусом каналов Multi-WAN, портов и телеметрией в реальном времени",
+        "statusBadge": "В эксплуатации • Закрытый код (рецензирование)",
+        "statusTone": "gold",
+        "privateSourceLabel": "Закрытый исходный код · Рецензирование",
+        "gallery": [
+          {
+            "src": "/images/projects/edgenet/admin-overview.png",
+            "alt": "Обзорная панель администрирования EdgeNet со статусом каналов Multi-WAN, портов и телеметрией в реальном времени",
+            "caption": "Панель администратора — Индекс здоровья сети, статус физических портов, телеметрия резервирования Multi-WAN и управление Wi-Fi.",
+            "width": 2545,
+            "height": 1279,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-home.png",
+            "alt": "Пользовательский портал EdgeNet с квотой трафика, выбором маршрута Multi-WAN и VPN",
+            "caption": "Клиентский Captive-портал — Контроль квоты, текущая скорость, выбор маршрута Multi-WAN и переключатель защищенного VPN.",
+            "width": 2559,
+            "height": 1064,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-usage.png",
+            "alt": "Аналитика расхода трафика за 30 дней по устройствам и управление активными сессиями",
+            "caption": "Аналитика и контроль сессий — Разбивка трафика за 30 дней по устройствам, график нагрузки и мгновенное отключение сессий.",
+            "width": 2551,
+            "height": 1271,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-support.png",
+            "alt": "Панель поддержки пользователей и руководство быстрой установки PWA в EdgeNet",
+            "caption": "Поддержка и установка PWA — Прямая связь с администратором сети и пошаговая установка офлайн-ярлыка PWA.",
+            "width": 2481,
+            "height": 1244,
+            "orientation": "desktop",
+            "fit": "cover"
+          }
+        ],
+        "blueprint": null,
         "description": [
           "Автономная платформа управления сетью и контроля доступа на Go и React/TypeScript для периферийных маршрутизаторов с ограниченными ресурсами: captive-портал аутентификации, оркестрация Multi-WAN и VPN, телеметрия в реальном времени, RBAC с 2FA и offline-first интерфейс с поддержкой RTL/LTR."
         ],

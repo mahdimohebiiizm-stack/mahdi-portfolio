@@ -25,9 +25,33 @@ export type HeroDict = Dictionary["hero"];
 export type MindsetDict = Dictionary["mindset"];
 export type SkillsDict = Dictionary["skills"];
 
+export interface ProjectGallerySlide {
+  src: string;
+  alt: string;
+  caption: string;
+  width: number;
+  height: number;
+  orientation?: string;
+  fit?: string;
+}
+
+export interface ProjectBlueprintLayer {
+  name: string;
+  detail: string;
+}
+
+export interface ProjectBlueprintSpec {
+  heading: string;
+  tag: string;
+  layers: ProjectBlueprintLayer[];
+  metrics: string[];
+}
+
 export interface ProjectItem {
   id: string;
   title: string;
+  shortTitle: string;
+  domainLabel: string;
   role: string;
   organization: string;
   githubUrl?: string | null;
@@ -35,25 +59,31 @@ export interface ProjectItem {
   liveUrl?: string | null;
   demo?: string | null;
   releaseUrl?: string | null;
+  repoLabelKey?: string;
   isPrivate?: boolean;
-  statusBadge?: string;
-  privateSourceLabel?: string;
-  previewImage?: string;
-  previewAlt?: string;
+  statusBadge: string;
+  statusTone: string;
+  privateSourceLabel?: string | null;
+  gallery: ProjectGallerySlide[];
+  blueprint?: ProjectBlueprintSpec | null;
   description: string[];
   techStack: string[];
 }
 
 export type ProjectsDict = Omit<Dictionary["projects"], "items"> & {
-  sourceCode?: string;
-  liveDemo?: string;
-  downloadRelease?: string;
-  viewDetails?: string;
-  productionBadge?: string;
-  publicRepoBadge?: string;
-  privateSourceBadge?: string;
-  previewUi?: string;
-  closePreview?: string;
+  sourceCode: string;
+  architectureBtn: string;
+  liveDemo: string;
+  downloadRelease: string;
+  viewDetails: string;
+  productionBadge: string;
+  publicRepoBadge: string;
+  privateSourceBadge: string;
+  previewUi: string;
+  closePreview: string;
+  prevSlide: string;
+  nextSlide: string;
+  blueprintBadge: string;
   items: ProjectItem[];
 };
 

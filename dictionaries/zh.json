@@ -5,18 +5,16 @@
     "projects": "代表作品",
     "contact": "联系我",
     "allProjects": "全部项目",
-    "elevatorProject": "智能电梯生态",
     "liveDemo": "在线演示",
-    "downloadRelease": "下载版本",
     "sourceCode": "源代码",
-    "privateSource": "私有源码 · 学术评审中",
+    "architectureBtn": "架构与设计文档",
     "viewDetails": "详情"
   },
   "hero": {
     "statusBadge": "可承接企业级项目",
     "titlePrefix": "软件架构师 & ",
     "titleHighlight": "全栈开发工程师",
-    "description": "基于整洁架构（Clean Architecture）设计与实现高扩展、高安全与高性能系统，深耕企业级 Next.js 与 Flutter 生态。",
+    "description": "基于整洁架构（Clean Architecture）设计与实现高扩展、高安全与高性能系统，深耕企业级 Next.js、Go、FastAPI 与 Flutter 生态。",
     "projectsBtn": "查看项目",
     "resumeBtn": "下载简历",
     "resumePdf": "PDF 版本",
@@ -33,12 +31,16 @@
   "mindset": {
     "sectionTitle": "工程哲学与核心理念",
     "subtitle": "构建高可用、高扩展及具备极致韧性系统的底层架构原则",
+    "pillarLabel": "核心支柱",
+    "zeroDebtBadge": "质量与安全",
     "zeroDebtTitle": "Zero Technical Debt",
-    "zeroDebtDesc": "坚定恪守整洁架构（Clean Architecture）与严苛类型安全，打造零技术债务、稳健高扩展的工业级代码库。",
+    "zeroDebtDesc": "恪守整洁架构（Clean Architecture）、严格类型安全、自动化测试验证与纵深防御安全理念，打造高可维护、零技术债务的企业级系统。",
+    "offlineFirstBadge": "边缘高可用",
     "offlineFirstTitle": "Offline-First Architecture",
-    "offlineFirstDesc": "构建离线优先的高韧性系统，即便在无网络或恶劣网络环境下亦能无缝运行并可靠同步。",
+    "offlineFirstDesc": "构建离线优先的高韧性移动与边缘系统，在断网环境下无缝运行并在网络恢复后实现确定性同步。",
+    "hardwareCloudBadge": "端云一体化",
     "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "全栈打通从 C++/Arduino 底层硬件信号处理到 Next.js 与 FastAPI 现代云端分布式部署。"
+    "hardwareCloudDesc": "全栈打通从 C++/Arduino 底层硬件遥测到 Go、FastAPI 与 Next.js 容器化生产部署。"
   },
   "skills": {
     "header": {
@@ -54,47 +56,55 @@
         "skills": [
           "Next.js",
           "React",
-          "Tailwind v4",
           "TypeScript",
-          "PWA (Progressive Web App)",
+          "Tailwind v4",
+          "Multi-Locale i18n",
+          "PWA",
           "UI/UX Design"
         ]
       },
       {
         "id": "mobile-ecosystem",
         "title": "Mobile Ecosystem",
-        "description": "基于 BLoC 架构的跨平台应用研发、离线优先机制及整洁架构设计。",
+        "description": "基于 BLoC 架构的跨平台应用研发、离线优先持久化及整洁架构设计。",
         "skills": [
           "Flutter",
           "Dart",
           "BLoC Pattern",
           "Offline-First",
+          "SQLite",
           "Clean Architecture"
         ]
       },
       {
         "id": "backend-architecture",
         "title": "Backend & Architecture",
-        "description": "高可用服务架构设计、关系型数据库工程、企业级安全保障与自动化部署流水线。",
+        "description": "高可用服务架构设计、隔离关系型数据库工程、零信任安全、分布式锁与自动化 CI/CD 流水线。",
         "skills": [
-          "FastAPI",
           "Python",
-          "Clean Architecture",
+          "FastAPI",
+          "Go",
           "PostgreSQL",
+          "Redis",
+          "gRPC",
           "Docker",
+          "Clean Architecture",
+          "Zero-Trust / RBAC",
           "CI/CD"
         ]
       },
       {
         "id": "hardware-iot",
         "title": "Hardware & IoT",
-        "description": "嵌入式硬件工程、微控制器固件开发、边缘计算（Edge Computing）与实时遥测协议。",
+        "description": "嵌入式硬件工程、微控制器固件开发、边缘计算（Edge Computing）、路由系统与实时遥测协议。",
         "skills": [
-          "Arduino",
-          "IoT",
-          "Edge Computing",
           "C++",
+          "Arduino",
           "ESP32",
+          "MQTT & WebSockets",
+          "Proteus VSM",
+          "Edge Computing",
+          "MikroTik / RouterOS",
           "Sensors & Telemetry"
         ]
       }
@@ -104,55 +114,204 @@
     "header": {
       "title": "精选项目",
       "accentWord": "精选",
-      "subtitle": "企业级实战经验与高可扩展系统架构落地"
+      "subtitle": "经过审计的企业级架构、已发表物联网研究与高韧性边缘系统"
     },
     "sourceCode": "源代码",
+    "architectureBtn": "架构与设计文档",
     "liveDemo": "在线演示",
     "downloadRelease": "下载发布版本",
     "viewDetails": "查看详情",
-    "productionBadge": "生产级上线",
-    "publicRepoBadge": "开源仓库",
-    "privateSourceBadge": "私有源码 · 学术评审中",
-    "previewUi": "放大预览界面",
+    "productionBadge": "生产级 • 架构展示",
+    "publicRepoBadge": "开源仓库 • Offline-First",
+    "privateSourceBadge": "私有源码 · 同行评审",
+    "previewUi": "放大预览界面画廊",
     "closePreview": "关闭预览",
+    "prevSlide": "上一张",
+    "nextSlide": "下一张",
+    "blueprintBadge": "架构蓝图",
     "items": [
       {
         "id": "elevator-ecosystem",
         "title": "Elevator Ecosystem Monorepo",
+        "shortTitle": "智能电梯生态",
+        "domainLabel": "企业级 ERP 与电商",
         "role": "全栈开发负责人兼系统架构师",
-        "organization": "Enterprise Monorepo",
+        "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "link": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
-        "liveUrl": "https://asanro.com",
-        "demo": "https://asanro.com",
+        "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
+        "demo": "https://web-portal-ivory-nine.vercel.app/",
         "releaseUrl": null,
-        "description": [
-          "企业级混合架构，深度整合 Next.js 客户 Web 门户、FastAPI 核心后端及面向现场运维工程师的 Flutter 离线优先（Offline-First）移动端应用。",
-          "严格落地整洁架构（Clean Architecture），结合 BLoC 状态管理规范与先进的 FIFO 离线队列数据同步机制。",
-          "以 PostgreSQL 构建企业级单一事实来源（Single Source of Truth）核心数据库，集成 RBAC 权限访问控制体系。"
+        "repoLabelKey": "architectureBtn",
+        "isPrivate": false,
+        "statusBadge": "生产级 • 架构展示",
+        "statusTone": "emerald",
+        "privateSourceLabel": null,
+        "gallery": [
+          {
+            "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
+            "alt": "智能电梯生态桌面端门户主页，展示维保合同与工程服务",
+            "caption": "Next.js 14 商业 Web 门户 — 24/7 电梯维保合同展示与工程服务目录。",
+            "width": 1440,
+            "height": 914,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/01-web-admin-orders.png",
+            "alt": "ERP 订单管理界面，包含四阶段流程步进器与配件明细发票",
+            "caption": "ERP 订单生命周期 — 四阶段进度追踪、配件明细账单与 ZarinPal v4 支付集成。",
+            "width": 1440,
+            "height": 1225,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/05-web-admin-command-center.png",
+            "alt": "中央 ERP 与 CRM 指挥中心 KPI 仪表盘",
+            "caption": "中央 ERP & CRM 指挥中心 — 实时业务 KPI 监控、合同状态总览与快速调度入口。",
+            "width": 1440,
+            "height": 1223,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/03-mobile-admin-panel.png",
+            "alt": "Flutter 移动端管理员面板，支持员工、楼宇与合同 RBAC 管理",
+            "caption": "Flutter 移动管理中心 — 基于环境变量引导的 ADMIN RBAC 控制台，管理员工、楼宇与服务合同。",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/04-mobile-technician-workbench.png",
+            "alt": "Flutter 现场工程师工作台，支持轿厢二维码扫描与离线待同步计数",
+            "caption": "离线优先工程师工作台 — 日常巡检工单、轿厢二维码扫描、应急调度与离线同步队列。",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/06-mobile-finance-dashboard.png",
+            "alt": "Flutter 移动财务仪表盘，展示合同应收账款与 30 天营收指标",
+            "caption": "移动财务与应收账款总账 — 30 天营收统计、合同回款追踪与即时收款登记。",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
         ],
-        "techStack": ["Next.js", "FastAPI", "Flutter", "PostgreSQL", "Clean Architecture"]
+        "blueprint": null,
+        "description": [
+          "多语言商业 Monorepo，统一整合 Next.js 14 Web 门户、Flutter 离线优先现场运维应用、FastAPI 核心 ERP 与 Telegram/Bale 机器人服务。",
+          "PostgreSQL 16 双库隔离架构（elevator_db 与 shopbot_db — 0 条跨库 SQL 查询、17 次 Alembic 迁移），通过零信任 S2S REST Bridge 桥接（纯 bcrypt 员工同步、hmac.compare_digest 校验与环境变量驱动管理员引导）。",
+          "高并发韧性由 Redis 7 Redlock（原子 Lua 脚本）、Transactional Outbox（SKIP LOCKED）、83 个 REST 接口 + 2 个 gRPC RPC 与 40 个自动化测试文件（146 个测试用例）共同保障。"
+        ],
+        "techStack": [
+          "Next.js 14",
+          "FastAPI",
+          "Flutter",
+          "PostgreSQL 16",
+          "Redis 7",
+          "gRPC",
+          "Zero-Trust S2S"
+        ]
       },
       {
         "id": "elevator-iot-telemetry",
         "title": "IoT Elevator Telemetry",
+        "shortTitle": "电梯 IoT 遥测",
+        "domainLabel": "已发表研究 • DSEA 2026",
         "role": "软硬件与物联网系统工程师",
-        "organization": "Hardware-to-Cloud System",
+        "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "link": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
         "demo": null,
         "releaseUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry/releases",
-        "description": [
-          "端到云（Hardware-to-Cloud）电梯遥测系统，基于 C++（Arduino 边缘节点）通过位掩码（Bit-Masking）高效采集信号，利用 MQTT 与 WebSockets 实现低于 50ms 延迟的实时故障广播。",
-          "工业级边缘固件工程，内置硬件看门狗与非阻塞 I/O 运行机制，保障系统高可靠运行。",
-          "完整的电路原理图设计与基于 Proteus VSM 虚拟仿真验证体系。"
+        "repoLabelKey": "architectureBtn",
+        "isPrivate": false,
+        "statusBadge": "已发表研究 • DSEA 2026",
+        "statusTone": "cyan",
+        "privateSourceLabel": null,
+        "gallery": [
+          {
+            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
+            "alt": "Proteus VSM 硬件在环原理图，包含 8 通道 PC817 光电隔离与 Arduino UNO 边缘嗅探器",
+            "caption": "Proteus VSM 硬件在环原理图 — 非侵入式 8 通道 PC817 光电隔离（24V 转 5V）、LM7805 稳压电路、Arduino UNO 边缘嗅探器与 DHT11 传感器。",
+            "width": 736,
+            "height": 697,
+            "orientation": "desktop",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
+            "alt": "Flutter 移动端深色 NOC 电梯集群总览与 MQTT 状态",
+            "caption": "Flutter 深色 NOC 集群总览 — 实时电梯健康指标、状态筛选器与池化 MQTT/TLS 设备监控。",
+            "width": 645,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
+            "alt": "Flutter 移动仪表盘显示 Watchdog 硬件超时诊断状态",
+            "caption": "运行期 Watchdog 诊断 — 实时 HARDWARE TIMEOUT 检测、七段数码管状态展示与故障排查指引。",
+            "width": 618,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
+            "alt": "温度告警阈值、MQTT/WebSocket 协议切换与加密 .iotbak 备份库界面",
+            "caption": "协议切换与加密保险库 — 可配置温控阈值、MQTT/WebSocket 切换及 PBKDF2 + AES-256-HMAC 加密 .iotbak 备份。",
+            "width": 629,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
+            "alt": "移动端后台监控、户外高对比度模式与实时 Watchdog 告警横幅",
+            "caption": "现场运维与告警 — 后台持续监控、户外高对比度模式（Outdoor Mode）与实时 Watchdog 告警横幅。",
+            "width": 620,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
+            "alt": "DSEA 2026 国际会议官方报告证书（ISC 与 DOR 认证）",
+            "caption": "DSEA 2026 官方学术会议证书 — 同行评审发表并通过 ISC（05260-86330）及 DOR 认证。",
+            "width": 1800,
+            "height": 1273,
+            "orientation": "desktop",
+            "fit": "contain"
+          }
         ],
-        "techStack": ["C++", "Arduino", "MQTT", "WebSockets", "Proteus VSM"]
+        "blueprint": null,
+        "description": [
+          "发表于 DSEA 2026 的端到云（Hardware-to-Cloud）电梯遥测架构，融合 8 通道 PC817 光电隔离与 C++/Arduino 位掩码边缘解码（< 2 ms 延迟、0% 提取误差），通过 MQTT 与 WebSockets 实现低于 50 ms 的实时告警。",
+          "容器化 Mosquitto、FastAPI 与非 root Nginx 边缘服务栈，配套 Flutter 3 深色 NOC 客户端，内置 38 种工业故障词典、30 s 运行期 Watchdog 与非阻塞 I/O。",
+          "集成 Encrypt-then-MAC 加密 .iotbak 备份保险库（PBKDF2-100k + AES-256-CBC + HMAC-SHA256）及 Proteus VSM 硬件在环电路仿真验证。"
+        ],
+        "techStack": [
+          "C++",
+          "Arduino",
+          "Flutter",
+          "MQTT / TLS",
+          "WebSockets",
+          "Proteus VSM"
+        ]
       },
       {
         "id": "taskflow-app",
         "title": "TaskFlow Workspace",
+        "shortTitle": "TaskFlow Workspace",
+        "domainLabel": "离线优先移动应用",
         "role": "移动应用架构师",
         "organization": "Productivity Application",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
@@ -160,16 +319,54 @@
         "liveUrl": null,
         "demo": null,
         "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases",
+        "repoLabelKey": "sourceCode",
+        "isPrivate": false,
+        "statusBadge": "开源仓库 • Offline-First",
+        "statusTone": "gold",
+        "privateSourceLabel": null,
+        "gallery": [],
+        "blueprint": {
+          "heading": "TaskFlow 整洁架构蓝图",
+          "tag": "CLEAN ARCH · BLoC",
+          "layers": [
+            {
+              "name": "Presentation",
+              "detail": "Flutter UI · BLoC"
+            },
+            {
+              "name": "Domain",
+              "detail": "Entities · UseCases"
+            },
+            {
+              "name": "Data Layer",
+              "detail": "SQLite · Offline Sync"
+            }
+          ],
+          "metrics": [
+            "Offline-First",
+            "ACID Local DB",
+            "60 FPS UI"
+          ]
+        },
         "description": [
-          "基于 Flutter 与 Dart 深度自研的高性能响应式任务工作区移动端应用，内置本地逻辑引擎、SQLite 强持久化及高可靠 BLoC 状态管理架构。",
-          "基于流畅手势交互与定制级微动效打造的高品质 UI/UX，完美支持动静态双重主题与多屏适配。",
-          "深度优化的关系型数据结构设计，保障瞬时查询响应与极致的 60fps 零掉帧丝滑体验。"
+          "基于 Flutter 与 Dart 深度自研的高性能响应式任务工作区移动端应用，内置本地逻辑引擎、SQLite ACID 强持久化及高可靠 BLoC 状态管理架构。",
+          "基于流畅手势交互与定制微动效打造的高品质 UI/UX，支持动态深浅主题与多屏自适应布局。",
+          "深度优化的关系型数据结构设计，保障瞬时查询响应与 60 FPS 零掉帧（Zero Frame Drops）丝滑体验。"
         ],
-        "techStack": ["Flutter", "Dart", "BLoC Pattern", "SQLite", "UI/UX"]
+        "techStack": [
+          "Flutter",
+          "Dart",
+          "BLoC Pattern",
+          "SQLite",
+          "Clean Architecture",
+          "UI/UX"
+        ]
       },
       {
         "id": "edgenet-platform",
         "title": "EdgeNet — 边缘网络访问控制与 Multi-WAN 统一管理平台",
+        "shortTitle": "EdgeNet",
+        "domainLabel": "边缘网络与 Multi-WAN",
         "role": "首席系统架构师与全栈工程师",
         "organization": "边缘网络管理平台",
         "githubUrl": null,
@@ -177,11 +374,50 @@
         "liveUrl": null,
         "demo": null,
         "releaseUrl": null,
+        "repoLabelKey": "privateSourceBadge",
         "isPrivate": true,
-        "statusBadge": "生产系统 · 私有源码（学术评审中）",
-        "privateSourceLabel": "私有源码 · 学术评审中",
-        "previewImage": "/images/projects/edgenet/admin-overview.png",
-        "previewAlt": "EdgeNet 管理控制台概览界面，展示 Multi-WAN 链路健康度、端口状态与实时遥测数据",
+        "statusBadge": "运行中 • 私有源码（同行评审）",
+        "statusTone": "gold",
+        "privateSourceLabel": "私有源码 · 同行评审中",
+        "gallery": [
+          {
+            "src": "/images/projects/edgenet/admin-overview.png",
+            "alt": "EdgeNet 管理控制台概览界面，展示 Multi-WAN 链路健康度、端口状态与实时遥测数据",
+            "caption": "管理员控制总览 — 实时网络健康评分、物理端口速率、双 WAN 故障切换遥测与无线开关控制。",
+            "width": 2545,
+            "height": 1279,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-home.png",
+            "alt": "EdgeNet 强制门户主页，展示流量配额、Multi-WAN 路由选择与 VPN 切换",
+            "caption": "用户认证门户 — 流量配额状态、实时吞吐率、交互式 Multi-WAN 线路选择与加密 VPN 开关。",
+            "width": 2559,
+            "height": 1064,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-usage.png",
+            "alt": "EdgeNet 30 天按设备流量分布图表与活跃会话管理界面",
+            "caption": "流量遥测与会话审计 — 30 天按设备带宽拆分、实时流量趋势曲线与一键下线活跃会话。",
+            "width": 2551,
+            "height": 1271,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-support.png",
+            "alt": "EdgeNet 门户内置支持消息与离线 PWA 快捷安装向导",
+            "caption": "内置支持与离线 PWA 引导 — 管理员直连工单消息与跨平台 PWA 桌面快捷方式安装指南。",
+            "width": 2481,
+            "height": 1244,
+            "orientation": "desktop",
+            "fit": "cover"
+          }
+        ],
+        "blueprint": null,
         "description": [
           "基于 Go 与 React/TypeScript 为资源受限边缘路由器打造的独立网络管理与访问控制平台，集成了强制门户认证、Multi-WAN 与 VPN 编排、实时遥测监控、支持 2FA 的 RBAC 权限体系，以及离线优先的 RTL/LTR 交互界面。"
         ],

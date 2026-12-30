@@ -5,18 +5,16 @@
     "projects": "Projects",
     "contact": "Contact Me",
     "allProjects": "All Projects",
-    "elevatorProject": "Elevator Ecosystem",
     "liveDemo": "Live Demo",
-    "downloadRelease": "Download Release",
     "sourceCode": "Source Code",
-    "privateSource": "Private Source · Under Academic Review",
+    "architectureBtn": "Architecture & ADRs",
     "viewDetails": "Details"
   },
   "hero": {
     "statusBadge": "Available for Enterprise Projects",
     "titlePrefix": "Software Architect & ",
     "titleHighlight": "Full-Stack Developer",
-    "description": "Designing and implementing scalable, secure, and performance-driven systems based on Clean Architecture, specializing in enterprise Next.js and Flutter ecosystems.",
+    "description": "Designing and implementing scalable, secure, and performance-driven systems based on Clean Architecture, specializing in enterprise Next.js, Go, FastAPI, and Flutter ecosystems.",
     "projectsBtn": "View Projects",
     "resumeBtn": "Download Resume",
     "resumePdf": "PDF Version",
@@ -33,12 +31,16 @@
   "mindset": {
     "sectionTitle": "Engineering Philosophy",
     "subtitle": "Foundational architectural principles for designing resilient, scalable, and mission-critical systems",
+    "pillarLabel": "PILLAR",
+    "zeroDebtBadge": "Quality & Security",
     "zeroDebtTitle": "Zero Technical Debt",
-    "zeroDebtDesc": "Commitment to clean architecture, strict type-safety, and highly scalable, bug-free codebases.",
+    "zeroDebtDesc": "Commitment to Clean Architecture, strict type-safety, automated test verification, and defense-in-depth security for maintainable, zero-debt systems.",
+    "offlineFirstBadge": "Edge Reliability",
     "offlineFirstTitle": "Offline-First Architecture",
-    "offlineFirstDesc": "Designing resilient mobile systems that function seamlessly without connectivity and sync reliably.",
+    "offlineFirstDesc": "Designing resilient mobile and edge systems that function seamlessly without connectivity and synchronize deterministically upon recovery.",
+    "hardwareCloudBadge": "End-to-End Synergy",
     "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "End-to-end expertise from C++/Arduino low-level signals to Next.js and FastAPI cloud deployments."
+    "hardwareCloudDesc": "End-to-end expertise from C++/Arduino low-level hardware telemetry to containerized Go, FastAPI, and Next.js production deployments."
   },
   "skills": {
     "header": {
@@ -54,47 +56,55 @@
         "skills": [
           "Next.js",
           "React",
-          "Tailwind v4",
           "TypeScript",
-          "PWA (Progressive Web App)",
+          "Tailwind v4",
+          "Multi-Locale i18n",
+          "PWA",
           "UI/UX Design"
         ]
       },
       {
         "id": "mobile-ecosystem",
         "title": "Mobile Ecosystem",
-        "description": "Cross-platform application engineering with BLoC architecture, offline-first capabilities, and Clean Architecture standards.",
+        "description": "Cross-platform application engineering with BLoC architecture, offline-first persistence, and Clean Architecture standards.",
         "skills": [
           "Flutter",
           "Dart",
           "BLoC Pattern",
           "Offline-First",
+          "SQLite",
           "Clean Architecture"
         ]
       },
       {
         "id": "backend-architecture",
         "title": "Backend & Architecture",
-        "description": "High-availability service architecture, relational database engineering, enterprise security, and automated deployment pipelines.",
+        "description": "High-availability service architecture, isolated relational databases, zero-trust security, distributed locking, and automated CI/CD pipelines.",
         "skills": [
-          "FastAPI",
           "Python",
-          "Clean Architecture",
+          "FastAPI",
+          "Go",
           "PostgreSQL",
+          "Redis",
+          "gRPC",
           "Docker",
+          "Clean Architecture",
+          "Zero-Trust / RBAC",
           "CI/CD"
         ]
       },
       {
         "id": "hardware-iot",
         "title": "Hardware & IoT",
-        "description": "Embedded hardware engineering, microcontroller firmware, edge computing architectures, and real-time telemetry protocols.",
+        "description": "Embedded hardware engineering, microcontroller firmware, edge computing architectures, routing systems, and real-time telemetry protocols.",
         "skills": [
-          "Arduino",
-          "IoT",
-          "Edge Computing",
           "C++",
+          "Arduino",
           "ESP32",
+          "MQTT & WebSockets",
+          "Proteus VSM",
+          "Edge Computing",
+          "MikroTik / RouterOS",
           "Sensors & Telemetry"
         ]
       }
@@ -104,55 +114,204 @@
     "header": {
       "title": "Featured Projects",
       "accentWord": "Projects",
-      "subtitle": "Enterprise experience and scalable systems architecture"
+      "subtitle": "Audited enterprise architectures, published IoT research, and resilient edge systems"
     },
     "sourceCode": "Source Code",
+    "architectureBtn": "Architecture & ADRs",
     "liveDemo": "Live Demo",
     "downloadRelease": "Download Release",
     "viewDetails": "View Details",
-    "productionBadge": "Production Live",
-    "publicRepoBadge": "Public Repo",
-    "privateSourceBadge": "Private Source · Under Academic Review",
-    "previewUi": "Inspect UI Preview",
+    "productionBadge": "Production • Architecture Showcase",
+    "publicRepoBadge": "Public Repo • Offline-First",
+    "privateSourceBadge": "Private Source · Peer Review",
+    "previewUi": "Inspect UI Gallery",
     "closePreview": "Close preview",
+    "prevSlide": "Previous slide",
+    "nextSlide": "Next slide",
+    "blueprintBadge": "Architecture Blueprint",
     "items": [
       {
         "id": "elevator-ecosystem",
         "title": "Elevator Ecosystem Monorepo",
+        "shortTitle": "Elevator Ecosystem",
+        "domainLabel": "Enterprise ERP & Commerce",
         "role": "Lead Full-Stack Developer & System Architect",
-        "organization": "Enterprise Monorepo",
+        "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "link": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
-        "liveUrl": "https://asanro.com",
-        "demo": "https://asanro.com",
+        "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
+        "demo": "https://web-portal-ivory-nine.vercel.app/",
         "releaseUrl": null,
-        "description": [
-          "Enterprise-grade hybrid architecture integrating a Next.js customer web portal, FastAPI core backend, and an offline-first Flutter application for field technicians.",
-          "Strict Clean Architecture implementation with BLoC state management and FIFO offline queue synchronization.",
-          "Centralized single source of truth database with PostgreSQL and role-based access control (RBAC)."
+        "repoLabelKey": "architectureBtn",
+        "isPrivate": false,
+        "statusBadge": "Production • Architecture Showcase",
+        "statusTone": "emerald",
+        "privateSourceLabel": null,
+        "gallery": [
+          {
+            "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
+            "alt": "Elevator Ecosystem desktop storefront showing maintenance contract positioning and engineering services",
+            "caption": "Next.js 14 Web Storefront — Commercial hero positioning, 24/7 maintenance contracts, and elevator engineering catalog.",
+            "width": 1440,
+            "height": 914,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/01-web-admin-orders.png",
+            "alt": "Web ERP order management showing 4-stage lifecycle stepper and itemized parts invoice",
+            "caption": "ERP Order Lifecycle — 4-stage workflow stepper, itemized parts invoice, and ZarinPal v4 checkout integration.",
+            "width": 1440,
+            "height": 1225,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/05-web-admin-command-center.png",
+            "alt": "Central ERP and CRM command center KPI dashboard",
+            "caption": "Central ERP & CRM Command Center — Real-time operational KPIs, contract tracking, and rapid dispatch controls.",
+            "width": 1440,
+            "height": 1223,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/03-mobile-admin-panel.png",
+            "alt": "Flutter mobile admin panel with RBAC controls for staff, buildings, and contracts",
+            "caption": "Flutter Mobile Admin Hub — Env-bootstrapped ADMIN RBAC workspace for managing staff, buildings, and service contracts.",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/04-mobile-technician-workbench.png",
+            "alt": "Flutter mobile field technician workbench with cabin QR scan and offline pending sync counter",
+            "caption": "Offline-First Technician Workbench — Daily field assignments, cabin QR scan launch, emergency dispatch, and offline sync queue.",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/06-mobile-finance-dashboard.png",
+            "alt": "Flutter mobile finance dashboard displaying receivables ledger and 30-day revenue metrics",
+            "caption": "Mobile Finance & Receivables Ledger — 30-day revenue metrics, contract receivables tracking, and instant payment registration.",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
         ],
-        "techStack": ["Next.js", "FastAPI", "Flutter", "PostgreSQL", "Clean Architecture"]
+        "blueprint": null,
+        "description": [
+          "Polyglot commercial monorepo unifying Next.js 14 Web Portal, Flutter Offline-First Field App, FastAPI Core ERP, and Telegram/Bale Bot Service.",
+          "Isolated Dual-DB PostgreSQL 16 (elevator_db & shopbot_db — 0 cross-DB SQL queries, 17 Alembic migrations) bridged via Zero-Trust S2S REST Bridge (bcrypt-only Staff Sync, hmac.compare_digest & Env-Driven Admin Bootstrap).",
+          "High-concurrency resilience powered by Redis 7 Redlock (atomic Lua), Transactional Outbox (SKIP LOCKED), 83 REST endpoints + 2 gRPC RPCs, and 40 automated test files (146 test cases)."
+        ],
+        "techStack": [
+          "Next.js 14",
+          "FastAPI",
+          "Flutter",
+          "PostgreSQL 16",
+          "Redis 7",
+          "gRPC",
+          "Zero-Trust S2S"
+        ]
       },
       {
         "id": "elevator-iot-telemetry",
         "title": "IoT Elevator Telemetry",
+        "shortTitle": "IoT Elevator Telemetry",
+        "domainLabel": "Published Research • DSEA 2026",
         "role": "Hardware & IoT Systems Engineer",
-        "organization": "Hardware-to-Cloud System",
+        "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "link": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
         "demo": null,
         "releaseUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry/releases",
-        "description": [
-          "Hardware-to-Cloud telemetry system utilizing C++ (Arduino Edge Node) for high-speed signal extraction via bit-masking, broadcasting real-time faults via MQTT and WebSockets with sub-50ms latency.",
-          "Industrial edge node firmware with hardware watchdogs and non-blocking I/O routines.",
-          "Comprehensive hardware circuit design and virtual simulation verified within Proteus VSM."
+        "repoLabelKey": "architectureBtn",
+        "isPrivate": false,
+        "statusBadge": "Published Research • DSEA 2026",
+        "statusTone": "cyan",
+        "privateSourceLabel": null,
+        "gallery": [
+          {
+            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
+            "alt": "Proteus VSM Hardware-in-the-Loop schematic with 8-channel PC817 galvanic opto-isolation and Arduino UNO edge sniffer",
+            "caption": "Proteus VSM HIL Schematic — Non-intrusive 8-channel PC817 galvanic opto-isolation (24V to 5V), LM7805 power stage, Arduino UNO edge sniffer, and DHT11 sensor.",
+            "width": 736,
+            "height": 697,
+            "orientation": "desktop",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
+            "alt": "Flutter mobile Dark NOC fleet overview showing monitored elevator units and MQTT status",
+            "caption": "Flutter Dark NOC Fleet Overview — Live elevator health KPIs, status filters, and pooled MQTT/TLS unit monitoring.",
+            "width": 645,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
+            "alt": "Flutter mobile dashboard showing active HARDWARE TIMEOUT watchdog diagnostic state",
+            "caption": "Operational Watchdog Diagnostics — Real-time HARDWARE TIMEOUT detection, 7-segment fault state readout, and diagnostic guidance.",
+            "width": 618,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
+            "alt": "Flutter mobile settings with thermal thresholds, MQTT/WebSocket protocol switch, and encrypted .iotbak vault",
+            "caption": "Protocol Switch & Encrypted Vault — Configurable thermal thresholds, MQTT/WebSocket selection, and PBKDF2 + AES-256-HMAC .iotbak backup vault.",
+            "width": 629,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
+            "alt": "Flutter mobile alerts screen with Background Monitor, Outdoor Mode, and live hardware watchdog notification",
+            "caption": "Field Operations & Alerting — Background monitor, Outdoor High-Contrast Mode, critical alerts, and live Watchdog notification banner.",
+            "width": 620,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
+            "alt": "Official DSEA 2026 ISC/DOR verified conference presentation certificate",
+            "caption": "DSEA 2026 Conference Certificate — Peer-reviewed & ISC-registered publication (ISC: 05260-86330 · DOR verified).",
+            "width": 1800,
+            "height": 1273,
+            "orientation": "desktop",
+            "fit": "contain"
+          }
         ],
-        "techStack": ["C++", "Arduino", "MQTT", "WebSockets", "Proteus VSM"]
+        "blueprint": null,
+        "description": [
+          "Peer-reviewed DSEA 2026 Hardware-to-Cloud telemetry architecture combining 8-channel PC817 galvanic opto-isolation and C++ Arduino edge bit-masking (< 2 ms decoding, 0% extraction error) with sub-50ms MQTT & WebSocket streaming.",
+          "Containerized Mosquitto, FastAPI, and non-root Nginx edge stack paired with a cross-platform Flutter 3 Dark NOC client featuring a 38-code fault dictionary, 30 s operational Watchdog, and Non-blocking I/O.",
+          "Encrypt-then-MAC .iotbak backup vault (PBKDF2-100k + AES-256-CBC + HMAC-SHA256) and Hardware-in-the-Loop circuit verification in Proteus VSM."
+        ],
+        "techStack": [
+          "C++",
+          "Arduino",
+          "Flutter",
+          "MQTT / TLS",
+          "WebSockets",
+          "Proteus VSM"
+        ]
       },
       {
         "id": "taskflow-app",
         "title": "TaskFlow Workspace",
+        "shortTitle": "TaskFlow Workspace",
+        "domainLabel": "Offline-First Mobile App",
         "role": "Mobile Application Architect",
         "organization": "Productivity Application",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
@@ -160,16 +319,54 @@
         "liveUrl": null,
         "demo": null,
         "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases",
+        "repoLabelKey": "sourceCode",
+        "isPrivate": false,
+        "statusBadge": "Public Repo • Offline-First",
+        "statusTone": "gold",
+        "privateSourceLabel": null,
+        "gallery": [],
+        "blueprint": {
+          "heading": "TaskFlow Clean Architecture Blueprint",
+          "tag": "CLEAN ARCH · BLoC",
+          "layers": [
+            {
+              "name": "Presentation",
+              "detail": "Flutter UI · BLoC"
+            },
+            {
+              "name": "Domain",
+              "detail": "Entities · UseCases"
+            },
+            {
+              "name": "Data Layer",
+              "detail": "SQLite · Offline Sync"
+            }
+          ],
+          "metrics": [
+            "Offline-First",
+            "ACID Local DB",
+            "60 FPS UI"
+          ]
+        },
         "description": [
-          "High-performance reactive task management mobile application engineered with Flutter and Dart, featuring local backend logic, SQLite persistence, and robust BLoC state management.",
-          "Fluid gesture-driven user interface with custom animations, dark/light dynamic theming, and responsive layouts.",
-          "Optimized relational database schema ensuring instant query execution and zero frame drops."
+          "High-performance reactive task management mobile application engineered with Flutter and Dart, featuring local backend logic, SQLite ACID persistence, and robust BLoC state management.",
+          "Fluid gesture-driven user interface with custom micro-animations, dynamic dark/light theming, and adaptive layouts.",
+          "Optimized relational database schema ensuring instant local query execution and Zero Frame Drops at 60 FPS."
         ],
-        "techStack": ["Flutter", "Dart", "BLoC Pattern", "SQLite", "UI/UX"]
+        "techStack": [
+          "Flutter",
+          "Dart",
+          "BLoC Pattern",
+          "SQLite",
+          "Clean Architecture",
+          "UI/UX"
+        ]
       },
       {
         "id": "edgenet-platform",
         "title": "EdgeNet — Edge Network Access Control & Multi-WAN Management Platform",
+        "shortTitle": "EdgeNet",
+        "domainLabel": "Edge Network & Multi-WAN",
         "role": "Lead Systems Architect & Full-Stack Engineer",
         "organization": "Edge Networking Platform",
         "githubUrl": null,
@@ -177,11 +374,50 @@
         "liveUrl": null,
         "demo": null,
         "releaseUrl": null,
+        "repoLabelKey": "privateSourceBadge",
         "isPrivate": true,
-        "statusBadge": "Production System · Private Source (Under Academic Review)",
-        "privateSourceLabel": "Private Source · Under Academic Review",
-        "previewImage": "/images/projects/edgenet/admin-overview.png",
-        "previewAlt": "EdgeNet sanitized administration dashboard overview showing multi-WAN link health, port telemetry, and system metrics",
+        "statusBadge": "Operational • Private Source (Peer Review)",
+        "statusTone": "gold",
+        "privateSourceLabel": "Private Source · Peer Review",
+        "gallery": [
+          {
+            "src": "/images/projects/edgenet/admin-overview.png",
+            "alt": "EdgeNet sanitized administration dashboard overview showing multi-WAN link health, port telemetry, and system metrics",
+            "caption": "Admin Control Overview — Real-time network health score, physical port status, dual-WAN failover telemetry, and wireless controls.",
+            "width": 2545,
+            "height": 1279,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-home.png",
+            "alt": "EdgeNet captive portal home showing active quota, multi-WAN route selector, and VPN tunnel toggle",
+            "caption": "User Captive Portal — Quota balance, live throughput meter, interactive multi-WAN route selection, and encrypted VPN toggle.",
+            "width": 2559,
+            "height": 1064,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-usage.png",
+            "alt": "EdgeNet usage analytics view with 30-day per-device bandwidth breakdown and active sessions list",
+            "caption": "Telemetry & Session Analytics — 30-day per-device bandwidth breakdown, live traffic timeline, and instant session revocation.",
+            "width": 2551,
+            "height": 1271,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-support.png",
+            "alt": "EdgeNet support messaging panel and offline-first PWA quick-install guide",
+            "caption": "Support & Offline PWA Onboarding — Integrated admin support messaging and cross-platform PWA shortcut installation guide.",
+            "width": 2481,
+            "height": 1244,
+            "orientation": "desktop",
+            "fit": "cover"
+          }
+        ],
+        "blueprint": null,
         "description": [
           "A self-contained network management and access-control platform built with Go and React/TypeScript for resource-constrained edge routers, delivering captive-portal authentication, multi-WAN and VPN orchestration, real-time telemetry, RBAC with 2FA, and an offline-first RTL/LTR interface."
         ],

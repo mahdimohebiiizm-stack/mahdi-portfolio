@@ -118,7 +118,7 @@ export default function Skills({ dict }: SkillsProps) {
                     {DOMAIN_ICONS[domain.id]}
                   </div>
                   <h3 className="text-xl font-bold text-white tracking-tight">
-                    {domain.title}
+                    <bdi dir="ltr">{domain.title}</bdi>
                   </h3>
                   <p className="text-sm text-slate-300 leading-relaxed">
                     <HighlightedText text={domain.description} />
@@ -126,23 +126,19 @@ export default function Skills({ dict }: SkillsProps) {
                 </div>
 
                 <div className="flex flex-wrap gap-2 pt-4 border-t border-gold/10">
-                  {(domain.id === "frontend-uiux" &&
-                  !domain.skills.some((s) => s.includes("PWA"))
-                    ? [...domain.skills, "PWA (Progressive Web App)"]
-                    : domain.skills
-                  ).map((skill) => {
-                    const isArchitectureHighlight = skill === "Clean Architecture";
-                    const isPwaHighlight =
-                      skill === "PWA (Progressive Web App)" ||
-                      skill.startsWith("PWA");
-                    const isProminent = isArchitectureHighlight || isPwaHighlight;
+                  {domain.skills.map((skill) => {
+                    const isProminent =
+                      skill === "Clean Architecture" ||
+                      skill === "Zero-Trust / RBAC" ||
+                      skill === "PWA";
 
                     return (
                       <span
                         key={skill}
+                        dir="ltr"
                         className={`inline-flex items-center px-3 py-1 rounded-full text-xs font-medium transition-all ${
                           isProminent
-                            ? "bg-gold/15 border border-gold/40 text-gold font-bold shadow-sm shadow-gold/20 scale-[1.03]"
+                            ? "bg-gold/15 border border-gold/40 text-gold font-bold shadow-sm shadow-gold/20"
                             : "bg-navy border border-navy-light text-slate-300 hover:border-gold/30 hover:text-white"
                         }`}
                       >

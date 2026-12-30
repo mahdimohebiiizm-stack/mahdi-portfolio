@@ -5,18 +5,16 @@
     "projects": "المشاريع",
     "contact": "اتصل بي",
     "allProjects": "جميع المشاريع",
-    "elevatorProject": "منظومة المصاعد",
     "liveDemo": "معاينة حية",
-    "downloadRelease": "تحميل الإصدار",
     "sourceCode": "الكود المصدري",
-    "privateSource": "كود مصدري خاص · قيد المراجعة الأكاديمية",
+    "architectureBtn": "المعمارية والوثائق (ADRs)",
     "viewDetails": "التفاصيل"
   },
   "hero": {
     "statusBadge": "متاح للمشاريع المؤسسية",
     "titlePrefix": "مهندس برمجيات و ",
     "titleHighlight": "مطور متكامل (Full-Stack)",
-    "description": "تصميم وبناء أنظمة برمجية عالية الأداء وقابلة للتوسع وآمنة ترتكز على Clean Architecture، مع التخصص في بيئات Next.js و Flutter للمؤسسات.",
+    "description": "تصميم وبناء أنظمة برمجية عالية الأداء وقابلة للتوسع وآمنة ترتكز على Clean Architecture، مع التخصص في بيئات Next.js و Go و FastAPI و Flutter للمؤسسات.",
     "projectsBtn": "عرض المشاريع",
     "resumeBtn": "تحميل السيرة الذاتية",
     "resumePdf": "نسخة PDF",
@@ -33,12 +31,16 @@
   "mindset": {
     "sectionTitle": "فلسفة الهندسة والمنهجية",
     "subtitle": "المبادئ المعمارية الأساسية لتصميم وتطوير أنظمة مرنة وعالية القابلية للتوسع",
+    "pillarLabel": "الركيزة",
+    "zeroDebtBadge": "الجودة والأمان",
     "zeroDebtTitle": "Zero Technical Debt",
-    "zeroDebtDesc": "الالتزام الصارم بالبنية النظيفة (Clean Architecture)، وأمان الأنواع البرمجية، وشفرات خالية من العيوب وقابلة للتوسع.",
+    "zeroDebtDesc": "الالتزام بالبنية النظيفة (Clean Architecture)، وأمان الأنواع الصارم، والتحقق عبر الاختبارات المؤتمتة، والأمان متعدد الطبقات لبناء أنظمة مستدامة وخالية من الديون التقنية.",
+    "offlineFirstBadge": "موثوقية الحافة",
     "offlineFirstTitle": "Offline-First Architecture",
-    "offlineFirstDesc": "تصميم أنظمة متقدمة للأجهزة المحمولة تعمل بسلاسة تامة دون اتصال بالإنترنت مع مزامنة بيانات فائقة الاستقرار.",
+    "offlineFirstDesc": "تصميم أنظمة متقدمة للهواتف والحافة تعمل بسلاسة تامة دون اتصال بالإنترنت مع مزامنة حتمية ومستقرة عند عودة الاتصال.",
+    "hardwareCloudBadge": "تكامل End-to-End",
     "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "خبرة متكاملة تبدأ من إشارات العتاد منخفضة المستوى بلغة C++ وArduino وصولاً إلى النشر السحابي باستخدام Next.js وFastAPI."
+    "hardwareCloudDesc": "خبرة متكاملة تبدأ من إشارات العتاد منخفضة المستوى بلغة C++ و Arduino وصولاً إلى النشر الحاوي لخدمات Go و FastAPI و Next.js."
   },
   "skills": {
     "header": {
@@ -54,9 +56,10 @@
         "skills": [
           "Next.js",
           "React",
-          "Tailwind v4",
           "TypeScript",
-          "PWA (Progressive Web App)",
+          "Tailwind v4",
+          "Multi-Locale i18n",
+          "PWA",
           "UI/UX Design"
         ]
       },
@@ -69,32 +72,39 @@
           "Dart",
           "BLoC Pattern",
           "Offline-First",
+          "SQLite",
           "Clean Architecture"
         ]
       },
       {
         "id": "backend-architecture",
         "title": "Backend & Architecture",
-        "description": "هندسة خدمات عالية التوافر، وقواعد بيانات علائقية، وأمان مؤسسي، وخطوط نشر مؤتمتة (CI/CD).",
+        "description": "هندسة خدمات عالية التوافر، وقواعد بيانات علائقية معزولة، وأمان Zero-Trust، وأقفال موزعة، وخطوط نشر مؤتمتة (CI/CD).",
         "skills": [
-          "FastAPI",
           "Python",
-          "Clean Architecture",
+          "FastAPI",
+          "Go",
           "PostgreSQL",
+          "Redis",
+          "gRPC",
           "Docker",
+          "Clean Architecture",
+          "Zero-Trust / RBAC",
           "CI/CD"
         ]
       },
       {
         "id": "hardware-iot",
         "title": "Hardware & IoT",
-        "description": "هندسة العتاد والأنظمة المدمجة، وبرمجة المتحكمات الدقيقة، والحوسبة الطرفية (Edge Computing)، وبروتوكولات القياس عن بعد.",
+        "description": "هندسة العتاد والأنظمة المدمجة، وبرمجة المتحكمات الدقيقة، والحوسبة الطرفية (Edge Computing)، وأنظمة التوجيه، وبروتوكولات القياس عن بعد.",
         "skills": [
-          "Arduino",
-          "IoT",
-          "Edge Computing",
           "C++",
+          "Arduino",
           "ESP32",
+          "MQTT & WebSockets",
+          "Proteus VSM",
+          "Edge Computing",
+          "MikroTik / RouterOS",
           "Sensors & Telemetry"
         ]
       }
@@ -104,55 +114,204 @@
     "header": {
       "title": "المشاريع البارزة",
       "accentWord": "البارزة",
-      "subtitle": "تجارب مؤسسية وهندسة معمارية للأنظمة القابلة للتوسع"
+      "subtitle": "معماريات مؤسسية مدققة، أبحاث IoT منشورة، وأنظمة حافة عالية الموثوقية"
     },
-    "sourceCode": "سورس كود",
+    "sourceCode": "الكود المصدري",
+    "architectureBtn": "المعمارية والوثائق (ADRs)",
     "liveDemo": "معاينة حية",
     "downloadRelease": "تحميل الإصدار",
     "viewDetails": "عرض التفاصيل",
-    "productionBadge": "نسخة الإنتاج",
-    "publicRepoBadge": "مستودع عام",
-    "privateSourceBadge": "كود مصدري خاص · قيد المراجعة الأكاديمية",
-    "previewUi": "تكبير معاينة الواجهة",
+    "productionBadge": "إنتاجي • عرض معماري",
+    "publicRepoBadge": "مستودع عام • Offline-First",
+    "privateSourceBadge": "كود خاص · مراجعة علمية",
+    "previewUi": "استعراض معرض الواجهات",
     "closePreview": "إغلاق المعاينة",
+    "prevSlide": "الشريحة السابقة",
+    "nextSlide": "الشريحة التالية",
+    "blueprintBadge": "مخطط المعمارية",
     "items": [
       {
         "id": "elevator-ecosystem",
         "title": "Elevator Ecosystem Monorepo",
+        "shortTitle": "منظومة المصاعد",
+        "domainLabel": "ERP مؤسسي وتجارة إلكترونية",
         "role": "مطور رئيسي ومهندس أنظمة",
-        "organization": "Enterprise Monorepo",
+        "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "link": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
-        "liveUrl": "https://asanro.com",
-        "demo": "https://asanro.com",
+        "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
+        "demo": "https://web-portal-ivory-nine.vercel.app/",
         "releaseUrl": null,
-        "description": [
-          "بنية هجينة متطورة على مستوى المؤسسات تدمج بوابة عملاء ويب بـ Next.js، ونواة خلفية بـ FastAPI، وتطبيق جوال Flutter يعمل دون اتصال (Offline-First) للفنيين الميدانيين.",
-          "تطبيق صارم لمعمارية Clean Architecture مع إدارة الحالة بنمط BLoC ومزامنة قوائم الانتظار في وضع عدم الاتصال (FIFO).",
-          "قاعدة بيانات مركزية موحدة (Single Source of Truth) باستخدام PostgreSQL ونظام متقدم للتحكم في الصلاحيات (RBAC)."
+        "repoLabelKey": "architectureBtn",
+        "isPrivate": false,
+        "statusBadge": "إنتاجي • عرض معماري",
+        "statusTone": "emerald",
+        "privateSourceLabel": null,
+        "gallery": [
+          {
+            "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
+            "alt": "واجهة بوابة الويب لمنظومة المصاعد تعرض عقود الصيانة والخدمات الهندسية",
+            "caption": "واجهة ويب Next.js 14 — عرض عقود الصيانة الدورية على مدار الساعة وكتالوج خدمات وقطع المصاعد.",
+            "width": 1440,
+            "height": 914,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/01-web-admin-orders.png",
+            "alt": "إدارة الطلبات في نظام ERP مع مسار من 4 مراحل وفاتورة تفصيلية",
+            "caption": "دورة حياة الطلبات في ERP — متتبع من 4 مراحل، فاتورة قطع تفصيلية وتكامل دفع ZarinPal v4.",
+            "width": 1440,
+            "height": 1225,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/05-web-admin-command-center.png",
+            "alt": "مركز قيادة ERP و CRM مع مؤشرات الأداء الفورية",
+            "caption": "مركز قيادة ERP و CRM — مؤشرات الأداء التشغيلية الفورية، تتبع العقود وأدوات التوجيه السريع.",
+            "width": 1440,
+            "height": 1223,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/03-mobile-admin-panel.png",
+            "alt": "لوحة إدارة تطبيق Flutter بصلاحيات RBAC للموظفين والمباني والعقود",
+            "caption": "لوحة إدارة الجوال بـ Flutter — صلاحيات ADMIN RBAC مهيأة عبر متغيرات البيئة لإدارة الطواقم والمباني والعقود.",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/04-mobile-technician-workbench.png",
+            "alt": "منصة عمل الفني الميداني في تطبيق Flutter مع مسح QR وعداد المزامنة دون اتصال",
+            "caption": "منصة الفني الميداني Offline-First — المهام اليومية، مسح رمز QR للمصعد، البلاغات الطارئة وصف المزامنة دون اتصال.",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/elevator-ecosystem/06-mobile-finance-dashboard.png",
+            "alt": "لوحة المالية في تطبيق Flutter تعرض سجل المستحقات وإيرادات 30 يوماً",
+            "caption": "لوحة المالية وسجل المستحقات — مؤشرات إيرادات 30 يوماً، متابعة عقود الصيانة وتسجيل المدفوعات الفوري.",
+            "width": 460,
+            "height": 956,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
         ],
-        "techStack": ["Next.js", "FastAPI", "Flutter", "PostgreSQL", "Clean Architecture"]
+        "blueprint": null,
+        "description": [
+          "مستودع تجاري متعدد اللغات يوحّد بوابة ويب Next.js 14 وتطبيق Flutter الميداني الداعم للعمل دون اتصال (Offline-First) ونواة FastAPI ERP وخدمة بوت Telegram/Bale.",
+          "قواعد بيانات معزولة Dual-DB على PostgreSQL 16 (elevator_db و shopbot_db — 0 استعلامات عابرة للقواعد، 17 ترحيل Alembic) مربوطة عبر جسر Zero-Trust S2S REST Bridge (مزامنة طواقم بـ bcrypt و hmac.compare_digest وتهيئة مدير من متغيرات البيئة).",
+          "مرونة عالية التزامن عبر Redis 7 Redlock (سكربت Lua ذري)، نمط Transactional Outbox (SKIP LOCKED)، 83 نقطة REST و 2 خدمة gRPC، و 40 ملف اختبار مؤتمت (146 حالة اختبار)."
+        ],
+        "techStack": [
+          "Next.js 14",
+          "FastAPI",
+          "Flutter",
+          "PostgreSQL 16",
+          "Redis 7",
+          "gRPC",
+          "Zero-Trust S2S"
+        ]
       },
       {
         "id": "elevator-iot-telemetry",
         "title": "IoT Elevator Telemetry",
+        "shortTitle": "تتبع المصاعد IoT",
+        "domainLabel": "بحث منشور • DSEA 2026",
         "role": "مهندس برمجيات وعتاد",
-        "organization": "Hardware-to-Cloud System",
+        "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "link": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
         "demo": null,
         "releaseUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry/releases",
-        "description": [
-          "نظام تتبع عن بعد يربط العتاد بالسحابة (Hardware-to-Cloud) بلغة C++ (عقدة حافة Arduino) لاستخراج الإشارات فائقة السرعة عبر تقنية Bit-Masking وبث الأعطال عبر MQTT وWebSockets بتأخير أقل من 50 مللي ثانية.",
-          "برمجيات مدمجة صناعية قوية تدعم مراقبة العتاد (Watchdogs) وعمليات الإدخال/الإخراج غير المعطلة.",
-          "تصميم دارات عتادية متكامل ومحاكاة دقيقة للأنظمة عبر بيئة Proteus VSM."
+        "repoLabelKey": "architectureBtn",
+        "isPrivate": false,
+        "statusBadge": "بحث منشور • DSEA 2026",
+        "statusTone": "cyan",
+        "privateSourceLabel": null,
+        "gallery": [
+          {
+            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
+            "alt": "مخطط محاكاة Proteus VSM مع عزل غلفاني PC817 بـ 8 قنوات ومستشعر Arduino UNO",
+            "caption": "مخطط HIL في Proteus VSM — عزل غلفاني غير متطفل بـ 8 قنوات PC817 (تحويل 24V إلى 5V)، منظم LM7805، عقدة Arduino UNO وحساس DHT11.",
+            "width": 736,
+            "height": 697,
+            "orientation": "desktop",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
+            "alt": "واجهة أسطول المصاعد في تطبيق Flutter بسمة Dark NOC وحالة MQTT",
+            "caption": "نظرة شاملة على الأسطول (Dark NOC) — مؤشرات صحة المصاعد الفورية، الفلاتر السريعة ومراقبة اتصال MQTT/TLS.",
+            "width": 645,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
+            "alt": "لوحة التشخيص في تطبيق Flutter تعرض حالة Watchdog HARDWARE TIMEOUT",
+            "caption": "مراقب العتاد Watchdog — اكتشاف فوري لحالة HARDWARE TIMEOUT وعرض شاشة الأعطال مع الإرشاد التشخيصي.",
+            "width": 618,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
+            "alt": "إعدادات العتبات الحرارية ومبدل MQTT/WebSocket وخزنة النسخ الاحتياطي المشفرة .iotbak",
+            "caption": "تبديل البروتوكول والخزنة المشفرة — ضبط عتبات الحرارة، الاختيار بين MQTT/WebSocket وخزنة .iotbak المشفرة بـ PBKDF2 و AES-256-HMAC.",
+            "width": 629,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
+            "alt": "شاشة التنبيهات مع المراقبة بالخلفية ووضع الإضاءة الخارجية وتنبيه Watchdog",
+            "caption": "العمليات الميدانية والتنبيهات — المراقبة في الخلفية، الوضع الخارجي عالي التباين (Outdoor Mode) وشريط تنبيه Watchdog المباشر.",
+            "width": 620,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
+            "alt": "شهادة عرض البحث الرسمية في مؤتمر DSEA 2026 الموثقة برقم ISC و DOR",
+            "caption": "شهادة مؤتمر DSEA 2026 الرسمية — بحث محكم ومسجل في ISC برمز 05260-86330 ومعرف DOR موثق.",
+            "width": 1800,
+            "height": 1273,
+            "orientation": "desktop",
+            "fit": "contain"
+          }
         ],
-        "techStack": ["C++", "Arduino", "MQTT", "WebSockets", "Proteus VSM"]
+        "blueprint": null,
+        "description": [
+          "معمارية قياس عن بعد (Hardware-to-Cloud) محكمة ومنشورة في مؤتمر DSEA 2026 تدمج العزل الغلفاني PC817 بـ 8 قنوات وفك التشفير البتي بلغة C++ على Arduino (أقل من 2 ms وخطأ 0%) مع بث MQTT و WebSockets بأقل من 50 ms.",
+          "حزمة حاويات طرفية تضم Mosquitto و FastAPI و Nginx غير جذري مع عميل Flutter 3 بقاموس 38 رمز عطل، ومراقب Watchdog لمدة 30 s وعمليات (Non-blocking I/O).",
+          "خزنة نسخ احتياطي Encrypt-then-MAC بصيغة .iotbak (PBKDF2-100k + AES-256-CBC + HMAC-SHA256) وتحقق كامل عبر المحاكاة في Proteus VSM."
+        ],
+        "techStack": [
+          "C++",
+          "Arduino",
+          "Flutter",
+          "MQTT / TLS",
+          "WebSockets",
+          "Proteus VSM"
+        ]
       },
       {
         "id": "taskflow-app",
         "title": "TaskFlow Workspace",
+        "shortTitle": "TaskFlow Workspace",
+        "domainLabel": "تطبيق جوال Offline-First",
         "role": "مطور تطبيقات الهواتف الذكية",
         "organization": "Productivity Application",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
@@ -160,16 +319,54 @@
         "liveUrl": null,
         "demo": null,
         "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases",
+        "repoLabelKey": "sourceCode",
+        "isPrivate": false,
+        "statusBadge": "مستودع عام • Offline-First",
+        "statusTone": "gold",
+        "privateSourceLabel": null,
+        "gallery": [],
+        "blueprint": {
+          "heading": "مخطط المعمارية النظيفة لتطبيق TaskFlow",
+          "tag": "CLEAN ARCH · BLoC",
+          "layers": [
+            {
+              "name": "Presentation",
+              "detail": "Flutter UI · BLoC"
+            },
+            {
+              "name": "Domain",
+              "detail": "Entities · UseCases"
+            },
+            {
+              "name": "Data Layer",
+              "detail": "SQLite · Offline Sync"
+            }
+          ],
+          "metrics": [
+            "Offline-First",
+            "ACID Local DB",
+            "60 FPS UI"
+          ]
+        },
         "description": [
-          "تطبيق جوال تفاعلي عالي الأداء لإدارة المهام ومساحات العمل مطور بتقنيات Flutter وDart، يتميز بمنطق معالجة محلي، وتخزين دائم عبر SQLite، وإدارة حالة قوية بنمط BLoC.",
+          "تطبيق جوال تفاعلي عالي الأداء لإدارة المهام ومساحات العمل مطور بتقنيات Flutter و Dart، يتميز بمنطق معالجة محلي، وتخزين ACID دائم عبر SQLite، وإدارة حالة قوية بنمط BLoC.",
           "واجهة مستخدم مرنة تعتمد على الإيماءات، وحركات تفاعلية سلسة، وتصميم مستجيب يدعم السمات الديناميكية.",
-          "هيكلة قواعد بيانات علائقية محسنة تضمن سرعة استرجاع فورية للبيانات وأداء سلس بنسبة 60 إطاراً في الثانية."
+          "هيكلة قواعد بيانات علائقية محسنة تضمن سرعة استرجاع فورية للبيانات دون فقدان إطارات (Zero Frame Drops) بمعدل 60 FPS."
         ],
-        "techStack": ["Flutter", "Dart", "BLoC Pattern", "SQLite", "UI/UX"]
+        "techStack": [
+          "Flutter",
+          "Dart",
+          "BLoC Pattern",
+          "SQLite",
+          "Clean Architecture",
+          "UI/UX"
+        ]
       },
       {
         "id": "edgenet-platform",
         "title": "EdgeNet — منصة متكاملة للتحكم بالوصول وإدارة شبكات Multi-WAN الطرفية",
+        "shortTitle": "EdgeNet",
+        "domainLabel": "الشبكات الطرفية و Multi-WAN",
         "role": "مهندس معماري رئيسي ومطور متكامل (Full-Stack)",
         "organization": "منصة إدارة الشبكات الطرفية",
         "githubUrl": null,
@@ -177,13 +374,52 @@
         "liveUrl": null,
         "demo": null,
         "releaseUrl": null,
+        "repoLabelKey": "privateSourceBadge",
         "isPrivate": true,
-        "statusBadge": "نظام إنتاجي · كود مصدري خاص (قيد المراجعة الأكاديمية)",
-        "privateSourceLabel": "كود مصدري خاص · قيد المراجعة الأكاديمية",
-        "previewImage": "/images/projects/edgenet/admin-overview.png",
-        "previewAlt": "لقطة من لوحة تحكم EdgeNet تعرض حالة روابط Multi-WAN والمنافذ والقياس عن بعد في الوقت الفعلي",
+        "statusBadge": "تشغيلي • كود خاص (مراجعة علمية)",
+        "statusTone": "gold",
+        "privateSourceLabel": "كود مصدري خاص · قيد المراجعة العلمية",
+        "gallery": [
+          {
+            "src": "/images/projects/edgenet/admin-overview.png",
+            "alt": "لقطة من لوحة تحكم EdgeNet تعرض حالة روابط Multi-WAN والمنافذ والقياس عن بعد في الوقت الفعلي",
+            "caption": "نظرة شاملة للوحة الإدارة — مؤشر صحة الشبكة، حالة منافذ الإيثرنت، قياس روابط Multi-WAN الاحتياطية والتحكم بالشبكات اللاسلكية.",
+            "width": 2545,
+            "height": 1279,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-home.png",
+            "alt": "بوابة مستخدم EdgeNet تعرض رصيد الحصة واختيار مسار Multi-WAN وتفعيل VPN",
+            "caption": "بوابة المستخدم — عرض حصة الاستهلاك، سرعة الاتصال الفورية، اختيار مسار Multi-WAN وتبديل نفق VPN المشفر.",
+            "width": 2559,
+            "height": 1064,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-usage.png",
+            "alt": "لوحة تحليل الاستهلاك خلال 30 يوماً لكل جهاز والجلسات النشطة في EdgeNet",
+            "caption": "تحليلات الاستهلاك والجلسات — تفصيل استهلاك 30 يوماً لكل جهاز، مخطط حركة البيانات وإنهاء الجلسات الفوري.",
+            "width": 2551,
+            "height": 1271,
+            "orientation": "desktop",
+            "fit": "cover"
+          },
+          {
+            "src": "/images/projects/edgenet/portal-support.png",
+            "alt": "لوحة الدعم الفني ودليل تثبيت تطبيق PWA السريع في EdgeNet",
+            "caption": "الدعم وتثبيت PWA دون اتصال — مراسلة مدير الشبكة مباشرة ودليل التثبيت السريع على Android و iOS وسطح المكتب.",
+            "width": 2481,
+            "height": 1244,
+            "orientation": "desktop",
+            "fit": "cover"
+          }
+        ],
+        "blueprint": null,
         "description": [
-          "منصة مستقلة لإدارة الشبكات والتحكم بالوصول مطورة بلغة Go وReact/TypeScript لموجهات الحافة محدودة الموارد؛ توفر بوابة مصادقة وإدارة حصص، وتنسيق Multi-WAN وVPN، ولوحات مراقبة فورية، وصلاحيات RBAC مع 2FA، وواجهة مستخدم تدعم العمل دون اتصال وRTL/LTR."
+          "منصة مستقلة لإدارة الشبكات والتحكم بالوصول مطورة بلغة Go و React/TypeScript لموجهات الحافة محدودة الموارد؛ توفر بوابة مصادقة وإدارة حصص، وتنسيق Multi-WAN و VPN، ولوحات مراقبة فورية، وصلاحيات (RBAC) مع 2FA، وواجهة مستخدم تدعم العمل دون اتصال و (RTL/LTR)."
         ],
         "techStack": [
           "Go",

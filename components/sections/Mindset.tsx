@@ -16,7 +16,7 @@ export default function Mindset({ dict }: MindsetProps) {
       id: "zero-debt",
       title: dict.zeroDebtTitle,
       description: dict.zeroDebtDesc,
-      badge: "Quality & Resilience",
+      badge: dict.zeroDebtBadge,
       iconBorder: "border-gold/30 bg-gold/10 text-gold shadow-gold/20",
       accentGlow: "from-gold/20 via-transparent to-transparent",
       icon: (
@@ -40,7 +40,7 @@ export default function Mindset({ dict }: MindsetProps) {
       id: "offline-first",
       title: dict.offlineFirstTitle,
       description: dict.offlineFirstDesc,
-      badge: "Edge Reliability",
+      badge: dict.offlineFirstBadge,
       iconBorder: "border-emerald-500/30 bg-emerald-500/10 text-emerald-400 shadow-emerald-500/20",
       accentGlow: "from-emerald-500/20 via-transparent to-transparent",
       icon: (
@@ -68,7 +68,7 @@ export default function Mindset({ dict }: MindsetProps) {
       id: "hardware-cloud",
       title: dict.hardwareCloudTitle,
       description: dict.hardwareCloudDesc,
-      badge: "End-to-End Synergy",
+      badge: dict.hardwareCloudBadge,
       iconBorder: "border-cyan-500/30 bg-cyan-500/10 text-cyan-400 shadow-cyan-500/20",
       accentGlow: "from-cyan-500/20 via-transparent to-transparent",
       icon: (
@@ -102,7 +102,7 @@ export default function Mindset({ dict }: MindsetProps) {
       {/* Ambient background glow */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gold/5 rounded-full blur-3xl -z-10"
+        className="pointer-events-none absolute top-1/2 inset-x-0 mx-auto -translate-y-1/2 w-96 h-96 bg-gold/5 rounded-full blur-3xl -z-10"
       />
 
       <Container>
@@ -134,13 +134,13 @@ export default function Mindset({ dict }: MindsetProps) {
                     >
                       {pillar.icon}
                     </div>
-                    <span className="text-[11px] font-mono uppercase tracking-wider text-slate-400 bg-white/5 px-2.5 py-1 rounded-full border border-white/5">
+                    <span className="text-[11px] font-medium tracking-wide text-slate-300 bg-white/5 px-2.5 py-1 rounded-full border border-white/5">
                       {pillar.badge}
                     </span>
                   </div>
 
                   <h3 className="text-xl font-bold text-white tracking-tight group-hover:text-gold transition-colors">
-                    {pillar.title}
+                    <bdi dir="ltr">{pillar.title}</bdi>
                   </h3>
 
                   <p className="text-sm text-slate-300 leading-relaxed">
@@ -150,7 +150,9 @@ export default function Mindset({ dict }: MindsetProps) {
 
                 {/* Bottom decorative bar */}
                 <div className="mt-6 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-slate-400 font-mono">
-                  <span className="text-gold/80">0{index + 1} {"//"} PILLAR</span>
+                  <span className="text-gold/80">
+                    <bdi dir="ltr">0{index + 1}</bdi> {"//"} {dict.pillarLabel}
+                  </span>
                   <span className="h-1.5 w-1.5 rounded-full bg-gold/40 group-hover:bg-gold transition-colors" />
                 </div>
               </GlassCard>
