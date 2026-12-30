@@ -20,6 +20,7 @@ export async function getDictionary(locale: string) {
 }
 
 export type Dictionary = Awaited<ReturnType<typeof getDictionary>>;
+export type SeoDict = Dictionary["seo"];
 export type NavbarDict = Dictionary["navbar"];
 export type HeroDict = Dictionary["hero"];
 export type MindsetDict = Dictionary["mindset"];
@@ -62,6 +63,7 @@ export interface ProjectItem {
   organization: string;
   githubUrl: string | null;
   liveUrl: string | null;
+  releaseUrl: string | null;
   repoCtaType: string;
   secondaryActionType: string;
   secondarySlideIndex: number | null;
@@ -79,6 +81,7 @@ export type ProjectsDict = Omit<Dictionary["projects"], "items"> & {
   sourceCode: string;
   showcaseBtn: string;
   liveDemo: string;
+  releaseBtn: string;
   inspectGalleryBtn: string;
   dseaCertBtn: string;
   walkthroughBtn: string;

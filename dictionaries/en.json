@@ -1,4 +1,7 @@
 {
+  "seo": {
+    "title": "Mahdi Mohebi Nia | Principal Software Architect"
+  },
   "navbar": {
     "brand": "M.M.NIA",
     "skills": "Skills",
@@ -119,6 +122,7 @@
     "sourceCode": "Source Code",
     "showcaseBtn": "Architecture Showcase",
     "liveDemo": "Live Demo",
+    "releaseBtn": "Download v1.0.0 APK",
     "inspectGalleryBtn": "Inspect UI Gallery",
     "dseaCertBtn": "DSEA 2026 Gallery & Certificate",
     "walkthroughBtn": "Request Technical Walkthrough",
@@ -138,6 +142,7 @@
         "organization": "Enterprise SaaS Platform (v3.0.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
         "liveUrl": null,
+        "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "gallery",
         "secondarySlideIndex": 0,
@@ -253,6 +258,7 @@
         "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
+        "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "live",
         "secondarySlideIndex": null,
@@ -319,7 +325,7 @@
         "description": [
           "Polyglot commercial monorepo unifying Next.js 14 Web Portal, Flutter Offline-First Field App, FastAPI Core ERP, and Telegram/Bale Bot Service.",
           "Isolated Dual-DB PostgreSQL 16 (elevator_db & shopbot_db — 0 cross-DB SQL queries, 17 Alembic migrations) bridged via Zero-Trust S2S REST Bridge (bcrypt-only Staff Sync, hmac.compare_digest & Env-Driven Admin Bootstrap).",
-          "High-concurrency resilience powered by Redis 7 Redlock (atomic Lua), Transactional Outbox (SKIP LOCKED), 83 REST endpoints + 2 gRPC RPCs, and 40 automated test files (146 test cases)."
+          "High-concurrency resilience powered by Redis 7 Redlock (atomic Lua), Transactional Outbox (SKIP LOCKED), 83+ REST endpoints + 2 gRPC RPCs, and 40 automated test files (146 test cases)."
         ],
         "techStack": [
           "Next.js 14",
@@ -341,6 +347,7 @@
         "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
+        "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "certificate",
         "secondarySlideIndex": 5,
@@ -405,7 +412,7 @@
         ],
         "blueprint": null,
         "description": [
-          "Published DSEA 2026 Hardware-to-Cloud telemetry architecture combining 8-channel PC817 galvanic opto-isolation and C++ Arduino edge bit-masking (< 2 ms decoding, 0% extraction error) with sub-50ms MQTT & WebSocket streaming.",
+          "Published DSEA 2026 Hardware-to-Cloud telemetry architecture combining 8-channel PC817 galvanic opto-isolation and C++ Arduino edge bit-masking (< 2 ms decoding, 0% extraction error) with 15–45 ms local WebSocket HIL telemetry and pooled MQTT/TLS streaming.",
           "Containerized Mosquitto, FastAPI, and non-root Nginx edge stack paired with a cross-platform Flutter 3 Dark NOC client featuring a 38-code fault dictionary, 30 s operational Watchdog, and Non-blocking I/O.",
           "Encrypt-then-MAC .iotbak backup vault (PBKDF2-100k + AES-256-CBC + HMAC-SHA256) and Hardware-in-the-Loop circuit verification in Proteus VSM."
         ],
@@ -425,11 +432,12 @@
         "shortTitle": "TaskFlow Workspace",
         "domainLabel": "Open-Source Offline-First Mobile",
         "role": "Mobile Application Architect",
-        "organization": "Open-Source Productivity App",
+        "organization": "Open-Source Productivity App (v1.0.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
         "liveUrl": null,
+        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/tag/v1.0.0",
         "repoCtaType": "source",
-        "secondaryActionType": "none",
+        "secondaryActionType": "release",
         "secondarySlideIndex": null,
         "statusBadge": "Open Source · Offline-First",
         "statusTone": "gold",
@@ -437,7 +445,7 @@
         "gallery": [],
         "blueprint": {
           "heading": "TaskFlow Clean Architecture Blueprint",
-          "tag": "CLEAN ARCH · BLoC",
+          "tag": "CLEAN ARCH · SQLCIPHER",
           "layers": [
             {
               "name": "Presentation",
@@ -445,31 +453,32 @@
             },
             {
               "name": "Domain",
-              "detail": "Entities · UseCases"
+              "detail": "UseCases · GetIt DI"
             },
             {
               "name": "Data Layer",
-              "detail": "SQLite · Offline Sync"
+              "detail": "SQLCipher AES-256 · KeyStore"
             }
           ],
           "metrics": [
-            "Offline-First",
-            "ACID Local DB",
+            "SQLCipher AES-256",
+            "Hardware KeyStore",
             "60 FPS UI"
           ]
         },
         "description": [
-          "High-performance reactive task management mobile application engineered with Flutter and Dart, featuring local backend logic, SQLite ACID persistence, and robust BLoC state management.",
-          "Fluid gesture-driven user interface with custom micro-animations, dynamic dark/light theming, and adaptive layouts.",
-          "Optimized relational database schema ensuring instant local query execution and Zero Frame Drops at 60 FPS."
+          "High-performance offline-first task management mobile application engineered with Flutter and Dart under strict Clean Architecture, BLoC state management, and GetIt dependency injection.",
+          "Secured local ACID persistence backed by SQLCipher AES-256 encryption at rest with cryptographic key management via Android KeyStore and iOS Keychain.",
+          "Fluid gesture-driven UI with dynamic theming, zero cloud-latency dependency, automated v1.0.0 APK releases, and Zero Frame Drops at 60 FPS."
         ],
         "techStack": [
           "Flutter",
           "Dart",
           "BLoC Pattern",
-          "SQLite",
-          "Clean Architecture",
-          "UI/UX"
+          "SQLCipher AES-256",
+          "Hardware KeyStore",
+          "GetIt DI",
+          "Clean Architecture"
         ]
       },
       {
@@ -482,6 +491,7 @@
         "organization": "Edge Networking Platform",
         "githubUrl": null,
         "liveUrl": null,
+        "releaseUrl": null,
         "repoCtaType": "none",
         "secondaryActionType": "walkthrough",
         "secondarySlideIndex": null,

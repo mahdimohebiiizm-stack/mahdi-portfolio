@@ -1,4 +1,7 @@
 {
+  "seo": {
+    "title": "مهدی محبی نیا | معمار ارشد نرم‌افزار و توسعه‌دهنده فول‌استک"
+  },
   "navbar": {
     "brand": "M.M.NIA",
     "skills": "مهارت‌ها",
@@ -119,6 +122,7 @@
     "sourceCode": "کد منبع (GitHub)",
     "showcaseBtn": "ویترین معماری (GitHub)",
     "liveDemo": "پیش‌نمایش زنده",
+    "releaseBtn": "دانلود نسخه v1.0.0",
     "inspectGalleryBtn": "مشاهده گالری رابط کاربری",
     "dseaCertBtn": "گالری و گواهی DSEA 2026",
     "walkthroughBtn": "درخواست جلسه فنی و دمو",
@@ -138,6 +142,7 @@
         "organization": "پلتفرم سازمانی SaaS (v3.0.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
         "liveUrl": null,
+        "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "gallery",
         "secondarySlideIndex": 0,
@@ -253,6 +258,7 @@
         "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
+        "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "live",
         "secondarySlideIndex": null,
@@ -319,7 +325,7 @@
         "description": [
           "مونوریپوی تجاری چندزبانه یکپارچه‌کننده پورتال وب Next.js 14، اپلیکیشن موبایل Offline-First با Flutter برای تکنسین‌های میدانی، هسته ERP با FastAPI و سرویس ربات Telegram/Bale.",
           "معماری ایزوله Dual-DB روی PostgreSQL 16 با دو پایگاه‌داده مجزای elevator_db و shopbot_db، صفر کوئری بین‌دیتابیسی و 17 مایگریشن Alembic؛ متصل‌شده از طریق پل Zero-Trust S2S REST Bridge با همگام‌سازی پرسنل مبتنی بر bcrypt، مقایسه امن hmac.compare_digest و بوت‌استرپ ادمین از محیط.",
-          "تاب‌آوری هم‌زمانی بالا با قفل توزیع‌شده Redis 7 Redlock مبتنی بر اسکریپت اتمیک Lua، الگوی Transactional Outbox با قفل ردیفی SKIP LOCKED، مجموعاً 83 اندپوینت REST به همراه 2 سرویس gRPC و 40 فایل تست خودکار شامل 146 کیس تست."
+          "تاب‌آوری هم‌زمانی بالا با قفل توزیع‌شده Redis 7 Redlock مبتنی بر اسکریپت اتمیک Lua، الگوی Transactional Outbox با قفل ردیفی SKIP LOCKED، مجموعاً 83+ اندپوینت REST به همراه 2 سرویس gRPC و 40 فایل تست خودکار شامل 146 کیس تست."
         ],
         "techStack": [
           "Next.js 14",
@@ -341,6 +347,7 @@
         "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
+        "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "certificate",
         "secondarySlideIndex": 5,
@@ -405,7 +412,7 @@
         ],
         "blueprint": null,
         "description": [
-          "معماری تله‌متری Hardware-to-Cloud منتشرشده در کنفرانس DSEA 2026 با ایزولاسیون گالوانیک ۸کاناله PC817، رمزگشایی بیتی C++ در Arduino با تاخیر زیر 2 ms و نرخ خطای 0% و مخابره زیر 50 ms روی MQTT و WebSockets.",
+          "معماری تله‌متری Hardware-to-Cloud منتشرشده در کنفرانس DSEA 2026 با ایزولاسیون گالوانیک ۸کاناله PC817، رمزگشایی بیتی C++ در Arduino با تاخیر زیر 2 ms و نرخ خطای 0%، تله‌متری WebSocket محلی 15–45 ms در HIL و انتقال دوپروتکله MQTT/TLS.",
           "استک کانتینری لبه متشکل از Mosquitto، FastAPI و Nginx غیرریشه‌ای در کنار کلاینت Flutter 3 با فرهنگ 38 کد خطا، Watchdog تولیدی 30 s و روتین‌های (Non-blocking I/O).",
           "گاوصندوق پشتیبان Encrypt-then-MAC با فرمت .iotbak مبتنی بر PBKDF2-100k، AES-256-CBC و HMAC-SHA256 به همراه راستی‌آزمایی سخت‌افزار در حلقه در محیط Proteus VSM."
         ],
@@ -425,11 +432,12 @@
         "shortTitle": "TaskFlow Workspace",
         "domainLabel": "اپلیکیشن متن‌باز Offline-First",
         "role": "Mobile Application Architect",
-        "organization": "Open-Source Productivity App",
+        "organization": "Open-Source Productivity App (v1.0.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
         "liveUrl": null,
+        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/tag/v1.0.0",
         "repoCtaType": "source",
-        "secondaryActionType": "none",
+        "secondaryActionType": "release",
         "secondarySlideIndex": null,
         "statusBadge": "متن‌باز · آفلاین‌فرست",
         "statusTone": "gold",
@@ -437,7 +445,7 @@
         "gallery": [],
         "blueprint": {
           "heading": "بلوپرینت معماری تمیز TaskFlow",
-          "tag": "CLEAN ARCH · BLoC",
+          "tag": "CLEAN ARCH · SQLCIPHER",
           "layers": [
             {
               "name": "Presentation",
@@ -445,31 +453,32 @@
             },
             {
               "name": "Domain",
-              "detail": "Entities · UseCases"
+              "detail": "UseCases · GetIt DI"
             },
             {
               "name": "Data Layer",
-              "detail": "SQLite · Offline Sync"
+              "detail": "SQLCipher AES-256 · KeyStore"
             }
           ],
           "metrics": [
-            "Offline-First",
-            "ACID Local DB",
+            "SQLCipher AES-256",
+            "Hardware KeyStore",
             "60 FPS UI"
           ]
         },
         "description": [
-          "اپلیکیشن موبایل مدیریت هوشمند وظایف با عملکرد بالا و معماری واکنش‌گرا مبتنی بر Flutter و Dart، مجهز به منطق پردازش محلی، ماندگاری ACID در SQLite و الگوی BLoC.",
-          "رابط کاربری روان مبتنی بر جسچر و انیمیشن‌های سفارشی همراه با سیستم تم پویا و طراحی واکنش‌گرا.",
-          "مدل‌سازی بهینه داده‌های رابطه‌ای برای اجرای آنی کوئری‌ها بدون افت فریم (Zero Frame Drops) در نرخ 60 FPS."
+          "اپلیکیشن موبایل Offline-First مدیریت هوشمند وظایف مبتنی بر Flutter و Dart با معماری سخت‌گیرانه Clean Architecture، مدیریت وضعیت BLoC و تزریق وابستگی GetIt DI.",
+          "ماندگاری محلی ACID ایمن‌شده با رمزنگاری SQLCipher AES-256 در حالت سکون و مدیریت کلید مبتنی بر Android KeyStore و iOS Keychain.",
+          "رابط کاربری روان با تم پویا، صفر وابستگی به تاخیر ابری، انتشار خودکار APK نسخه v1.0.0 و اجرای بدون افت فریم (Zero Frame Drops) در نرخ 60 FPS."
         ],
         "techStack": [
           "Flutter",
           "Dart",
           "BLoC Pattern",
-          "SQLite",
-          "Clean Architecture",
-          "UI/UX"
+          "SQLCipher AES-256",
+          "Hardware KeyStore",
+          "GetIt DI",
+          "Clean Architecture"
         ]
       },
       {
@@ -482,6 +491,7 @@
         "organization": "پلتفرم مدیریت شبکه لبه",
         "githubUrl": null,
         "liveUrl": null,
+        "releaseUrl": null,
         "repoCtaType": "none",
         "secondaryActionType": "walkthrough",
         "secondarySlideIndex": null,

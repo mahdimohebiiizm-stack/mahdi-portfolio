@@ -1,4 +1,7 @@
 {
+  "seo": {
+    "title": "Mahdi Mohebi Nia | 首席软件架构师与全栈系统工程师"
+  },
   "navbar": {
     "brand": "M.M.NIA",
     "skills": "专业技能",
@@ -119,6 +122,7 @@
     "sourceCode": "源代码 (GitHub)",
     "showcaseBtn": "架构展示仓库 (GitHub)",
     "liveDemo": "在线演示",
+    "releaseBtn": "下载 v1.0.0 APK",
     "inspectGalleryBtn": "查看界面画廊",
     "dseaCertBtn": "DSEA 2026 证书与画廊",
     "walkthroughBtn": "预约技术演示与交流",
@@ -138,6 +142,7 @@
         "organization": "企业级 SaaS 平台 (v3.0.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
         "liveUrl": null,
+        "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "gallery",
         "secondarySlideIndex": 0,
@@ -253,6 +258,7 @@
         "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
+        "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "live",
         "secondarySlideIndex": null,
@@ -319,7 +325,7 @@
         "description": [
           "多语言商业 Monorepo，统一整合 Next.js 14 Web 门户、Flutter 离线优先现场运维应用、FastAPI 核心 ERP 与 Telegram/Bale 机器人服务。",
           "PostgreSQL 16 双库隔离架构（elevator_db 与 shopbot_db — 0 条跨库 SQL 查询、17 次 Alembic 迁移），通过零信任 S2S REST Bridge 桥接（纯 bcrypt 员工同步、hmac.compare_digest 校验与环境变量驱动管理员引导）。",
-          "高并发韧性由 Redis 7 Redlock（原子 Lua 脚本）、Transactional Outbox（SKIP LOCKED）、83 个 REST 接口 + 2 个 gRPC RPC 与 40 个自动化测试文件（146 个测试用例）共同保障。"
+          "高并发韧性由 Redis 7 Redlock（原子 Lua 脚本）、Transactional Outbox（SKIP LOCKED）、83+ 个 REST 接口 + 2 个 gRPC RPC 与 40 个自动化测试文件（146 个测试用例）共同保障。"
         ],
         "techStack": [
           "Next.js 14",
@@ -341,6 +347,7 @@
         "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
+        "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "certificate",
         "secondarySlideIndex": 5,
@@ -405,7 +412,7 @@
         ],
         "blueprint": null,
         "description": [
-          "发表于 DSEA 2026 的端到云（Hardware-to-Cloud）电梯遥测架构，融合 8 通道 PC817 光电隔离与 C++/Arduino 位掩码边缘解码（< 2 ms 延迟、0% 提取误差），通过 MQTT 与 WebSockets 实现低于 50 ms 的实时告警。",
+          "发表于 DSEA 2026 的端到云（Hardware-to-Cloud）电梯遥测架构，融合 8 通道 PC817 光电隔离与 C++/Arduino 位掩码边缘解码（< 2 ms 延迟、0% 提取误差），实现 15–45 ms 本地 WebSocket HIL 遥测与池化 MQTT/TLS 传输。",
           "容器化 Mosquitto、FastAPI 与非 root Nginx 边缘服务栈，配套 Flutter 3 深色 NOC 客户端，内置 38 种工业故障词典、30 s 运行期 Watchdog 与非阻塞 I/O。",
           "集成 Encrypt-then-MAC 加密 .iotbak 备份保险库（PBKDF2-100k + AES-256-CBC + HMAC-SHA256）及 Proteus VSM 硬件在环电路仿真验证。"
         ],
@@ -425,11 +432,12 @@
         "shortTitle": "TaskFlow Workspace",
         "domainLabel": "开源离线优先移动应用",
         "role": "移动应用架构师",
-        "organization": "Open-Source Productivity App",
+        "organization": "Open-Source Productivity App (v1.0.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
         "liveUrl": null,
+        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/tag/v1.0.0",
         "repoCtaType": "source",
-        "secondaryActionType": "none",
+        "secondaryActionType": "release",
         "secondarySlideIndex": null,
         "statusBadge": "开源项目 · Offline-First",
         "statusTone": "gold",
@@ -437,7 +445,7 @@
         "gallery": [],
         "blueprint": {
           "heading": "TaskFlow 整洁架构蓝图",
-          "tag": "CLEAN ARCH · BLoC",
+          "tag": "CLEAN ARCH · SQLCIPHER",
           "layers": [
             {
               "name": "Presentation",
@@ -445,31 +453,32 @@
             },
             {
               "name": "Domain",
-              "detail": "Entities · UseCases"
+              "detail": "UseCases · GetIt DI"
             },
             {
               "name": "Data Layer",
-              "detail": "SQLite · Offline Sync"
+              "detail": "SQLCipher AES-256 · KeyStore"
             }
           ],
           "metrics": [
-            "Offline-First",
-            "ACID Local DB",
+            "SQLCipher AES-256",
+            "Hardware KeyStore",
             "60 FPS UI"
           ]
         },
         "description": [
-          "基于 Flutter 与 Dart 深度自研的高性能响应式任务工作区移动端应用，内置本地逻辑引擎、SQLite ACID 强持久化及高可靠 BLoC 状态管理架构。",
-          "基于流畅手势交互与定制微动效打造的高品质 UI/UX，支持动态深浅主题与多屏自适应布局。",
-          "深度优化的关系型数据结构设计，保障瞬时查询响应与 60 FPS 零掉帧（Zero Frame Drops）丝滑体验。"
+          "基于 Flutter 与 Dart 严格遵循整洁架构（Clean Architecture）、BLoC 状态管理与 GetIt 依赖注入构建的离线优先高性能任务应用。",
+          "本地 ACID 关系型存储采用 SQLCipher AES-256 静态加密，并结合 Android KeyStore 与 iOS Keychain 实现硬件级密钥保护。",
+          "流畅手势交互与动态深浅主题，零云端延迟依赖，提供自动化构建的 v1.0.0 APK 发布包与 60 FPS 零掉帧（Zero Frame Drops）体验。"
         ],
         "techStack": [
           "Flutter",
           "Dart",
           "BLoC Pattern",
-          "SQLite",
-          "Clean Architecture",
-          "UI/UX"
+          "SQLCipher AES-256",
+          "Hardware KeyStore",
+          "GetIt DI",
+          "Clean Architecture"
         ]
       },
       {
@@ -482,6 +491,7 @@
         "organization": "边缘网络管理平台",
         "githubUrl": null,
         "liveUrl": null,
+        "releaseUrl": null,
         "repoCtaType": "none",
         "secondaryActionType": "walkthrough",
         "secondarySlideIndex": null,

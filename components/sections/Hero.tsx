@@ -159,6 +159,7 @@ export default function Hero({ dict }: HeroProps) {
                 <p className="ps-8">
                   <span className="text-emerald-400">&quot;Next.js&quot;</span>,{" "}
                   <span className="text-emerald-400">&quot;TypeScript&quot;</span>,{" "}
+                  <span className="text-emerald-400">&quot;NestJS&quot;</span>,{" "}
                   <span className="text-emerald-400">&quot;Go&quot;</span>,
                 </p>
                 <p className="ps-8">

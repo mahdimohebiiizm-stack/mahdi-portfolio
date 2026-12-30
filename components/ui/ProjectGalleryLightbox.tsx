@@ -36,6 +36,7 @@ export default function ProjectGalleryLightbox({
   const dialogRef = useRef<HTMLDialogElement>(null);
   const titleId = useId();
   const [activeIndex, setActiveIndex] = useState(0);
+  const [isOpen, setIsOpen] = useState(false);
 
   const totalSlides = slides.length;
   const safeIndex = totalSlides > 0 ? activeIndex % totalSlides : 0;
@@ -47,6 +48,7 @@ export default function ProjectGalleryLightbox({
       if (totalSlides === 0) return;
       const bounded = Math.max(0, Math.min(startIndex, totalSlides - 1));
       setActiveIndex(bounded);
+      setIsOpen(true);
       const dialog = dialogRef.current;
       if (dialog && !dialog.open) {
         dialog.showModal();
@@ -88,6 +90,11 @@ export default function ProjectGalleryLightbox({
 
     dialog.setAttribute("closedby", "any");
 
+    const handleClose = () => {
+      dialog.returnValue = "";
+      setIsOpen(false);
+    };
+
     const handleKeyDown = (event: KeyboardEvent) => {
       if (!dialog.open || totalSlides <= 1) return;
       const isRtl = window.getComputedStyle(dialog).direction === "rtl";
@@ -115,10 +122,12 @@ export default function ProjectGalleryLightbox({
       }
     };
 
+    dialog.addEventListener("close", handleClose);
     dialog.addEventListener("keydown", handleKeyDown);
 
     if ("closedBy" in HTMLDialogElement.prototype) {
       return () => {
+        dialog.removeEventListener("close", handleClose);
         dialog.removeEventListener("keydown", handleKeyDown);
       };
     }
@@ -148,6 +157,7 @@ export default function ProjectGalleryLightbox({
     dialog.addEventListener("pointerup", handlePointerUp);
 
     return () => {
+      dialog.removeEventListener("close", handleClose);
       dialog.removeEventListener("keydown", handleKeyDown);
       dialog.removeEventListener("pointerdown", handlePointerDown);
       dialog.removeEventListener("pointerup", handlePointerUp);
@@ -328,19 +338,21 @@ export default function ProjectGalleryLightbox({
                 : "rounded-xl border border-gold/20 bg-navy-dark shadow-2xl overflow-hidden"
             }`}
           >
-            <Image
-              key={activeSlide.src}
-              src={activeSlide.src}
-              alt={activeSlide.alt}
-              width={activeSlide.width}
-              height={activeSlide.height}
-              sizes="92vw"
-              className={`block w-auto max-w-full h-auto object-contain ${
-                isActiveMobile
-                  ? "max-h-[54dvh] sm:max-h-[60dvh] rounded-xl"
-                  : "max-h-[54dvh] sm:max-h-[60dvh]"
-              }`}
-            />
+            {isOpen && (
+              <Image
+                key={activeSlide.src}
+                src={activeSlide.src}
+                alt={activeSlide.alt}
+                width={activeSlide.width}
+                height={activeSlide.height}
+                sizes="92vw"
+                className={`block w-auto max-w-full h-auto object-contain ${
+                  isActiveMobile
+                    ? "max-h-[54dvh] sm:max-h-[60dvh] rounded-xl"
+                    : "max-h-[54dvh] sm:max-h-[60dvh]"
+                }`}
+              />
+            )}
           </div>
 
           {totalSlides > 1 && (
@@ -374,7 +386,7 @@ export default function ProjectGalleryLightbox({
             <HighlightedText text={activeSlide.caption} />
           </p>
 
-          {totalSlides > 1 && (
+          {isOpen && totalSlides > 1 && (
             <div className="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto pb-1 [&::-webkit-scrollbar]:hidden">
               {slides.map((slide, idx) => {
                 const isActive = idx === safeIndex;
@@ -400,6 +412,7 @@ export default function ProjectGalleryLightbox({
                       width={slide.width}
                       height={slide.height}
                       sizes="80px"
+                      fetchPriority="low"
                       className={`block h-full w-full ${
                         isThumbMobile || slide.fit === "contain"
                           ? "object-contain p-0.5"

@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { notFound } from "next/navigation";
 import { Vazirmatn } from "next/font/google";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -42,6 +43,8 @@ function buildStructuredData(validLang: Locale, description: string) {
           "Next.js",
           "React",
           "TypeScript",
+          "NestJS",
+          "Multi-Tenant Architecture",
           "Go",
           "Python",
           "FastAPI",
@@ -105,12 +108,13 @@ export async function generateMetadata({
   params: Promise<{ lang: string }>;
 }): Promise<Metadata> {
   const { lang } = await params;
-  const validLang = (
-    locales.includes(lang as Locale) ? lang : defaultLocale
-  ) as Locale;
+  if (!locales.includes(lang as Locale)) {
+    notFound();
+  }
+  const validLang = lang as Locale;
   const dict = await getDictionary(validLang);
 
-  const title = "Mahdi Mohebi Nia | Portfolio";
+  const title = dict.seo.title;
   const description = dict.hero.description;
 
   return {
@@ -133,13 +137,19 @@ export async function generateMetadata({
     },
     keywords: [
       "Mahdi Mohebi Nia",
+      "Principal Software Architect",
       "Software Architect",
       "Full-Stack Developer",
       "Next.js",
       "React",
+      "NestJS",
+      "Multi-Tenant Architecture",
+      "Go",
       "Flutter",
       "FastAPI",
       "Python",
+      "PostgreSQL",
+      "Redis",
       "Arduino",
       "IoT",
       "Edge Computing",
@@ -147,7 +157,7 @@ export async function generateMetadata({
       "Tailwind CSS",
       "TypeScript",
       "مهدی محبی نیا",
-      "معمار نرم‌افزار",
+      "معمار ارشد نرم‌افزار",
       "توسعه‌دهنده فول‌استک",
     ],
     manifest: "/manifest.json",
@@ -198,9 +208,10 @@ export default async function RootLayout({
   params: Promise<{ lang: string }>;
 }>) {
   const { lang } = await params;
-  const validLang = (
-    locales.includes(lang as Locale) ? lang : defaultLocale
-  ) as Locale;
+  if (!locales.includes(lang as Locale)) {
+    notFound();
+  }
+  const validLang = lang as Locale;
   const isRtl = isRtlLang(validLang);
   const dict = await getDictionary(validLang);
   const structuredDataJson = JSON.stringify(

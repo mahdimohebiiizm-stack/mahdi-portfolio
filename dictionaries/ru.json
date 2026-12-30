@@ -1,4 +1,7 @@
 {
+  "seo": {
+    "title": "Mahdi Mohebi Nia | Ведущий архитектор ПО и Full-Stack инженер"
+  },
   "navbar": {
     "brand": "M.M.NIA",
     "skills": "Навыки",
@@ -119,6 +122,7 @@
     "sourceCode": "Исходный код (GitHub)",
     "showcaseBtn": "Архитектурная витрина",
     "liveDemo": "Демо онлайн",
+    "releaseBtn": "Скачать v1.0.0 APK",
     "inspectGalleryBtn": "Смотреть галерею UI",
     "dseaCertBtn": "Галерея и сертификат DSEA 2026",
     "walkthroughBtn": "Запросить техническое демо",
@@ -138,6 +142,7 @@
         "organization": "Корпоративная SaaS-платформа (v3.0.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
         "liveUrl": null,
+        "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "gallery",
         "secondarySlideIndex": 0,
@@ -253,6 +258,7 @@
         "organization": "Commercial Monorepo (v1.1.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
+        "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "live",
         "secondarySlideIndex": null,
@@ -319,7 +325,7 @@
         "description": [
           "Полиглотный коммерческий монорепозиторий, объединяющий веб-портал Next.js 14, мобильное Offline-First приложение Flutter для выездных техников, ядро ERP на FastAPI и бот-сервис Telegram/Bale.",
           "Изолированная архитектура Dual-DB на PostgreSQL 16 (elevator_db и shopbot_db — 0 кросс-БД SQL-запросов, 17 миграций Alembic), связанная через Zero-Trust S2S REST Bridge (синхронизация персонала на bcrypt, hmac.compare_digest и env-инициализация администратора).",
-          "Отказоустойчивость под нагрузкой: Redis 7 Redlock (атомарный Lua), Transactional Outbox (SKIP LOCKED), 83 REST-эндпоинта + 2 gRPC RPC и 40 файлов автотестов (146 тест-кейсов)."
+          "Отказоустойчивость под нагрузкой: Redis 7 Redlock (атомарный Lua), Transactional Outbox (SKIP LOCKED), 83+ REST-эндпоинтов + 2 gRPC RPC и 40 файлов автотестов (146 тест-кейсов)."
         ],
         "techStack": [
           "Next.js 14",
@@ -341,6 +347,7 @@
         "organization": "DSEA 2026 • Hardware-to-Cloud",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
         "liveUrl": null,
+        "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "certificate",
         "secondarySlideIndex": 5,
@@ -405,7 +412,7 @@
         ],
         "blueprint": null,
         "description": [
-          "Опубликованная архитектура телеметрии Hardware-to-Cloud (DSEA 2026), объединяющая 8-канальную опторазвязку PC817 и битовое декодирование C++/Arduino (< 2 мс, 0% ошибок извлечения) с доставкой по MQTT и WebSockets менее 50 мс.",
+          "Опубликованная архитектура телеметрии Hardware-to-Cloud (DSEA 2026), объединяющая 8-канальную опторазвязку PC817 и битовое декодирование C++/Arduino (< 2 мс, 0% ошибок извлечения) с доставкой 15–45 мс по локальному WebSocket в HIL и пулом MQTT/TLS.",
           "Контейнерный периферийный стек (Mosquitto, FastAPI, non-root Nginx) в связке с клиентом Flutter 3 Dark NOC: словарь 38 кодов сбоев, 30-секундный Watchdog и неблокирующий ввод-вывод.",
           "Криптографическое хранилище резервных копий .iotbak по схеме Encrypt-then-MAC (PBKDF2-100k + AES-256-CBC + HMAC-SHA256) и HIL-верификация в Proteus VSM."
         ],
@@ -425,11 +432,12 @@
         "shortTitle": "TaskFlow Workspace",
         "domainLabel": "Open-Source Offline-First приложение",
         "role": "Архитектор мобильных приложений",
-        "organization": "Open-Source Productivity App",
+        "organization": "Open-Source Productivity App (v1.0.0)",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
         "liveUrl": null,
+        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/tag/v1.0.0",
         "repoCtaType": "source",
-        "secondaryActionType": "none",
+        "secondaryActionType": "release",
         "secondarySlideIndex": null,
         "statusBadge": "Open Source · Offline-First",
         "statusTone": "gold",
@@ -437,7 +445,7 @@
         "gallery": [],
         "blueprint": {
           "heading": "Архитектурная схема Clean Architecture TaskFlow",
-          "tag": "CLEAN ARCH · BLoC",
+          "tag": "CLEAN ARCH · SQLCIPHER",
           "layers": [
             {
               "name": "Presentation",
@@ -445,31 +453,32 @@
             },
             {
               "name": "Domain",
-              "detail": "Entities · UseCases"
+              "detail": "UseCases · GetIt DI"
             },
             {
               "name": "Data Layer",
-              "detail": "SQLite · Offline Sync"
+              "detail": "SQLCipher AES-256 · KeyStore"
             }
           ],
           "metrics": [
-            "Offline-First",
-            "ACID Local DB",
+            "SQLCipher AES-256",
+            "Hardware KeyStore",
             "60 FPS UI"
           ]
         },
         "description": [
-          "Высокопроизводительное реактивное мобильное приложение для управления задачами на Flutter и Dart с локальной бизнес-логикой, ACID-хранилищем на базе SQLite и архитектурой BLoC.",
-          "Плавный интерфейс с жестовым управлением, кастомными микроанимациями и поддержкой динамических тем оформления.",
-          "Оптимизированная схема реляционной БД для мгновенного выполнения запросов без просадки кадров (Zero Frame Drops) при 60 FPS."
+          "Высокопроизводительное offline-first приложение на Flutter и Dart с четкой Clean Architecture, управлением состоянием BLoC и внедрением зависимостей GetIt DI.",
+          "Локальное ACID-хранилище защищено шифрованием SQLCipher AES-256 в покое с аппаратным управлением ключами через Android KeyStore и iOS Keychain.",
+          "Плавный интерфейс с динамическими темами, нулевой зависимостью от облачной задержки, готовыми APK-сборками v1.0.0 и стабильными 60 FPS (Zero Frame Drops)."
         ],
         "techStack": [
           "Flutter",
           "Dart",
           "BLoC Pattern",
-          "SQLite",
-          "Clean Architecture",
-          "UI/UX"
+          "SQLCipher AES-256",
+          "Hardware KeyStore",
+          "GetIt DI",
+          "Clean Architecture"
         ]
       },
       {
@@ -482,6 +491,7 @@
         "organization": "Платформа управления периферийной сетью",
         "githubUrl": null,
         "liveUrl": null,
+        "releaseUrl": null,
         "repoCtaType": "none",
         "secondaryActionType": "walkthrough",
         "secondarySlideIndex": null,

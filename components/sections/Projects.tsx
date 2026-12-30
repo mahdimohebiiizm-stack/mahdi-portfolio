@@ -78,6 +78,7 @@ function LayersIcon({ className }: { className?: string }) {
 function renderProjectActions(project: ProjectItem, dict: ProjectsDict) {
   const repoUrl = project.githubUrl || undefined;
   const liveUrl = project.liveUrl || undefined;
+  const releaseUrl = project.releaseUrl || undefined;
   const isShowcase = project.repoCtaType === "showcase";
   const isSource = project.repoCtaType === "source";
   const repoLabel = isShowcase ? dict.showcaseBtn : dict.sourceCode;
@@ -190,6 +191,29 @@ function renderProjectActions(project: ProjectItem, dict: ProjectsDict) {
                 d="M12 2a14.5 14.5 0 0 0 0 20M12 2a14.5 14.5 0 0 1 0 20M2 12h20"
               />
             </svg>
+          </a>
+        ) : project.secondaryActionType === "release" && releaseUrl ? (
+          <a
+            href={releaseUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex-1 min-h-[46px] inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-3 text-xs sm:text-sm font-bold text-emerald-300 hover:text-white bg-emerald-950/40 hover:bg-emerald-900/60 transition-colors group/demo min-w-0"
+          >
+            <svg
+              className="w-4 h-4 text-emerald-400 group-hover/demo:translate-y-0.5 transition-transform duration-300 shrink-0"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth={2}
+              aria-hidden="true"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+              />
+            </svg>
+            <span className="truncate">{dict.releaseBtn}</span>
           </a>
         ) : project.secondaryActionType === "certificate" ? (
           <ProjectGalleryTrigger
