@@ -6,37 +6,10 @@ import HighlightedText from "@/components/ui/HighlightedText";
 import FadeInUp from "@/components/ui/motion/FadeInUp";
 import ProjectGalleryLightbox from "@/components/ui/ProjectGalleryLightbox";
 import ProjectGalleryTrigger from "@/components/ui/ProjectGalleryTrigger";
-import ProjectArchitectureBlueprint from "@/components/ui/ProjectArchitectureBlueprint";
 import type { ProjectItem, ProjectsDict } from "@/lib/dictionary";
 
 interface ProjectsProps {
   dict: ProjectsDict;
-}
-
-function getBadgeClasses(tone: string) {
-  switch (tone) {
-    case "emerald":
-      return {
-        pill: "text-emerald-300 bg-emerald-500/10 border-emerald-500/30 shadow-emerald-500/10",
-        dot: "bg-emerald-500",
-        ping: "bg-emerald-400",
-        pulse: true,
-      };
-    case "cyan":
-      return {
-        pill: "text-cyan-300 bg-cyan-500/10 border-cyan-500/30 shadow-cyan-500/10",
-        dot: "bg-cyan-400",
-        ping: "bg-cyan-300",
-        pulse: true,
-      };
-    default:
-      return {
-        pill: "text-gold-light bg-gold/10 border-gold/30 shadow-gold/10",
-        dot: "bg-gold",
-        ping: "bg-gold",
-        pulse: false,
-      };
-  }
 }
 
 function GitHubIcon({ className }: { className?: string }) {
@@ -75,85 +48,32 @@ function LayersIcon({ className }: { className?: string }) {
   );
 }
 
+function MessageIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      className={className}
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+      strokeWidth={2}
+      aria-hidden="true"
+    >
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"
+      />
+    </svg>
+  );
+}
+
 function renderProjectActions(project: ProjectItem, dict: ProjectsDict) {
   const repoUrl = project.githubUrl || undefined;
   const liveUrl = project.liveUrl || undefined;
   const releaseUrl = project.releaseUrl || undefined;
   const isShowcase = project.repoCtaType === "showcase";
-  const isSource = project.repoCtaType === "source";
+  const isContact = project.repoCtaType === "contact";
   const repoLabel = isShowcase ? dict.showcaseBtn : dict.sourceCode;
-
-  // Case 1: Walkthrough CTA only (e.g., EdgeNet — active link to #contact)
-  if (project.secondaryActionType === "walkthrough" && !repoUrl) {
-    return (
-      <div className="pt-2 relative group/split">
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute -inset-0.5 rounded-full bg-gradient-to-r from-gold/25 via-emerald-500/20 to-gold/25 opacity-50 blur-sm group-hover/split:opacity-95 transition-opacity duration-300 -z-10"
-        />
-        <a
-          href="#contact"
-          className="w-full min-h-[46px] inline-flex items-center justify-center gap-2 rounded-full border border-gold/35 bg-navy-light/90 hover:bg-emerald-950/60 hover:border-emerald-400/60 px-5 py-3 text-xs sm:text-sm font-bold text-gold-light hover:text-white shadow-[0_0_15px_rgba(212,175,55,0.12)] transition-all duration-300 min-w-0"
-        >
-          <svg
-            className="w-4 h-4 text-emerald-400 shrink-0"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            strokeWidth={2}
-            aria-hidden="true"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"
-            />
-          </svg>
-          <span className="truncate">{dict.walkthroughBtn}</span>
-          <svg
-            className="w-3.5 h-3.5 text-gold shrink-0 rtl:rotate-180 group-hover/split:translate-x-0.5 rtl:group-hover/split:-translate-x-0.5 transition-transform"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            strokeWidth={2.2}
-            aria-hidden="true"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M14 5l7 7m0 0l-7 7m7-7H3"
-            />
-          </svg>
-        </a>
-      </div>
-    );
-  }
-
-  // Case 2: Open Source Full-Width Single GitHub CTA (e.g., TaskFlow — zero redundant live button)
-  if (project.secondaryActionType === "none" && repoUrl && isSource) {
-    return (
-      <div className="pt-2 relative group/split">
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute -inset-0.5 rounded-full bg-gradient-to-r from-gold/25 via-amber-400/20 to-gold/25 opacity-50 blur-sm group-hover/split:opacity-95 transition-opacity duration-300 -z-10"
-        />
-        <a
-          href={repoUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="w-full min-h-[46px] inline-flex items-center justify-center gap-2 rounded-full border border-gold/30 bg-navy-light/90 hover:bg-white/10 hover:border-gold/60 px-5 py-3 text-xs sm:text-sm font-bold text-slate-200 hover:text-white shadow-[0_0_15px_rgba(212,175,55,0.12)] transition-all duration-300 group/repo min-w-0"
-        >
-          <GitHubIcon className="w-4 h-4 text-gold group-hover/repo:scale-110 group-hover/repo:text-gold-light transition-all duration-300 shrink-0" />
-          <span className="truncate">{repoLabel}</span>
-        </a>
-      </div>
-    );
-  }
-
-  // Case 3: Dual Split Action Bar (Live Demo / Interactive Gallery / DSEA Certificate + Architecture Showcase)
-  if (!repoUrl) {
-    return null;
-  }
 
   return (
     <div className="pt-2 relative group/split">
@@ -163,7 +83,7 @@ function renderProjectActions(project: ProjectItem, dict: ProjectsDict) {
       />
 
       <div className="flex flex-col sm:flex-row items-stretch sm:items-center rounded-2xl sm:rounded-full overflow-hidden border border-gold/30 bg-navy-light/90 shadow-[0_0_15px_rgba(212,175,55,0.15)] ring-1 ring-gold/20 divide-y sm:divide-y-0 sm:divide-x rtl:sm:divide-x-reverse divide-white/10">
-        {/* Primary Interactive / Live CTA */}
+        {/* Primary CTA (Live Demo / Download Release / Certificate / Gallery) */}
         {project.secondaryActionType === "live" && liveUrl ? (
           <a
             href={liveUrl}
@@ -223,7 +143,7 @@ function renderProjectActions(project: ProjectItem, dict: ProjectsDict) {
             icon="certificate"
             className="flex-1 min-h-[46px] inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-3 text-xs sm:text-sm font-bold text-cyan-200 hover:text-white bg-cyan-950/40 hover:bg-cyan-900/60 transition-colors group/demo min-w-0"
           />
-        ) : project.secondaryActionType === "gallery" ? (
+        ) : (
           <ProjectGalleryTrigger
             galleryId={project.id}
             slideIndex={project.secondarySlideIndex ?? 0}
@@ -231,22 +151,32 @@ function renderProjectActions(project: ProjectItem, dict: ProjectsDict) {
             icon="gallery"
             className="flex-1 min-h-[46px] inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-3 text-xs sm:text-sm font-bold text-emerald-300 hover:text-white bg-emerald-950/40 hover:bg-emerald-900/60 transition-colors group/demo min-w-0"
           />
-        ) : null}
+        )}
 
-        {/* GitHub CTA (Architecture Showcase vs Open Source Code) */}
-        <a
-          href={repoUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex-1 min-h-[46px] inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-3 text-xs sm:text-sm font-bold text-slate-200 hover:text-white bg-navy-light/80 hover:bg-white/10 transition-colors group/repo min-w-0"
-        >
-          {isShowcase ? (
-            <LayersIcon className="w-4 h-4 text-gold group-hover/repo:scale-110 group-hover/repo:text-gold-light transition-all duration-300 shrink-0" />
-          ) : (
-            <GitHubIcon className="w-4 h-4 text-gold group-hover/repo:scale-110 group-hover/repo:text-gold-light transition-all duration-300 shrink-0" />
-          )}
-          <span className="truncate">{repoLabel}</span>
-        </a>
+        {/* Secondary CTA (GitHub Details / Source Code / Request Details) */}
+        {isContact || !repoUrl ? (
+          <a
+            href="#contact"
+            className="flex-1 min-h-[46px] inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-3 text-xs sm:text-sm font-bold text-slate-200 hover:text-white bg-navy-light/80 hover:bg-white/10 transition-colors group/repo min-w-0"
+          >
+            <MessageIcon className="w-4 h-4 text-gold group-hover/repo:scale-110 group-hover/repo:text-gold-light transition-all duration-300 shrink-0" />
+            <span className="truncate">{dict.walkthroughBtn}</span>
+          </a>
+        ) : (
+          <a
+            href={repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex-1 min-h-[46px] inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-3 text-xs sm:text-sm font-bold text-slate-200 hover:text-white bg-navy-light/80 hover:bg-white/10 transition-colors group/repo min-w-0"
+          >
+            {isShowcase ? (
+              <LayersIcon className="w-4 h-4 text-gold group-hover/repo:scale-110 group-hover/repo:text-gold-light transition-all duration-300 shrink-0" />
+            ) : (
+              <GitHubIcon className="w-4 h-4 text-gold group-hover/repo:scale-110 group-hover/repo:text-gold-light transition-all duration-300 shrink-0" />
+            )}
+            <span className="truncate">{repoLabel}</span>
+          </a>
+        )}
       </div>
     </div>
   );
@@ -267,12 +197,11 @@ export default function Projects({ dict }: ProjectsProps) {
           />
         </FadeInUp>
 
-        {/* Full-Width Featured Flagship Project Card(s) (Meridian v4.1.0) */}
+        {/* Full-Width Top Horizontal Project Card (Meridian) */}
         {featuredProjects.length > 0 && (
           <div className="mt-16 flex flex-col gap-8 min-w-0 max-w-full">
             {featuredProjects.map((project) => {
               const repoUrl = project.githubUrl || undefined;
-              const badgeStyle = getBadgeClasses(project.statusTone);
 
               return (
                 <div
@@ -287,8 +216,8 @@ export default function Projects({ dict }: ProjectsProps) {
                         className="pointer-events-none absolute -top-24 -end-24 h-64 w-64 rounded-full bg-gold/10 blur-3xl"
                       />
 
-                      <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start min-w-0">
-                        {/* Flagship Visual Gallery + Verified KPI Scorecard */}
+                      <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center min-w-0">
+                        {/* Visual Gallery */}
                         <div className="lg:col-span-6 flex flex-col gap-4 min-w-0">
                           {project.gallery.length > 0 && (
                             <ProjectGalleryLightbox
@@ -299,60 +228,19 @@ export default function Projects({ dict }: ProjectsProps) {
                               closeLabel={dict.closePreview}
                               prevLabel={dict.prevSlide}
                               nextLabel={dict.nextSlide}
-                              isFlagship
+                              isFeatured
                             />
-                          )}
-
-                          {project.kpis.length > 0 && (
-                            <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
-                              {project.kpis.map((kpi) => (
-                                <div
-                                  key={kpi.value}
-                                  className="rounded-xl border border-gold/20 bg-navy/75 px-3.5 py-2.5 backdrop-blur-md"
-                                >
-                                  <div
-                                    dir="ltr"
-                                    className="text-sm sm:text-base font-extrabold font-mono text-gold-light tracking-tight"
-                                  >
-                                    {kpi.value}
-                                  </div>
-                                  <div className="mt-0.5 text-[11px] sm:text-xs text-slate-300 leading-snug">
-                                    {kpi.label}
-                                  </div>
-                                </div>
-                              ))}
-                            </div>
                           )}
                         </div>
 
-                        {/* Flagship Narrative, Tech Stack & CTAs */}
+                        {/* Narrative, Bullets, Tech Stack & Split CTAs */}
                         <div className="lg:col-span-6 flex flex-col justify-between h-full min-w-0">
                           <div>
-                            <div className="flex flex-wrap items-center gap-2">
-                              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider text-navy-dark bg-gradient-to-r from-amber-400 to-yellow-300 shadow-sm shadow-gold/30">
-                                <svg
-                                  className="w-3.5 h-3.5 shrink-0"
-                                  fill="currentColor"
-                                  viewBox="0 0 20 20"
-                                  aria-hidden="true"
-                                >
-                                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                                </svg>
-                                <span>{dict.flagshipLabel}</span>
-                              </span>
+                            <p className="text-xs font-semibold tracking-wide text-gold/90">
+                              {project.domainLabel}
+                            </p>
 
-                              <span
-                                className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border shadow-sm ${badgeStyle.pill}`}
-                              >
-                                <span className="relative flex h-2 w-2 shrink-0">
-                                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                                  <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-                                </span>
-                                <span>{project.statusBadge}</span>
-                              </span>
-                            </div>
-
-                            <h3 className="mt-3 text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug">
+                            <h3 className="mt-2 text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug">
                               {repoUrl ? (
                                 <a
                                   href={repoUrl}
@@ -381,18 +269,12 @@ export default function Projects({ dict }: ProjectsProps) {
                               )}
                             </h3>
 
-                            <div className="mt-2 flex flex-wrap items-center gap-2 text-sm">
-                              <span className="font-semibold text-gold">
-                                {project.role}
-                              </span>
-                              <span className="text-gold/40">•</span>
-                              <span className="text-slate-400">
-                                {project.organization}
-                              </span>
-                            </div>
+                            <p className="mt-3 text-slate-300 text-sm leading-relaxed">
+                              <HighlightedText text={project.summary} />
+                            </p>
 
                             <div className="my-5">
-                              <ul className="space-y-2.5 list-disc ps-5 marker:text-gold text-slate-300 text-sm leading-relaxed">
+                              <ul className="space-y-2 list-disc ps-5 marker:text-gold text-slate-300 text-sm leading-relaxed">
                                 {project.description.map((item, idx) => (
                                   <li key={idx}>
                                     <HighlightedText text={item} />
@@ -404,7 +286,7 @@ export default function Projects({ dict }: ProjectsProps) {
 
                           <div className="pt-5 border-t border-gold/15 mt-auto flex flex-col gap-4">
                             <div className="flex flex-wrap gap-2">
-                              {project.techStack.map((tech) => (
+                              {project.techStack.slice(0, 4).map((tech) => (
                                 <span
                                   key={tech}
                                   dir="ltr"
@@ -427,11 +309,10 @@ export default function Projects({ dict }: ProjectsProps) {
           </div>
         )}
 
-        {/* Symmetric 2x2 Project Grid */}
+        {/* Symmetric 2x2 Project Grid (Elevator Ecosystem, EdgeNet, IoT Telemetry, TaskFlow) */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 mt-8 sm:mt-10 min-w-0 max-w-full">
           {gridProjects.map((project, index) => {
             const repoUrl = project.githubUrl || undefined;
-            const badgeStyle = getBadgeClasses(project.statusTone);
             const descriptions = Array.isArray(project.description)
               ? project.description
               : [];
@@ -448,9 +329,9 @@ export default function Projects({ dict }: ProjectsProps) {
                 >
                   <GlassCard className="flex flex-col h-full justify-between p-5 sm:p-7 min-w-0 max-w-full border border-gold/15 transition-all duration-300 hover:border-gold/40">
                     <div className="flex flex-col min-w-0">
-                      {/* Unified 16:10 Visual Preview / Interactive Gallery OR Architecture Blueprint */}
+                      {/* Unified 16:10 Interactive Gallery Preview */}
                       <div className="mb-5">
-                        {project.gallery.length > 0 ? (
+                        {project.gallery.length > 0 && (
                           <ProjectGalleryLightbox
                             galleryId={project.id}
                             slides={project.gallery}
@@ -460,31 +341,14 @@ export default function Projects({ dict }: ProjectsProps) {
                             prevLabel={dict.prevSlide}
                             nextLabel={dict.nextSlide}
                           />
-                        ) : project.blueprint ? (
-                          <ProjectArchitectureBlueprint
-                            spec={project.blueprint}
-                            badgeLabel={dict.blueprintBadge}
-                          />
-                        ) : null}
+                        )}
                       </div>
 
                       {/* Card Header */}
-                      <div className="flex flex-col gap-2.5">
-                        <span
-                          className={`self-start inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border shadow-sm ${badgeStyle.pill}`}
-                        >
-                          <span className="relative flex h-2 w-2 shrink-0">
-                            {badgeStyle.pulse && (
-                              <span
-                                className={`animate-ping absolute inline-flex h-full w-full rounded-full opacity-75 ${badgeStyle.ping}`}
-                              />
-                            )}
-                            <span
-                              className={`relative inline-flex rounded-full h-2 w-2 ${badgeStyle.dot}`}
-                            />
-                          </span>
-                          <span>{project.statusBadge}</span>
-                        </span>
+                      <div className="flex flex-col gap-2">
+                        <p className="text-xs font-semibold tracking-wide text-gold/90">
+                          {project.domainLabel}
+                        </p>
 
                         <h3 className="text-xl sm:text-2xl font-bold text-white tracking-tight leading-snug">
                           {repoUrl ? (
@@ -514,41 +378,28 @@ export default function Projects({ dict }: ProjectsProps) {
                             project.title
                           )}
                         </h3>
-
-                        <div className="flex flex-wrap items-center gap-2 text-sm">
-                          <span className="font-semibold text-gold">
-                            {project.role}
-                          </span>
-                          <span className="text-gold/40">•</span>
-                          <span className="text-slate-400">
-                            {project.organization}
-                          </span>
-                        </div>
                       </div>
 
-                      {/* Card Body - Descriptions */}
-                      <div className="my-5">
-                        {descriptions.length === 1 ? (
-                          <p className="text-slate-300 text-sm leading-relaxed">
-                            <HighlightedText text={descriptions[0]} />
-                          </p>
-                        ) : (
-                          <ul className="space-y-2.5 list-disc ps-5 marker:text-gold text-slate-300 text-sm leading-relaxed">
-                            {descriptions.map((item, idx) => (
-                              <li key={idx}>
-                                <HighlightedText text={item} />
-                              </li>
-                            ))}
-                          </ul>
-                        )}
+                      {/* Card Body - Summary + 3 Bullets */}
+                      <div className="my-4 flex flex-col gap-3.5">
+                        <p className="text-slate-300 text-sm leading-relaxed">
+                          <HighlightedText text={project.summary} />
+                        </p>
+
+                        <ul className="space-y-2 list-disc ps-5 marker:text-gold text-slate-300 text-sm leading-relaxed">
+                          {descriptions.map((item, idx) => (
+                            <li key={idx}>
+                              <HighlightedText text={item} />
+                            </li>
+                          ))}
+                        </ul>
                       </div>
                     </div>
 
-                    {/* Card Footer - Tech Stack & Honest CTA */}
+                    {/* Card Footer - Max 4 Tech Tags & 2-Button Split Action Bar */}
                     <div className="pt-5 border-t border-gold/10 mt-auto flex flex-col gap-4">
-                      {/* Tech Stack Badges (Strict LTR) */}
                       <div className="flex flex-wrap gap-2">
-                        {project.techStack.map((tech) => (
+                        {project.techStack.slice(0, 4).map((tech) => (
                           <span
                             key={tech}
                             dir="ltr"

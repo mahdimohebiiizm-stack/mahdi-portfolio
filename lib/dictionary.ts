@@ -36,48 +36,26 @@ export interface ProjectGallerySlide {
   fit?: string;
 }
 
-export interface ProjectBlueprintLayer {
-  name: string;
-  detail: string;
-}
-
-export interface ProjectBlueprintSpec {
-  heading: string;
-  tag: string;
-  layers: ProjectBlueprintLayer[];
-  metrics: string[];
-}
-
-export interface ProjectKpi {
-  value: string;
-  label: string;
-}
-
 export interface ProjectItem {
   id: string;
   featured: boolean;
   title: string;
   shortTitle: string;
   domainLabel: string;
-  role: string;
-  organization: string;
   githubUrl: string | null;
   liveUrl: string | null;
   releaseUrl: string | null;
   repoCtaType: string;
   secondaryActionType: string;
   secondarySlideIndex: number | null;
-  statusBadge: string;
   statusTone: string;
-  kpis: ProjectKpi[];
+  summary: string;
   gallery: ProjectGallerySlide[];
-  blueprint: ProjectBlueprintSpec | null;
   description: string[];
   techStack: string[];
 }
 
 export type ProjectsDict = Omit<Dictionary["projects"], "items"> & {
-  flagshipLabel: string;
   sourceCode: string;
   showcaseBtn: string;
   liveDemo: string;
@@ -89,7 +67,6 @@ export type ProjectsDict = Omit<Dictionary["projects"], "items"> & {
   closePreview: string;
   prevSlide: string;
   nextSlide: string;
-  blueprintBadge: string;
   items: ProjectItem[];
 };
 

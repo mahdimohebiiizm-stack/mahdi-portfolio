@@ -1,113 +1,99 @@
 {
   "seo": {
-    "title": "Mahdi Mohebi Nia | Ведущий архитектор ПО и Full-Stack инженер"
+    "title": "Mahdi Mohebi Nia | Инженер-программист и системный архитектор"
   },
   "navbar": {
     "brand": "M.M.NIA",
     "skills": "Навыки",
     "projects": "Проекты",
-    "contact": "Связаться",
+    "contact": "Контакты",
     "allProjects": "Все проекты",
-    "liveDemo": "Демо онлайн",
-    "sourceCode": "Исходный код (GitHub)",
-    "architectureBtn": "Архитектурная витрина",
+    "liveDemo": "Живое веб-демо",
+    "sourceCode": "Код на GitHub",
+    "architectureBtn": "Детали на GitHub",
     "viewDetails": "Детали"
   },
   "hero": {
-    "statusBadge": "Открыт для корпоративных проектов",
-    "titlePrefix": "Архитектор ПО и ",
-    "titleHighlight": "Full-Stack разработчик",
-    "description": "Проектирование и разработка масштабируемых, безопасных и высокопроизводительных систем на базе Clean Architecture с фокусом на Next.js, NestJS, Go, FastAPI и Flutter.",
+    "statusBadge": "Инженер-программист и системный архитектор",
+    "titlePrefix": "Mahdi ",
+    "titleHighlight": "Mohebi Nia",
+    "description": "Проектирую и разрабатываю многопользовательские веб-платформы, офлайн-мобильные приложения и системы промышленного мониторинга в реальном времени. Моя цель — создавать программы, которые надёжно работают под реальной нагрузкой, понятны пользователям и легко поддерживаются годами.",
     "projectsBtn": "Смотреть проекты",
     "resumeBtn": "Скачать резюме",
     "terminal": {
       "fileName": "architect-profile.ts",
-      "comment": "// Enterprise Software Architect Profile",
+      "comment": "// Software Engineer & Systems Architect",
       "name": "Mahdi Mohebi Nia",
-      "role": "Principal Architect",
-      "mindset": "Clean Architecture & Zero Tech Debt",
-      "statusText": "system initialized"
+      "role": "Systems Architect",
+      "mindset": "Reliable, Simple & Maintainable",
+      "statusText": "ready"
     }
   },
   "mindset": {
-    "sectionTitle": "Инженерная философия",
-    "subtitle": "Фундаментальные архитектурные принципы проектирования отказоустойчивых и масштабируемых систем",
+    "sectionTitle": "Подход к работе",
+    "subtitle": "Три принципа, которых я придерживаюсь при проектировании и разработке каждого проекта:",
     "pillarLabel": "ПРИНЦИП",
-    "zeroDebtBadge": "Качество и безопасность",
-    "zeroDebtTitle": "Zero Technical Debt",
-    "zeroDebtDesc": "Приверженность Clean Architecture, строгой типизации, автоматизированному тестированию и эшелонированной безопасности для создания поддерживаемых систем без технического долга.",
-    "offlineFirstBadge": "Надежность на периферии",
-    "offlineFirstTitle": "Offline-First Architecture",
-    "offlineFirstDesc": "Проектирование отказоустойчивых мобильных и периферийных систем, бесперебойно работающих автономно с детерминированной синхронизацией.",
-    "hardwareCloudBadge": "Сквозная синергия",
-    "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "Сквозная экспертиза от низкоуровневой телеметрии C++/Arduino до контейнеризированного продакшн-деплоя на Go, NestJS, FastAPI и Next.js."
+    "zeroDebtBadge": "Архитектура и БД",
+    "zeroDebtTitle": "Надёжность и защита на уровне фундамента",
+    "zeroDebtDesc": "Критичные правила — разделение данных клиентов, защита от дублирования и точность финансовых расчётов — закладываются прямо в схему базы данных и архитектуру, а не в хрупкие поверхностные проверки.",
+    "offlineFirstBadge": "Проверка практикой",
+    "offlineFirstTitle": "Проверка в реальных условиях",
+    "offlineFirstDesc": "Перед запуском я проверяю поведение системы под параллельной нагрузкой, при обрывах связи и сбоях. Каждое изменение перед попаданием в релиз проходит автоматические тесты.",
+    "hardwareCloudBadge": "Простота и порядок",
+    "hardwareCloudTitle": "Простота снаружи, порядок в коде",
+    "hardwareCloudDesc": "Техническая сложность должна оставаться за кулисами. Готовый продукт прост и понятен пользователю, а код организован так, чтобы систему было легко развивать и поддерживать."
   },
   "skills": {
     "header": {
-      "title": "Экспертиза и навыки",
-      "accentWord": "навыки",
-      "subtitle": "Владение современными инструментами разработки с упором на Clean Architecture"
+      "title": "Направления и инструменты",
+      "accentWord": "инструменты",
+      "subtitle": "Основные технологии, которые я применяю в веб-бэкенде, мобильной разработке, сетях и аппаратном мониторинге."
     },
     "domains": [
       {
+        "id": "backend-architecture",
+        "title": "Бэкенд и базы данных",
+        "description": "Проектирование веб-сервисов, многопользовательских платформ и оптимизация баз данных.",
+        "skills": [
+          "TypeScript",
+          "NestJS",
+          "Fastify",
+          "Go",
+          "FastAPI",
+          "PostgreSQL",
+          "Redis",
+          "SQLite",
+          "gRPC"
+        ]
+      },
+      {
         "id": "frontend-uiux",
-        "title": "Frontend & UI/UX",
-        "description": "Создание современных интерфейсов, оптимизация рендеринга и внедрение масштабируемых дизайн-систем.",
+        "title": "Веб и мобильные приложения",
+        "description": "Разработка многоязычных сайтов, панелей управления и офлайн-приложений для смартфонов.",
         "skills": [
           "Next.js",
           "React",
-          "TypeScript",
-          "Tailwind v4",
-          "Multi-Locale i18n",
+          "Tailwind CSS",
           "PWA",
-          "UI/UX Design"
-        ]
-      },
-      {
-        "id": "mobile-ecosystem",
-        "title": "Mobile Ecosystem",
-        "description": "Разработка кроссплатформенных приложений на базе BLoC, поддержка Offline-First и Clean Architecture.",
-        "skills": [
           "Flutter",
           "Dart",
-          "BLoC Pattern",
-          "Offline-First",
-          "SQLite",
-          "Clean Architecture"
-        ]
-      },
-      {
-        "id": "backend-architecture",
-        "title": "Backend & Architecture",
-        "description": "Проектирование высоконадежных сервисов, изолированных реляционных БД, Zero-Trust безопасности, распределенных блокировок и CI/CD пайплайнов.",
-        "skills": [
-          "Python",
-          "FastAPI",
-          "NestJS",
-          "Go",
-          "PostgreSQL",
-          "Redis",
-          "gRPC",
-          "Docker",
-          "Clean Architecture",
-          "Zero-Trust / RBAC",
-          "CI/CD"
+          "BLoC",
+          "SQLCipher"
         ]
       },
       {
         "id": "hardware-iot",
-        "title": "Hardware & IoT",
-        "description": "Инженерия встраиваемых систем, программирование микроконтроллеров, Edge Computing, маршрутизация и телеметрия в реальном времени.",
+        "title": "Инфраструктура, сети и железо",
+        "description": "Безопасный деплой в контейнерах, мониторинг сервисов, сетевые решения и интернет вещей.",
         "skills": [
-          "C++",
-          "Arduino",
-          "ESP32",
-          "MQTT & WebSockets",
-          "Proteus VSM",
-          "Edge Computing",
-          "Network OS & Routing",
-          "Sensors & Telemetry"
+          "Docker",
+          "Nginx",
+          "Linux",
+          "GitHub Actions",
+          "k6",
+          "WireGuard",
+          "C++ / Arduino",
+          "MQTT"
         ]
       }
     ]
@@ -116,61 +102,39 @@
     "header": {
       "title": "Избранные проекты",
       "accentWord": "проекты",
-      "subtitle": "Аудированные корпоративные архитектуры, управляемый AI, опубликованные IoT-исследования и периферийные системы"
+      "subtitle": "Пять прикладных систем: корпоративный веб-сервис, выездное обслуживание, управление сетью, промышленный IoT и открытое мобильное приложение."
     },
-    "flagshipLabel": "ФЛАГМАНСКИЙ ПРОЕКТ",
-    "sourceCode": "Исходный код (GitHub)",
-    "showcaseBtn": "Архитектурная витрина",
-    "liveDemo": "Демо онлайн",
-    "releaseBtn": "Скачать v1.0.0 APK",
-    "inspectGalleryBtn": "Смотреть галерею UI",
-    "dseaCertBtn": "Галерея и сертификат DSEA 2026",
-    "walkthroughBtn": "Запросить техническое демо",
-    "previewUi": "Открыть галерею интерфейса",
+    "sourceCode": "Код на GitHub",
+    "showcaseBtn": "Детали на GitHub",
+    "liveDemo": "Живое веб-демо",
+    "releaseBtn": "Скачать приложение",
+    "inspectGalleryBtn": "Скриншоты",
+    "dseaCertBtn": "Фото и сертификат",
+    "walkthroughBtn": "Запросить детали",
+    "previewUi": "Открыть скриншоты продукта",
     "closePreview": "Закрыть превью",
-    "prevSlide": "Предыдущий слайд",
-    "nextSlide": "Следующий слайд",
-    "blueprintBadge": "Архитектурная схема",
+    "prevSlide": "Предыдущий снимок",
+    "nextSlide": "Следующий снимок",
     "items": [
       {
         "id": "meridian",
         "featured": true,
-        "title": "Meridian — Мультитенантная Booking OS и управляемый AI Copilot",
+        "title": "Meridian",
         "shortTitle": "Meridian",
-        "domainLabel": "Мультитенантный SaaS и Governed AI",
-        "role": "Ведущий системный архитектор и Full-Stack лид",
-        "organization": "Корпоративная SaaS-платформа (v4.1.0)",
+        "domainLabel": "Корпоративная веб-платформа",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
         "liveUrl": null,
         "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "gallery",
         "secondarySlideIndex": 0,
-        "statusBadge": "Флагманская платформа · Проприетарное ядро",
         "statusTone": "gold",
-        "kpis": [
-          {
-            "value": "55 FORCE RLS",
-            "label": "61 таблица · 23 миграции"
-          },
-          {
-            "value": "384 Tests",
-            "label": "137 файлов · CodeQL 0"
-          },
-          {
-            "value": "337× Write p95",
-            "label": "k6 6.89ms чтение · 0 утечек"
-          },
-          {
-            "value": "403 Checks",
-            "label": "OpenAPI 3.3 (157) · AEAD S3"
-          }
-        ],
+        "summary": "Веб-система для клиник и сервисных компаний, объединяющая онлайн-запись, финансовый учёт и работу с клиентами. На платформе одновременно работают несколько организаций, при этом данные и счета каждой из них полностью изолированы и защищены.",
         "gallery": [
           {
             "src": "/images/projects/meridian/01-public-booking-portal.png",
-            "alt": "White-label портал бронирования Meridian на десктопе с поддержкой RTL",
-            "caption": "White-Label портал бронирования (1440×900) — Многошаговая запись, расчет депозита и двуязычное расписание.",
+            "alt": "Портал онлайн-записи клиентов Meridian на десктопе",
+            "caption": "Портал записи клиентов — пошаговый выбор услуг, расчёт предоплаты и поддержка двух календарей.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -178,8 +142,8 @@
           },
           {
             "src": "/images/projects/meridian/02-operational-timeline.png",
-            "alt": "Операционная временная шкала специалистов и запись Walk-in в Meridian",
-            "caption": "Операционная шкала — Дневное и недельное расписание специалистов, быстрая запись Walk-in и защита от конфликтов.",
+            "alt": "Рабочее расписание специалистов и регистрация визитов в Meridian",
+            "caption": "Расписание специалистов — дневная и недельная сетка приёма, быстрая запись и защита от пересечений.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -187,8 +151,8 @@
           },
           {
             "src": "/images/projects/meridian/03-governed-ai-copilot.png",
-            "alt": "Панель управляемого AI Copilot в Meridian с объяснимой оценкой риска неявки и FinOps-контролем",
-            "caption": "Управляемый AI Copilot — Изолированный pg_trgm RAG, очистка PII перед отправкой, риск No-Show (84/100) и FinOps-бюджет.",
+            "alt": "Встроенный помощник службы поддержки с контролем лимитов в Meridian",
+            "caption": "Помощник поддержки — ответы по базе конкретной организации, оценка риска неявки и контроль бюджета.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -196,8 +160,8 @@
           },
           {
             "src": "/images/projects/meridian/04-financial-reports.png",
-            "alt": "Мультивалютные финансовые отчеты Meridian на базе неизменяемого реестра",
-            "caption": "Мультивалютная отчетность — Графики на неизменяемом bigint-реестре MoneyAmount и mv_daily_tenant_metrics.",
+            "alt": "Финансовые отчёты и журнал транзакций в Meridian",
+            "caption": "Финансовая отчётность — наглядная динамика выручки, статусы расчётов и неизменяемая история платежей.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -205,8 +169,8 @@
           },
           {
             "src": "/images/projects/meridian/05-enterprise-settings-vault.png",
-            "alt": "Корпоративные настройки Meridian: write-only хранилище AES-256-GCM, TOTP MFA и вебхуки",
-            "caption": "Безопасность и хранилище — Write-only хранилище секретов AES-256-GCM, TOTP MFA и вебхуки с двойной защитой SSRF.",
+            "alt": "Настройки безопасности, двухфакторный вход и хранилище ключей в Meridian",
+            "caption": "Безопасность и интеграции — зашифрованное хранение ключей, двухфакторный вход и защищённые вебхуки.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -214,8 +178,8 @@
           },
           {
             "src": "/images/projects/meridian/06-super-admin-plane.png",
-            "alt": "Изолированная панель супер-администратора SaaS в Meridian с аналитикой FinOps",
-            "caption": "Изолированный Control Plane — Отдельные JWT и cookie для управления FinOps MRR, тарифами тенантов и аудит-логами.",
+            "alt": "Центральная панель управления подписками организаций в Meridian",
+            "caption": "Панель управления платформой — контроль тарифов организаций, метрик потребления и журнала аудита.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -223,53 +187,45 @@
           },
           {
             "src": "/images/projects/meridian/01b-public-booking-mobile-rtl.png",
-            "alt": "Мобильная RTL-версия портала бронирования Meridian (360x800)",
-            "caption": "Мобильный RTL PWA (360×800) — Без горизонтального скролла, per-request Nonce CSP и нулевое использование Web Storage.",
+            "alt": "Мобильная версия страницы онлайн-записи Meridian",
+            "caption": "Мобильная запись — адаптивный интерфейс для удобного бронирования времени со смартфона.",
             "width": 360,
             "height": 800,
             "orientation": "mobile",
             "fit": "contain"
           }
         ],
-        "blueprint": null,
         "description": [
-          "v4.1.0 Мультитенантная корпоративная Booking OS и управляемый AI Copilot в строгом TypeScript-монорепозитории (NestJS 11, Fastify 5, Next.js 15 / React 19, PostgreSQL 16, PgBouncer, Redis 7, Nginx TLS 1.3) с трехъязычным UI fa/en/ar (WCAG 2.2 AA).",
-          "Fail-closed изоляция БД: 61 таблица (55 FORCE RLS + 6 control-plane), 23 Pure-LF миграции, 10 триггеров неизменяемости (SQLSTATE 55000), 2 ограничения btree_gist против двойных броней и OpenAPI 3.3.0 (145 публичных / 157 всего путей, 173 операции).",
-          "Enterprise OIDC SSO (7/7 Red-Team закрыто) + Partner API Keys, управляемый AI Copilot (pg_trgm RLS RAG + pg_advisory_xact_lock FinOps), живой k6 SLO (p95 чтения 6.89ms, 0 утечек, ускорение p95 записи в 337×), живой DR-тест (18/18 MD5-паритет), пакет запуска v4.1.0 (403 инфра-чека, двухканальный tmpfs Alertmanager, 3-2-1-1-0 AES-256-GCM двойной S3-бэкап), 137 тест-файлов / 384 теста и зеленые CI + CodeQL SAST."
+          "Точное расписание без накладок и прозрачный журнал всех финансовых операций",
+          "Встроенный умный помощник для команды поддержки со строгим контролем расходов",
+          "Интерфейс на трёх языках (персидский, английский, арабский), корпоративный вход и шифрованные бэкапы"
         ],
         "techStack": [
-          "NestJS 11",
-          "Fastify 5",
-          "Next.js 15",
-          "React 19",
-          "PostgreSQL 16",
-          "PgBouncer",
-          "Redis 7",
-          "Nginx TLS 1.3"
+          "NestJS",
+          "Next.js",
+          "PostgreSQL",
+          "Redis"
         ]
       },
       {
         "id": "elevator-ecosystem",
         "featured": false,
-        "title": "Elevator Ecosystem Monorepo",
-        "shortTitle": "Экосистема лифтов",
-        "domainLabel": "Корпоративный ERP и портал",
-        "role": "Ведущий Full-Stack разработчик и архитектор",
-        "organization": "Commercial Monorepo (v1.1.0)",
+        "title": "Elevator Ecosystem",
+        "shortTitle": "Elevator Ecosystem",
+        "domainLabel": "Продажи, сервис и мобильная работа",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
         "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "live",
         "secondarySlideIndex": null,
-        "statusBadge": "Продакшн · Проприетарное ядро",
         "statusTone": "emerald",
-        "kpis": [],
+        "summary": "Комплекс веб- и мобильных приложений для поставщиков запчастей и сервисных служб по обслуживанию лифтов. Клиенты оформляют заказы через сайт и мессенджеры, а выездные техники ведут отчёты в мобильном приложении даже там, где нет сети.",
         "gallery": [
           {
             "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
-            "alt": "Главная страница веб-портала экосистемы лифтов с сервисными контрактами",
-            "caption": "Веб-витрина Next.js 14 — Позиционирование сервисных контрактов 24/7 и каталог инженерных услуг.",
+            "alt": "Главная страница веб-портала запчастей и сервисных договоров",
+            "caption": "Веб-витрина и сервис — программы регулярного обслуживания и каталог комплектующих для лифтов.",
             "width": 1440,
             "height": 914,
             "orientation": "desktop",
@@ -277,8 +233,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/01-web-admin-orders.png",
-            "alt": "Управление заказами ERP с 4-этапным трекером и детализированным счетом",
-            "caption": "Жизненный цикл заказов ERP — 4-этапный степпер, детализация запчастей и интеграция оплаты ZarinPal v4.",
+            "alt": "Панель управления заказами со статусами и счётом по позициям",
+            "caption": "Управление заказами — этапы комплектации, детализированный счёт и статус онлайн-оплаты.",
             "width": 1440,
             "height": 1225,
             "orientation": "desktop",
@@ -286,8 +242,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/05-web-admin-command-center.png",
-            "alt": "Центр управления ERP и CRM с операционными KPI",
-            "caption": "Командный центр ERP & CRM — Операционные KPI в реальном времени, контракты и быстрые действия диспетчера.",
+            "alt": "Операционная панель активных договоров и диспетчеризации",
+            "caption": "Операционная сводка — контроль действующих договоров, показателей сервиса и выездов бригад.",
             "width": 1440,
             "height": 1223,
             "orientation": "desktop",
@@ -295,8 +251,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/03-mobile-admin-panel.png",
-            "alt": "Мобильная панель администратора Flutter с управлением RBAC",
-            "caption": "Мобильный центр администратора Flutter — RBAC-панель ADMIN для управления персоналом, объектами и контрактами.",
+            "alt": "Мобильная панель администратора для учёта сотрудников, зданий и договоров",
+            "caption": "Мобильная панель руководителя — управление доступом персонала, объектами и договорами обслуживания.",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
@@ -304,8 +260,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/04-mobile-technician-workbench.png",
-            "alt": "Рабочее место выездного техника Flutter со сканированием QR и офлайн-очередью",
-            "caption": "Рабочее место техника Offline-First — Дневные заявки, сканирование QR кабины, экстренный выезд и счетчик офлайн-синхронизации.",
+            "alt": "Мобильное приложение техника со сканированием QR кабины и офлайн-очередью",
+            "caption": "Приложение выездного мастера — список заявок на день, сканирование QR кабины и офлайн-сохранение актов.",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
@@ -313,196 +269,45 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/06-mobile-finance-dashboard.png",
-            "alt": "Мобильная финансовая панель с дебиторской задолженностью и выручкой за 30 дней",
-            "caption": "Финансовый реестр и дебиторка — Выручка за 30 дней, учет платежей по договорам и мгновенная регистрация оплат.",
+            "alt": "Мобильная сводка расчётов по договорам и выручки за месяц",
+            "caption": "Финансы и взаиморасчёты — сводка поступлений за 30 дней, задолженности по договорам и учёт оплат.",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
             "fit": "contain"
           }
         ],
-        "blueprint": null,
         "description": [
-          "Полиглотный коммерческий монорепозиторий, объединяющий веб-портал Next.js 14, мобильное Offline-First приложение Flutter для выездных техников, ядро ERP на FastAPI и бот-сервис Telegram/Bale.",
-          "Изолированная архитектура Dual-DB на PostgreSQL 16 (elevator_db и shopbot_db — 0 кросс-БД SQL-запросов, 17 миграций Alembic), связанная через Zero-Trust S2S REST Bridge (синхронизация персонала на bcrypt, hmac.compare_digest и env-инициализация администратора).",
-          "Отказоустойчивость под нагрузкой: Redis 7 Redlock (атомарный Lua), Transactional Outbox (SKIP LOCKED), 83+ REST-эндпоинтов + 2 gRPC RPC и 40 файлов автотестов (146 тест-кейсов)."
+          "Интернет-каталог запчастей и панель управления заказами, складом и сервисными договорами",
+          "Офлайн-приложение для выездных мастеров с автоматической синхронизацией при появлении связи",
+          "Полное разделение витрины продаж и учётного ядра для надёжности и безопасности"
         ],
         "techStack": [
-          "Next.js 14",
           "FastAPI",
+          "Next.js",
           "Flutter",
-          "PostgreSQL 16",
-          "Redis 7",
-          "gRPC",
-          "Zero-Trust S2S"
-        ]
-      },
-      {
-        "id": "elevator-iot-telemetry",
-        "featured": false,
-        "title": "IoT Elevator Telemetry",
-        "shortTitle": "IoT Телеметрия лифтов",
-        "domainLabel": "Исследование DSEA 2026 и IoT",
-        "role": "Инженер программного и аппаратного обеспечения",
-        "organization": "DSEA 2026 • Hardware-to-Cloud",
-        "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
-        "liveUrl": null,
-        "releaseUrl": null,
-        "repoCtaType": "showcase",
-        "secondaryActionType": "certificate",
-        "secondarySlideIndex": 5,
-        "statusBadge": "Исследование DSEA 2026 · Проприетарное ядро",
-        "statusTone": "cyan",
-        "kpis": [],
-        "gallery": [
-          {
-            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
-            "alt": "HIL-схема Proteus VSM с 8-канальной гальванической развязкой PC817 и узлом Arduino UNO",
-            "caption": "HIL-схема Proteus VSM — Неинвазивная 8-канальная опторазвязка PC817 (24V → 5V), стабилизатор LM7805, сниффер Arduino UNO и датчик DHT11.",
-            "width": 736,
-            "height": 697,
-            "orientation": "desktop",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
-            "alt": "Мобильный клиент Flutter Dark NOC со списком лифтов и статусом MQTT",
-            "caption": "Обзор парка устройств (Dark NOC) — Живые KPI состояния лифтов, фильтры статуса и пул подключений MQTT/TLS.",
-            "width": 645,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
-            "alt": "Дашборд Flutter с активным состоянием Watchdog HARDWARE TIMEOUT",
-            "caption": "Диагностика Watchdog — Мгновенное обнаружение HARDWARE TIMEOUT, индикатор 7-сегментного кода и диагностические подсказки.",
-            "width": 618,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
-            "alt": "Настройки порогов температуры, выбор MQTT/WebSocket и зашифрованное хранилище .iotbak",
-            "caption": "Выбор протокола и крипто-хранилище — Пороги температуры, переключение MQTT/WebSocket и зашифрованный бэкап .iotbak (PBKDF2 + AES-256-HMAC).",
-            "width": 629,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
-            "alt": "Экран уведомлений с фоновым мониторингом, режимом Outdoor Mode и баннером Watchdog",
-            "caption": "Полевая эксплуатация и оповещения — Фоновый мониторинг, контрастный режим Outdoor Mode и живой баннер тревоги Watchdog.",
-            "width": 620,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
-            "alt": "Официальный сертификат презентации доклада DSEA 2026 с регистрацией ISC и DOR",
-            "caption": "Сертификат конференции DSEA 2026 — Опубликованное исследование с регистрацией ISC (05260-86330) и верифицированным DOR.",
-            "width": 1800,
-            "height": 1273,
-            "orientation": "desktop",
-            "fit": "contain"
-          }
-        ],
-        "blueprint": null,
-        "description": [
-          "Опубликованная архитектура телеметрии Hardware-to-Cloud (DSEA 2026), объединяющая 8-канальную опторазвязку PC817 и битовое декодирование C++/Arduino (< 2 мс, 0% ошибок извлечения) с доставкой 15–45 мс по локальному WebSocket в HIL и пулом MQTT/TLS.",
-          "Контейнерный периферийный стек (Mosquitto, FastAPI, non-root Nginx) в связке с клиентом Flutter 3 Dark NOC: словарь 38 кодов сбоев, 30-секундный Watchdog и неблокирующий ввод-вывод.",
-          "Криптографическое хранилище резервных копий .iotbak по схеме Encrypt-then-MAC (PBKDF2-100k + AES-256-CBC + HMAC-SHA256) и HIL-верификация в Proteus VSM."
-        ],
-        "techStack": [
-          "C++",
-          "Arduino",
-          "Flutter",
-          "MQTT / TLS",
-          "WebSockets",
-          "Proteus VSM"
-        ]
-      },
-      {
-        "id": "taskflow-app",
-        "featured": false,
-        "title": "TaskFlow Workspace",
-        "shortTitle": "TaskFlow Workspace",
-        "domainLabel": "Open-Source Offline-First приложение",
-        "role": "Архитектор мобильных приложений",
-        "organization": "Open-Source Productivity App (v1.0.0)",
-        "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
-        "liveUrl": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/tag/v1.0.0",
-        "repoCtaType": "source",
-        "secondaryActionType": "release",
-        "secondarySlideIndex": null,
-        "statusBadge": "Open Source · Offline-First",
-        "statusTone": "gold",
-        "kpis": [],
-        "gallery": [],
-        "blueprint": {
-          "heading": "Архитектурная схема Clean Architecture TaskFlow",
-          "tag": "CLEAN ARCH · SQLCIPHER",
-          "layers": [
-            {
-              "name": "Presentation",
-              "detail": "Flutter UI · BLoC"
-            },
-            {
-              "name": "Domain",
-              "detail": "UseCases · GetIt DI"
-            },
-            {
-              "name": "Data Layer",
-              "detail": "SQLCipher AES-256 · KeyStore"
-            }
-          ],
-          "metrics": [
-            "SQLCipher AES-256",
-            "Hardware KeyStore",
-            "119 Dart Tests"
-          ]
-        },
-        "description": [
-          "Высокопроизводительное offline-first приложение на Flutter и Dart с четкой Clean Architecture, управлением состоянием BLoC и внедрением зависимостей GetIt DI.",
-          "Локальное ACID-хранилище защищено шифрованием SQLCipher AES-256 в покое с аппаратным управлением ключами через Android KeyStore и iOS Keychain.",
-          "Проверено 33 файлами тестов (119 автотестов Dart); нулевая зависимость от облачной задержки, готовые APK-сборки v1.0.0 и стабильные 60 FPS."
-        ],
-        "techStack": [
-          "Flutter",
-          "Dart",
-          "BLoC Pattern",
-          "SQLCipher AES-256",
-          "Hardware KeyStore",
-          "GetIt DI",
-          "Clean Architecture"
+          "PostgreSQL"
         ]
       },
       {
         "id": "edgenet-platform",
         "featured": false,
-        "title": "EdgeNet — Платформа контроля доступа и управления Multi-WAN на периферии сети",
+        "title": "EdgeNet",
         "shortTitle": "EdgeNet",
-        "domainLabel": "Периферийная сеть и Multi-WAN",
-        "role": "Ведущий системный архитектор и Full-Stack инженер",
-        "organization": "Платформа управления периферийной сетью",
+        "domainLabel": "Управление сетью и доступом",
         "githubUrl": null,
         "liveUrl": null,
         "releaseUrl": null,
-        "repoCtaType": "none",
-        "secondaryActionType": "walkthrough",
-        "secondarySlideIndex": null,
-        "statusBadge": "В эксплуатации · Проприетарное ядро",
+        "repoCtaType": "contact",
+        "secondaryActionType": "gallery",
+        "secondarySlideIndex": 0,
         "statusTone": "emerald",
-        "kpis": [],
+        "summary": "Лёгкая веб-панель для управления доступом в интернет, пользовательскими квотами и несколькими линиями связи на сетевом оборудовании. Спроектирована с минимальным потреблением памяти для круглосуточной работы на компактных устройствах.",
         "gallery": [
           {
             "src": "/images/projects/edgenet/admin-overview.png",
-            "alt": "Обзорная панель администрирования EdgeNet со статусом каналов Multi-WAN, портов и телеметрией в реальном времени",
-            "caption": "Панель администратора — Индекс здоровья сети, статус физических портов, телеметрия резервирования Multi-WAN и управление Wi-Fi.",
+            "alt": "Панель администратора EdgeNet со статусом каналов связи и сетевых портов",
+            "caption": "Панель администратора сети — состояние интернет-линий, физических портов и ресурсов устройства.",
             "width": 2545,
             "height": 1279,
             "orientation": "desktop",
@@ -510,8 +315,8 @@
           },
           {
             "src": "/images/projects/edgenet/portal-home.png",
-            "alt": "Пользовательский портал EdgeNet с квотой трафика, выбором маршрута Multi-WAN и VPN",
-            "caption": "Клиентский Captive-портал — Контроль квоты, текущая скорость, выбор маршрута Multi-WAN и переключатель защищенного VPN.",
+            "alt": "Личный кабинет пользователя EdgeNet с остатком квоты и выбором маршрута",
+            "caption": "Личный кабинет пользователя — остаток трафика, текущая скорость, выбор линии связи и переключатель VPN.",
             "width": 2559,
             "height": 1064,
             "orientation": "desktop",
@@ -519,8 +324,8 @@
           },
           {
             "src": "/images/projects/edgenet/portal-usage.png",
-            "alt": "Аналитика расхода трафика за 30 дней по устройствам и управление активными сессиями",
-            "caption": "Аналитика и контроль сессий — Разбивка трафика за 30 дней по устройствам, график нагрузки и мгновенное отключение сессий.",
+            "alt": "Отчёт о расходе трафика за 30 дней по устройствам в EdgeNet",
+            "caption": "Статистика и активные сессии — расход за 30 дней по каждому устройству и управление подключениями.",
             "width": 2551,
             "height": 1271,
             "orientation": "desktop",
@@ -528,27 +333,179 @@
           },
           {
             "src": "/images/projects/edgenet/portal-support.png",
-            "alt": "Панель поддержки пользователей и руководство быстрой установки PWA в EdgeNet",
-            "caption": "Поддержка и установка PWA — Прямая связь с администратором сети и пошаговая установка офлайн-ярлыка PWA.",
+            "alt": "Связь с администратором и инструкция по установке веб-приложения EdgeNet",
+            "caption": "Поддержка и быстрая установка — прямая связь с администратором и установка ярлыка на смартфон или ПК.",
             "width": 2481,
             "height": 1244,
             "orientation": "desktop",
             "fit": "cover"
           }
         ],
-        "blueprint": null,
         "description": [
-          "Автономная платформа управления сетью и контроля доступа на Go и React/TypeScript для периферийных маршрутизаторов с ограниченными ресурсами: captive-портал аутентификации, оркестрация Multi-WAN и VPN, телеметрия в реальном времени, RBAC с 2FA и offline-first интерфейс с поддержкой RTL/LTR."
+          "Страница авторизации с точной настройкой лимитов трафика, времени и прав доступа",
+          "Умное переключение между несколькими интернет-каналами и управление защищёнными VPN",
+          "Живая панель состояния сети с двухфакторным входом и установкой на телефон или компьютер"
         ],
         "techStack": [
           "Go",
           "React",
-          "TypeScript",
-          "Tailwind CSS",
           "SQLite",
-          "REST & SSE",
-          "WireGuard",
-          "PWA (RTL/LTR)"
+          "WireGuard"
+        ]
+      },
+      {
+        "id": "iot-telemetry",
+        "featured": false,
+        "title": "IoT Elevator Telemetry",
+        "shortTitle": "IoT Elevator Telemetry",
+        "domainLabel": "Аппаратная часть, IoT и исследование",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
+        "liveUrl": null,
+        "releaseUrl": null,
+        "repoCtaType": "showcase",
+        "secondaryActionType": "certificate",
+        "secondarySlideIndex": 0,
+        "statusTone": "cyan",
+        "summary": "Система удалённого наблюдения за состоянием лифта в реальном времени и быстрой диагностики неисправностей без какого-либо вмешательства в штатный шкаф управления. Разработка принята и опубликована как научная статья на конференции DSEA 2026.",
+        "gallery": [
+          {
+            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
+            "alt": "Схема 8-канальной опторазвязки и моделирования работы лифта",
+            "caption": "Схема изолированного съёма сигналов — оптическая развязка линий 24 В без влияния на штатную автоматику.",
+            "width": 736,
+            "height": 697,
+            "orientation": "desktop",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
+            "alt": "Список подключённых лифтов и статус связи в мобильном приложении",
+            "caption": "Обзор подключённых объектов — наглядный статус связи и исправности каждого контролируемого лифта.",
+            "width": 645,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
+            "alt": "Экран оперативной диагностики и контроля потери связи с контроллером",
+            "caption": "Живая диагностика — отображение кода неисправности, подсказок по устранению и потери отклика узла.",
+            "width": 618,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
+            "alt": "Настройки температурного порога, протокола связи и шифрованного бэкапа",
+            "caption": "Настройки и резервная копия — пороги температуры машинного помещения, выбор протокола и шифрованный экспорт.",
+            "width": 629,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
+            "alt": "Экран экстренных оповещений и контрастный режим для яркого освещения",
+            "caption": "Оповещения и полевой режим — фоновый контроль событий и контрастная тема для работы при ярком свете.",
+            "width": 620,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
+            "alt": "Официальный сертификат публикации доклада на конференции DSEA 2026",
+            "caption": "Сертификат конференции DSEA 2026 — зарегистрированная публикация (ISC: 05260-86330) с кодом DOR.",
+            "width": 1800,
+            "height": 1273,
+            "orientation": "desktop",
+            "fit": "contain"
+          }
+        ],
+        "description": [
+          "Безопасное изолированное считывание этажей и сигналов ошибок за считанные миллисекунды",
+          "Мгновенная передача данных на сервер и живой мониторинг на смартфоне и компьютере",
+          "Автоматическое распознавание 38 видов сбоев и сохранение зашифрованных резервных копий"
+        ],
+        "techStack": [
+          "C++ / Arduino",
+          "MQTT",
+          "FastAPI",
+          "Flutter"
+        ]
+      },
+      {
+        "id": "taskflow",
+        "featured": false,
+        "title": "TaskFlow",
+        "shortTitle": "TaskFlow",
+        "domainLabel": "Открытое мобильное приложение",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
+        "liveUrl": null,
+        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/latest",
+        "repoCtaType": "source",
+        "secondaryActionType": "release",
+        "secondarySlideIndex": null,
+        "statusTone": "gold",
+        "summary": "Полностью автономное мобильное приложение для планирования дня, таймера фокусировки и учёта личных расходов. Все записи хранятся в зашифрованном виде прямо на смартфоне — без интернета и обязательной регистрации.",
+        "gallery": [
+          {
+            "src": "/images/projects/taskflow/01-dashboard-timeline.png",
+            "alt": "Главный экран планирования дня в TaskFlow с быстрым запуском таймера",
+            "caption": "План на день — расписание задач по часам, серия регулярности и запуск 25-минутной сессии фокуса.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/02-task-board.png",
+            "alt": "Доска задач TaskFlow с фильтрами по статусу, приоритетами и подзадачами",
+            "caption": "Доска задач и чек-листы — фильтрация по статусу, приоритету, дате и прогрессу выполнения подзадач.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/03-pomodoro-focus.png",
+            "alt": "Экран таймера глубокой концентрации Pomodoro в TaskFlow",
+            "caption": "Таймер концентрации — обратный отсчёт сессии глубокой работы с кольцом дневного прогресса.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/04-financial-analytics.png",
+            "alt": "Экран учёта личных расходов и остатка месячного бюджета в TaskFlow",
+            "caption": "Личный бюджет и расходы — остаток лимита на месяц, график недельных трат и журнал операций.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/05-settings-vault.png",
+            "alt": "Настройки приложения, резервное копирование и статус локальной базы данных TaskFlow",
+            "caption": "Настройки и локальный бэкап — режим отпуска, экспорт и восстановление копий и автономная база на телефоне.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
+        ],
+        "description": [
+          "Расписание дня, списки задач и Pomodoro-таймер концентрации с поддержкой солнечного календаря",
+          "Удобный учёт повседневных расходов и наглядная статистика привычек и прогресса",
+          "Локальное шифрование данных на устройстве и открытый исходный код под лицензией MIT"
+        ],
+        "techStack": [
+          "Flutter",
+          "Dart",
+          "BLoC",
+          "SQLCipher"
         ]
       }
     ]
@@ -557,40 +514,40 @@
     "header": {
       "title": "Контакты и сотрудничество",
       "accentWord": "сотрудничество",
-      "subtitle": "Свяжитесь со мной для технических консультаций, аудита архитектуры или совместных проектов."
+      "subtitle": "По вопросам удалённого сотрудничества, архитектурных консультаций или обсуждения нового проекта напишите через эту форму. Обычно отвечаю в течение 24 часов."
     },
     "form": {
-      "nameLabel": "Имя и фамилия",
-      "namePlaceholder": "Например: Mahdi Mohebi Nia",
-      "emailLabel": "Электронная почта",
-      "emailPlaceholder": "name@company.com",
-      "messageLabel": "Текст сообщения",
-      "messagePlaceholder": "Описание требований, масштаб проекта или цель встречи...",
+      "nameLabel": "Имя",
+      "namePlaceholder": "Ваше имя",
+      "emailLabel": "Эл. почта",
+      "emailPlaceholder": "name@example.com",
+      "messageLabel": "Ваше сообщение",
+      "messagePlaceholder": "Коротко опишите задачу или проект, который хотите обсудить...",
       "submitBtn": "Отправить сообщение",
-      "submittingBtn": "Отправка сообщения..."
+      "submittingBtn": "Отправка..."
     },
     "validation": {
-      "nameMin": "Имя должно содержать не менее 2 символов.",
-      "nameMax": "Имя не может превышать 100 символов.",
-      "emailValid": "Пожалуйста, введите корректный адрес электронной почты.",
-      "messageMin": "Сообщение должно содержать не менее 10 символов.",
-      "messageMax": "Сообщение не может превышать 500 символов."
+      "nameMin": "Укажите ваше имя (минимум 2 символа).",
+      "nameMax": "Имя не должно превышать 100 символов.",
+      "emailValid": "Пожалуйста, введите корректный email.",
+      "messageMin": "Напишите сообщение (минимум 10 символов).",
+      "messageMax": "Сообщение не должно превышать 500 символов."
     },
     "messages": {
-      "success": "Ваше сообщение успешно отправлено. Я свяжусь с вами в ближайшее время.",
-      "error": "Произошла ошибка при отправке сообщения. Пожалуйста, попробуйте позже.",
-      "rateLimited": "Слишком много отправок за последнее время. Пожалуйста, подождите несколько минут и повторите попытку.",
-      "serviceUnavailable": "Сервис отправки почты временно недоступен. Пожалуйста, повторите попытку позже.",
-      "validationFailed": "Пожалуйста, проверьте отмеченные поля и отправьте форму снова."
+      "success": "Сообщение получено. Я отвечу вам в ближайшее время.",
+      "error": "Не удалось отправить сообщение. Попробуйте ещё раз чуть позже.",
+      "rateLimited": "Слишком много сообщений за короткое время. Подождите несколько минут.",
+      "serviceUnavailable": "Сервис отправки временно недоступен. Попробуйте позже.",
+      "validationFailed": "Пожалуйста, проверьте выделенные поля формы."
     }
   },
   "footer": {
-    "kicker": "LET'S BUILD TOGETHER",
-    "title": "Разработка программных решений мирового уровня",
-    "accentWord": "мирового",
-    "description": "Превращение сложных бизнес-задач в безопасную, масштабируемую и надежную инфраструктуру. Мы создаем устойчивые архитектуры, гарантирующие будущее вашего продукта.",
-    "ctaBtn": "Начать техническое обсуждение",
+    "kicker": "СОТРУДНИЧЕСТВО",
+    "title": "Обсудим ваш следующий проект",
+    "accentWord": "следующий проект",
+    "description": "Если вам нужна помощь с удалённой разработкой, консультация по архитектуре или создание надёжного продукта с нуля — буду рад вашему сообщению.",
+    "ctaBtn": "Написать сообщение",
     "copyright": "© 2026 Mahdi Mohebi Nia",
-    "tagline": "Engineered with Next.js & Clean Architecture"
+    "tagline": "Next.js · TypeScript · Tailwind CSS"
   }
 }

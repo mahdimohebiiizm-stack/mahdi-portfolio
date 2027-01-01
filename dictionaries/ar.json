@@ -1,176 +1,140 @@
 {
   "seo": {
-    "title": "مهدي محبي نيا | مهندس معماري برمجيات رئيسي ومطور Full-Stack"
+    "title": "مهدي محبي نيا | مهندس برمجيات ومعماري أنظمة"
   },
   "navbar": {
     "brand": "M.M.NIA",
     "skills": "المهارات",
     "projects": "المشاريع",
-    "contact": "اتصل بي",
+    "contact": "تواصل",
     "allProjects": "جميع المشاريع",
-    "liveDemo": "معاينة حية",
-    "sourceCode": "الكود المصدري (GitHub)",
-    "architectureBtn": "عرض المعمارية (GitHub)",
+    "liveDemo": "العرض الحي للويب",
+    "sourceCode": "المصدر في GitHub",
+    "architectureBtn": "التفاصيل في GitHub",
     "viewDetails": "التفاصيل"
   },
   "hero": {
-    "statusBadge": "متاح للمشاريع المؤسسية",
-    "titlePrefix": "مهندس برمجيات و ",
-    "titleHighlight": "مطور متكامل (Full-Stack)",
-    "description": "تصميم وبناء أنظمة برمجية عالية الأداء وقابلة للتوسع وآمنة ترتكز على Clean Architecture، مع التخصص في بيئات Next.js و NestJS و Go و FastAPI و Flutter للمؤسسات.",
+    "statusBadge": "مهندس برمجيات ومعماري أنظمة",
+    "titlePrefix": "مهدي ",
+    "titleHighlight": "محبي نيا",
+    "description": "أصمم وأطوّر منصات ويب متعددة المستأجرين، وتطبيقات جوال تعمل دون اتصال بالإنترنت، وأنظمة مراقبة صناعية فورية. أركّز على بناء برمجيات تبقى موثوقة تحت الضغط الفعلي، وسهلة الاستخدام، وقابلة للصيانة والتطوير على المدى الطويل دون تعقيد.",
     "projectsBtn": "عرض المشاريع",
     "resumeBtn": "تحميل السيرة الذاتية",
     "terminal": {
       "fileName": "architect-profile.ts",
-      "comment": "// Enterprise Software Architect Profile",
+      "comment": "// Software Engineer & Systems Architect",
       "name": "Mahdi Mohebi Nia",
-      "role": "Principal Architect",
-      "mindset": "Clean Architecture & Zero Tech Debt",
-      "statusText": "system initialized"
+      "role": "Systems Architect",
+      "mindset": "Reliable, Simple & Maintainable",
+      "statusText": "ready"
     }
   },
   "mindset": {
-    "sectionTitle": "فلسفة الهندسة والمنهجية",
-    "subtitle": "المبادئ المعمارية الأساسية لتصميم وتطوير أنظمة مرنة وعالية القابلية للتوسع",
-    "pillarLabel": "الركيزة",
-    "zeroDebtBadge": "الجودة والأمان",
-    "zeroDebtTitle": "Zero Technical Debt",
-    "zeroDebtDesc": "الالتزام بالبنية النظيفة (Clean Architecture)، وأمان الأنواع الصارم، والتحقق عبر الاختبارات المؤتمتة، والأمان متعدد الطبقات لبناء أنظمة مستدامة وخالية من الديون التقنية.",
-    "offlineFirstBadge": "موثوقية الحافة",
-    "offlineFirstTitle": "Offline-First Architecture",
-    "offlineFirstDesc": "تصميم أنظمة متقدمة للهواتف والحافة تعمل بسلاسة تامة دون اتصال بالإنترنت مع مزامنة حتمية ومستقرة عند عودة الاتصال.",
-    "hardwareCloudBadge": "تكامل End-to-End",
-    "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "خبرة متكاملة تبدأ من إشارات العتاد منخفضة المستوى بلغة C++ و Arduino وصولاً إلى النشر الحاوي لخدمات Go و NestJS و FastAPI و Next.js."
+    "sectionTitle": "منهجية العمل",
+    "subtitle": "ثلاثة مبادئ ألتزم بها عند تصميم وتنفيذ كل مشروع:",
+    "pillarLabel": "مبدأ عمل",
+    "zeroDebtBadge": "المعمارية والبيانات",
+    "zeroDebtTitle": "الاعتمادية والأمان من الطبقة الأساسية",
+    "zeroDebtDesc": "القواعد الحساسة مثل عزل بيانات العملاء ومنع التكرار وسلامة العمليات المالية تُطبَّق مباشرة في بنية قاعدة البيانات والمعمارية، لا كشروط سطحية قد تتعطل مع أول تعديل.",
+    "offlineFirstBadge": "الجودة والاستقرار",
+    "offlineFirstTitle": "الاختبار في ظروف تشغيل حقيقية",
+    "offlineFirstDesc": "قبل التسليم أختبر أداء النظام تحت الضغط المتزامن وانقطاع الاتصال وحالات الخطأ، ويمر كل تعديل عبر اختبارات آلية قبل اعتماده.",
+    "hardwareCloudBadge": "الوضوح والاستدامة",
+    "hardwareCloudTitle": "بساطة في الواجهة، وانضباط في الكود",
+    "hardwareCloudDesc": "يبقى التعقيد التقني خلف الكواليس؛ فيحصل المستخدم على تجربة واضحة وبسيطة، ويبقى الكود منظماً وسهل الصيانة والتوسعة مستقبلاً."
   },
   "skills": {
     "header": {
-      "title": "الخبرات والمهارات",
-      "accentWord": "المهارات",
-      "subtitle": "إتقان أحدث أدوات تطوير البرمجيات وفق معايير Clean Architecture"
+      "title": "مجالات العمل والأدوات",
+      "accentWord": "الأدوات",
+      "subtitle": "التقنيات والأدوات الأساسية التي أستخدمها في بناء تطبيقات الويب والجوال وإدارة الشبكات والعتاد."
     },
     "domains": [
       {
+        "id": "backend-architecture",
+        "title": "الخدمات الخلفية وقواعد البيانات",
+        "description": "تصميم خدمات الويب والأنظمة متعددة المستخدمين وتحسين قواعد البيانات.",
+        "skills": [
+          "TypeScript",
+          "NestJS",
+          "Fastify",
+          "Go",
+          "FastAPI",
+          "PostgreSQL",
+          "Redis",
+          "SQLite",
+          "gRPC"
+        ]
+      },
+      {
         "id": "frontend-uiux",
-        "title": "Frontend & UI/UX",
-        "description": "تصميم واجهات مستخدم متطورة، وتحسين أداء الرندرة، وتنفيذ أنظمة تصميم قياسية ومستدامة.",
+        "title": "تطبيقات الويب والجوال",
+        "description": "بناء مواقع ولوحات تحكم متعددة اللغات وتطبيقات جوال تعمل دون اتصال.",
         "skills": [
           "Next.js",
           "React",
-          "TypeScript",
-          "Tailwind v4",
-          "Multi-Locale i18n",
+          "Tailwind CSS",
           "PWA",
-          "UI/UX Design"
-        ]
-      },
-      {
-        "id": "mobile-ecosystem",
-        "title": "Mobile Ecosystem",
-        "description": "تطوير تطبيقات متعددة المنصات بنمط BLoC، ودعم العمل دون اتصال (Offline-First)، ومعايير Clean Architecture.",
-        "skills": [
           "Flutter",
           "Dart",
-          "BLoC Pattern",
-          "Offline-First",
-          "SQLite",
-          "Clean Architecture"
-        ]
-      },
-      {
-        "id": "backend-architecture",
-        "title": "Backend & Architecture",
-        "description": "هندسة خدمات عالية التوافر، وقواعد بيانات علائقية معزولة، وأمان Zero-Trust، وأقفال موزعة، وخطوط نشر مؤتمتة (CI/CD).",
-        "skills": [
-          "Python",
-          "FastAPI",
-          "NestJS",
-          "Go",
-          "PostgreSQL",
-          "Redis",
-          "gRPC",
-          "Docker",
-          "Clean Architecture",
-          "Zero-Trust / RBAC",
-          "CI/CD"
+          "BLoC",
+          "SQLCipher"
         ]
       },
       {
         "id": "hardware-iot",
-        "title": "Hardware & IoT",
-        "description": "هندسة العتاد والأنظمة المدمجة، وبرمجة المتحكمات الدقيقة، والحوسبة الطرفية (Edge Computing)، وأنظمة التوجيه، وبروتوكولات القياس عن بعد.",
+        "title": "البنية التحتية والشبكات والعتاد",
+        "description": "النشر الآمن بالحاويات ومراقبة الخدمات وإدارة الشبكات وإنترنت الأشياء.",
         "skills": [
-          "C++",
-          "Arduino",
-          "ESP32",
-          "MQTT & WebSockets",
-          "Proteus VSM",
-          "Edge Computing",
-          "Network OS & Routing",
-          "Sensors & Telemetry"
+          "Docker",
+          "Nginx",
+          "Linux",
+          "GitHub Actions",
+          "k6",
+          "WireGuard",
+          "C++ / Arduino",
+          "MQTT"
         ]
       }
     ]
   },
   "projects": {
     "header": {
-      "title": "المشاريع البارزة",
-      "accentWord": "البارزة",
-      "subtitle": "معماريات مؤسسية مدققة، منصات ذكاء اصطناعي محوكمة، أبحاث IoT منشورة، وأنظمة حافة عالية الموثوقية"
+      "title": "مشاريع مختارة",
+      "accentWord": "مختارة",
+      "subtitle": "خمسة أنظمة عملية تشمل منصات الويب المؤسسية، والعمليات الميدانية، وإدارة الشبكات، وإنترنت الأشياء، وتطبيقات الجوال مفتوحة المصدر."
     },
-    "flagshipLabel": "المشروع الرائد",
-    "sourceCode": "الكود المصدري (GitHub)",
-    "showcaseBtn": "عرض المعمارية (GitHub)",
-    "liveDemo": "معاينة حية",
-    "releaseBtn": "تحميل إصدار v1.0.0",
-    "inspectGalleryBtn": "استعراض معرض الواجهات",
-    "dseaCertBtn": "معرض وشهادة DSEA 2026",
-    "walkthroughBtn": "طلب جلسة تقنية وعرض",
-    "previewUi": "استعراض معرض الواجهات",
+    "sourceCode": "المصدر في GitHub",
+    "showcaseBtn": "التفاصيل في GitHub",
+    "liveDemo": "العرض الحي للويب",
+    "releaseBtn": "تحميل التطبيق",
+    "inspectGalleryBtn": "عرض الصور",
+    "dseaCertBtn": "الصور وشهادة البحث",
+    "walkthroughBtn": "طلب تفاصيل",
+    "previewUi": "عرض صور النظام",
     "closePreview": "إغلاق المعاينة",
-    "prevSlide": "الشريحة السابقة",
-    "nextSlide": "الشريحة التالية",
-    "blueprintBadge": "مخطط المعمارية",
+    "prevSlide": "الصورة السابقة",
+    "nextSlide": "الصورة التالية",
     "items": [
       {
         "id": "meridian",
         "featured": true,
-        "title": "Meridian — نظام حجز مؤسسي متعدد المستأجرين ومساعد ذكاء اصطناعي محوكم",
+        "title": "Meridian",
         "shortTitle": "Meridian",
-        "domainLabel": "SaaS متعدد المستأجرين و AI محوكم",
-        "role": "مهندس معماري رئيسي وقائد Full-Stack",
-        "organization": "منصة SaaS مؤسسية (v4.1.0)",
+        "domainLabel": "منصة ويب مؤسسية",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
         "liveUrl": null,
         "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "gallery",
         "secondarySlideIndex": 0,
-        "statusBadge": "منصة مؤسسية رائدة · نواة تجارية خاصة",
         "statusTone": "gold",
-        "kpis": [
-          {
-            "value": "55 FORCE RLS",
-            "label": "61 جدولاً · 23 ترحيلاً"
-          },
-          {
-            "value": "384 Tests",
-            "label": "137 ملفاً · CodeQL صفر أخطاء"
-          },
-          {
-            "value": "337× Write p95",
-            "label": "k6 قراءة 6.89ms · صفر تسرب"
-          },
-          {
-            "value": "403 Checks",
-            "label": "OpenAPI 3.3 (157) · AEAD S3"
-          }
-        ],
+        "summary": "منصة ويب للعيادات وشركات الخدمات لإدارة المواعيد والشؤون المالية والتواصل مع العملاء في مكان واحد. يمكن لعدة مؤسسات العمل على النظام في الوقت نفسه مع بقاء بيانات وحسابات كل مؤسسة معزولة ومحفوظة بالكامل.",
         "gallery": [
           {
             "src": "/images/projects/meridian/01-public-booking-portal.png",
-            "alt": "بوابة الحجز White-Label لمنصة Meridian على سطح المكتب مع دعم RTL",
-            "caption": "بوابة الحجز White-Label (1440×900) — مسار حجز متعدد المراحل وحساب العربون وتقويم ثنائي هجري شمسي وميلادي.",
+            "alt": "بوابة حجز المواعيد الإلكترونية في Meridian على سطح المكتب",
+            "caption": "بوابة حجز العملاء — اختيار الخدمات خطوة بخطوة، وحساب الدفعة المقدمة، ودعم التقويم الثنائي.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -178,8 +142,8 @@
           },
           {
             "src": "/images/projects/meridian/02-operational-timeline.png",
-            "alt": "الجدول الزمني التشغيلي لعدة مختصين وتدفق الحجز الحضوري في Meridian",
-            "caption": "الجدول الزمني التشغيلي — شبكة مواعيد يومية وأسبوعية لعدة مختصين مع تدفق الحجز الحضوري ومنع التعارض.",
+            "alt": "الجدول الزمني اليومي والأسبوعي لإدارة مواعيد المختصين في Meridian",
+            "caption": "الجدول الزمني التشغيلي — إدارة مواعيد عدة مختصين وتسجيل المراجعين الحضوريين مع منع تداخل الأوقات.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -187,8 +151,8 @@
           },
           {
             "src": "/images/projects/meridian/03-governed-ai-copilot.png",
-            "alt": "لوحة مساعد الذكاء الاصطناعي المحوكم في Meridian مع تقييم مخاطر عدم الحضور وميزانية FinOps",
-            "caption": "مساعد الذكاء الاصطناعي المحوكم — RAG معزول بـ pg_trgm و RLS، تنقيح PII قبل الإرسال، تحليل مخاطر عدم الحضور وقفل ميزانية FinOps.",
+            "alt": "لوحة المساعد الذكي الداخلي لفريق الدعم مع ضبط الميزانية في Meridian",
+            "caption": "مساعد فريق الدعم — إجابات مخصصة لبيانات كل منشأة مع تقدير احتمالية عدم الحضور وسقف الإنفاق الشهري.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -196,8 +160,8 @@
           },
           {
             "src": "/images/projects/meridian/04-financial-reports.png",
-            "alt": "التقارير المالية متعددة العملات المبنية على دفتر أستاذ غير قابل للتعديل في Meridian",
-            "caption": "تقارير مالية متعددة العملات — رسوم بيانية دقيقة بـ bigint MoneyAmount دون أخطاء عشرية عبر mv_daily_tenant_metrics.",
+            "alt": "لوحة التقارير المالية وسجل المعاملات في Meridian",
+            "caption": "التقارير المالية — رسوم واضحة للإيرادات وحالة التسويات وسجل معاملات دقيق لكل مؤسسة.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -205,8 +169,8 @@
           },
           {
             "src": "/images/projects/meridian/05-enterprise-settings-vault.png",
-            "alt": "إعدادات المؤسسة وخزنة الأسرار AES-256-GCM والمصادقة الثنائية TOTP والويب هوك في Meridian",
-            "caption": "إعدادات الأمان والخزنة — خزنة أسرار Write-Only بتشفير AES-256-GCM، مصادقة TOTP MFA وويب هوك محمية ضد SSRF.",
+            "alt": "إعدادات الأمان والتحقق الثنائي وإدارة المفاتيح المشفرة في Meridian",
+            "caption": "إعدادات الأمان والتكامل — حفظ المفاتيح المشفرة والتحقق بخطوتين وإعداد روابط الإشعارات الخارجية.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -214,8 +178,8 @@
           },
           {
             "src": "/images/projects/meridian/06-super-admin-plane.png",
-            "alt": "لوحة التحكم المعزولة للمشرف العام SaaS في Meridian لمراقبة FinOps والمستأجرين",
-            "caption": "لوحة تحكم المشرف العام المعزولة — طبقة JWT وكوكيز مستقلة لمؤشرات FinOps MRR وخطط المستأجرين وسجلات التدقيق.",
+            "alt": "لوحة الإدارة المركزية لمتابعة اشتراكات المؤسسات وسجلات المراجعة في Meridian",
+            "caption": "لوحة إدارة المنصة — متابعة خطط اشتراك المؤسسات واستهلاك الموارد وسجلات التدقيق.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -223,53 +187,45 @@
           },
           {
             "src": "/images/projects/meridian/01b-public-booking-mobile-rtl.png",
-            "alt": "عرض الجوال المستجيب لبوابة حجز Meridian بدقة 360x800 و RTL",
-            "caption": "تطبيق PWA للجوال RTL (360×800) — صفر تجاوز أفقي مع Nonce CSP لكل طلب وصفر تخزين محلي في المتصفح.",
+            "alt": "واجهة الجوال العربية والفارسية لبوابة حجز المواعيد في Meridian",
+            "caption": "واجهة الحجز على الجوال — تصميم متجاوب من اليمين إلى اليسار لحجز المواعيد بسهولة من الهاتف.",
             "width": 360,
             "height": 800,
             "orientation": "mobile",
             "fit": "contain"
           }
         ],
-        "blueprint": null,
         "description": [
-          "إصدار v4.1.0 من نظام الحجز المؤسسي متعدد المستأجرين ومساعد الذكاء الاصطناعي المحوكم في مستودع TypeScript صارم باستخدام NestJS 11 و Fastify 5 و Next.js 15 / React 19 و PostgreSQL 16 و PgBouncer و Redis 7 و Nginx TLS 1.3 مع واجهة ثلاثية اللغات fa/en/ar متوافقة مع WCAG 2.2 AA.",
-          "عزل قواعد بيانات fail-closed عبر 61 جدولاً تضم 55 جدول FORCE RLS و 6 جداول لوحة تحكم، 23 ترحيل Pure-LF، و 10 مشغلات عدم قابلية للتعديل SQLSTATE 55000، وقيدي btree_gist لمنع الحجز المزدوج، وعقود OpenAPI 3.3.0 بـ 145 مساراً عاماً و 157 مساراً إجمالياً و 173 عملية.",
-          "مصادقة Enterprise OIDC SSO بإغلاق 7/7 نتائج Red-Team ومفاتيح Partner API Keys، ومساعد AI محوكم عبر pg_trgm RLS RAG وقفل ميزانية pg_advisory_xact_lock، وإثبات k6 حي بزمن قراءة p95 = 6.89ms وصفر تسرب وتسريع 337× للكتابة، وتمرين DR حي بمطابقة MD5 لـ 18/18 جدولاً، وحزمة إطلاق v4.1.0 بـ 403 فحوص بنية و Alertmanager ثنائي القناة في tmpfs ونسخ احتياطي 3-2-1-1-0 بـ AES-256-GCM على S3 مزدوج، مع 137 ملف اختبار و 384 اختباراً و CI و CodeQL SAST خضراء."
+          "جدولة دقيقة للمواعيد دون تداخل مع سجل مالي شفاف وقابل للمراجعة",
+          "مساعد ذكي داخلي لمساندة فريق الدعم مع ضبط دقيق لتكاليف الاستخدام",
+          "واجهة بثلاث لغات (الفارسية والإنجليزية والعربية) وتسجيل دخول مؤسسي ونسخ احتياطي مشفر"
         ],
         "techStack": [
-          "NestJS 11",
-          "Fastify 5",
-          "Next.js 15",
-          "React 19",
-          "PostgreSQL 16",
-          "PgBouncer",
-          "Redis 7",
-          "Nginx TLS 1.3"
+          "NestJS",
+          "Next.js",
+          "PostgreSQL",
+          "Redis"
         ]
       },
       {
         "id": "elevator-ecosystem",
         "featured": false,
-        "title": "Elevator Ecosystem Monorepo",
-        "shortTitle": "منظومة المصاعد",
-        "domainLabel": "ERP مؤسسي وتجارة إلكترونية",
-        "role": "مطور رئيسي ومهندس أنظمة",
-        "organization": "Commercial Monorepo (v1.1.0)",
+        "title": "Elevator Ecosystem",
+        "shortTitle": "Elevator Ecosystem",
+        "domainLabel": "منظومة مبيعات وصيانة وجوال",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
         "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "live",
         "secondarySlideIndex": null,
-        "statusBadge": "إنتاجي · نواة تجارية خاصة",
         "statusTone": "emerald",
-        "kpis": [],
+        "summary": "مجموعة مترابطة من تطبيقات الويب والجوال لشركات بيع قطع الغيار وصيانة المصاعد. يطلب العملاء عبر الموقع وتطبيقات المراسلة، بينما يسجّل الفنيون تقارير الفحص والصيانة عبر الهاتف حتى في الأماكن التي تنقطع فيها التغطية.",
         "gallery": [
           {
             "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
-            "alt": "واجهة بوابة الويب لمنظومة المصاعد تعرض عقود الصيانة والخدمات الهندسية",
-            "caption": "واجهة ويب Next.js 14 — عرض عقود الصيانة الدورية على مدار الساعة وكتالوج خدمات وقطع المصاعد.",
+            "alt": "الصفحة الرئيسية لموقع بيع قطع المصاعد وعقود الصيانة",
+            "caption": "واجهة المتجر والخدمات — عرض عقود الصيانة الدورية وكتالوج قطع غيار المصاعد.",
             "width": 1440,
             "height": 914,
             "orientation": "desktop",
@@ -277,8 +233,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/01-web-admin-orders.png",
-            "alt": "إدارة الطلبات في نظام ERP مع مسار من 4 مراحل وفاتورة تفصيلية",
-            "caption": "دورة حياة الطلبات في ERP — متتبع من 4 مراحل، فاتورة قطع تفصيلية وتكامل دفع ZarinPal v4.",
+            "alt": "شاشة إدارة الطلبات والفواتير التفصيلية في لوحة الويب",
+            "caption": "إدارة الطلبات — متابعة مراحل تجهيز الطلب وفاتورة القطع التفصيلية وحالة الدفع.",
             "width": 1440,
             "height": 1225,
             "orientation": "desktop",
@@ -286,8 +242,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/05-web-admin-command-center.png",
-            "alt": "مركز قيادة ERP و CRM مع مؤشرات الأداء الفورية",
-            "caption": "مركز قيادة ERP و CRM — مؤشرات الأداء التشغيلية الفورية، تتبع العقود وأدوات التوجيه السريع.",
+            "alt": "لوحة متابعة العمليات والعقود وتوجيه الفنيين",
+            "caption": "لوحة متابعة العمليات — ملخص العقود النشطة ومؤشرات الخدمة وتوجيه طواقم الصيانة.",
             "width": 1440,
             "height": 1223,
             "orientation": "desktop",
@@ -295,8 +251,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/03-mobile-admin-panel.png",
-            "alt": "لوحة إدارة تطبيق Flutter بصلاحيات RBAC للموظفين والمباني والعقود",
-            "caption": "لوحة إدارة الجوال بـ Flutter — صلاحيات ADMIN RBAC مهيأة عبر متغيرات البيئة لإدارة الطواقم والمباني والعقود.",
+            "alt": "لوحة الإدارة على الجوال لإدارة الموظفين والمباني والعقود",
+            "caption": "لوحة الإدارة عبر الجوال — تنظيم صلاحيات الموظفين وملفات المباني وعقود الصيانة.",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
@@ -304,8 +260,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/04-mobile-technician-workbench.png",
-            "alt": "منصة عمل الفني الميداني في تطبيق Flutter مع مسح QR وعداد المزامنة دون اتصال",
-            "caption": "منصة الفني الميداني Offline-First — المهام اليومية، مسح رمز QR للمصعد، البلاغات الطارئة وصف المزامنة دون اتصال.",
+            "alt": "تطبيق الفني الميداني مع مسح رمز المصعد والمزامنة دون اتصال",
+            "caption": "تطبيق الفني الميداني — جدول الزيارات اليومية ومسح رمز QR للمصعد وحفظ التقارير دون اتصال.",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
@@ -313,196 +269,45 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/06-mobile-finance-dashboard.png",
-            "alt": "لوحة المالية في تطبيق Flutter تعرض سجل المستحقات وإيرادات 30 يوماً",
-            "caption": "لوحة المالية وسجل المستحقات — مؤشرات إيرادات 30 يوماً، متابعة عقود الصيانة وتسجيل المدفوعات الفوري.",
+            "alt": "شاشة المتابعة المالية ومستحقات عقود الصيانة على الجوال",
+            "caption": "الملخص المالي والمستحقات — متابعة الإيرادات الشهرية ودفعات العقود وتسجيل التحصيل.",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
             "fit": "contain"
           }
         ],
-        "blueprint": null,
         "description": [
-          "مستودع تجاري متعدد اللغات يوحّد بوابة ويب Next.js 14 وتطبيق Flutter الميداني الداعم للعمل دون اتصال (Offline-First) ونواة FastAPI ERP وخدمة بوت Telegram/Bale.",
-          "قواعد بيانات معزولة Dual-DB على PostgreSQL 16 بقاعدتي elevator_db و shopbot_db مع 0 استعلامات عابرة و 17 ترحيل Alembic، مربوطة عبر جسر Zero-Trust S2S REST Bridge بمزامنة bcrypt ومقارنة hmac.compare_digest وتهيئة مدير من متغيرات البيئة.",
-          "مرونة عالية التزامن عبر Redis 7 Redlock بسكربت Lua ذري ونمط Transactional Outbox مع SKIP LOCKED، بإجمالي 83+ نقطة REST و 2 خدمة gRPC و 40 ملف اختبار مؤتمت يضم 146 حالة اختبار."
+          "متجر إلكتروني للقطع مع لوحة إدارة للطلبات والمخزون وعقود الصيانة",
+          "تطبيق جوال يعمل دون اتصال للفنيين الميدانيين مع مزامنة تلقائية عند عودة الشبكة",
+          "فصل واضح بين واجهة المبيعات العامة ونواة الإدارة الداخلية لمزيد من الاستقرار والأمان"
         ],
         "techStack": [
-          "Next.js 14",
           "FastAPI",
+          "Next.js",
           "Flutter",
-          "PostgreSQL 16",
-          "Redis 7",
-          "gRPC",
-          "Zero-Trust S2S"
-        ]
-      },
-      {
-        "id": "elevator-iot-telemetry",
-        "featured": false,
-        "title": "IoT Elevator Telemetry",
-        "shortTitle": "تتبع المصاعد IoT",
-        "domainLabel": "بحث DSEA 2026 و IoT",
-        "role": "مهندس برمجيات وعتاد",
-        "organization": "DSEA 2026 • Hardware-to-Cloud",
-        "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
-        "liveUrl": null,
-        "releaseUrl": null,
-        "repoCtaType": "showcase",
-        "secondaryActionType": "certificate",
-        "secondarySlideIndex": 5,
-        "statusBadge": "بحث DSEA 2026 · نواة تجارية خاصة",
-        "statusTone": "cyan",
-        "kpis": [],
-        "gallery": [
-          {
-            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
-            "alt": "مخطط محاكاة Proteus VSM مع عزل غلفاني PC817 بـ 8 قنوات ومستشعر Arduino UNO",
-            "caption": "مخطط HIL في Proteus VSM — عزل غلفاني غير متطفل بـ 8 قنوات PC817 (تحويل 24V إلى 5V)، منظم LM7805، عقدة Arduino UNO وحساس DHT11.",
-            "width": 736,
-            "height": 697,
-            "orientation": "desktop",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
-            "alt": "واجهة أسطول المصاعد في تطبيق Flutter بسمة Dark NOC وحالة MQTT",
-            "caption": "نظرة شاملة على الأسطول (Dark NOC) — مؤشرات صحة المصاعد الفورية، الفلاتر السريعة ومراقبة اتصال MQTT/TLS.",
-            "width": 645,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
-            "alt": "لوحة التشخيص في تطبيق Flutter تعرض حالة Watchdog HARDWARE TIMEOUT",
-            "caption": "مراقب العتاد Watchdog — اكتشاف فوري لحالة HARDWARE TIMEOUT وعرض شاشة الأعطال مع الإرشاد التشخيصي.",
-            "width": 618,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
-            "alt": "إعدادات العتبات الحرارية ومبدل MQTT/WebSocket وخزنة النسخ الاحتياطي المشفرة .iotbak",
-            "caption": "تبديل البروتوكول والخزنة المشفرة — ضبط عتبات الحرارة، الاختيار بين MQTT/WebSocket وخزنة .iotbak المشفرة بـ PBKDF2 و AES-256-HMAC.",
-            "width": 629,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
-            "alt": "شاشة التنبيهات مع المراقبة بالخلفية ووضع الإضاءة الخارجية وتنبيه Watchdog",
-            "caption": "العمليات الميدانية والتنبيهات — المراقبة في الخلفية، الوضع الخارجي عالي التباين (Outdoor Mode) وشريط تنبيه Watchdog المباشر.",
-            "width": 620,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
-            "alt": "شهادة عرض البحث الرسمية في مؤتمر DSEA 2026 الموثقة برقم ISC و DOR",
-            "caption": "شهادة مؤتمر DSEA 2026 الرسمية — بحث منشور ومسجل في ISC برمز 05260-86330 ومعرف DOR موثق.",
-            "width": 1800,
-            "height": 1273,
-            "orientation": "desktop",
-            "fit": "contain"
-          }
-        ],
-        "blueprint": null,
-        "description": [
-          "معمارية قياس عن بعد (Hardware-to-Cloud) منشورة في مؤتمر DSEA 2026 تدمج العزل الغلفاني PC817 بـ 8 قنوات وفك التشفير البتي بلغة C++ على Arduino بتأخير أقل من 2 ms وخطأ 0% مع قياس WebSocket محلي 15–45 ms في محاكاة HIL وبث MQTT/TLS.",
-          "حزمة حاويات طرفية تضم Mosquitto و FastAPI و Nginx غير جذري مع عميل Flutter 3 بقاموس 38 رمز عطل، ومراقب Watchdog لمدة 30 s وعمليات (Non-blocking I/O).",
-          "خزنة نسخ احتياطي Encrypt-then-MAC بصيغة .iotbak (PBKDF2-100k + AES-256-CBC + HMAC-SHA256) وتحقق كامل عبر المحاكاة في Proteus VSM."
-        ],
-        "techStack": [
-          "C++",
-          "Arduino",
-          "Flutter",
-          "MQTT / TLS",
-          "WebSockets",
-          "Proteus VSM"
-        ]
-      },
-      {
-        "id": "taskflow-app",
-        "featured": false,
-        "title": "TaskFlow Workspace",
-        "shortTitle": "TaskFlow Workspace",
-        "domainLabel": "تطبيق مفتوح المصدر Offline-First",
-        "role": "مطور تطبيقات الهواتف الذكية",
-        "organization": "Open-Source Productivity App (v1.0.0)",
-        "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
-        "liveUrl": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/tag/v1.0.0",
-        "repoCtaType": "source",
-        "secondaryActionType": "release",
-        "secondarySlideIndex": null,
-        "statusBadge": "مفتوح المصدر · Offline-First",
-        "statusTone": "gold",
-        "kpis": [],
-        "gallery": [],
-        "blueprint": {
-          "heading": "مخطط المعمارية النظيفة لتطبيق TaskFlow",
-          "tag": "CLEAN ARCH · SQLCIPHER",
-          "layers": [
-            {
-              "name": "Presentation",
-              "detail": "Flutter UI · BLoC"
-            },
-            {
-              "name": "Domain",
-              "detail": "UseCases · GetIt DI"
-            },
-            {
-              "name": "Data Layer",
-              "detail": "SQLCipher AES-256 · KeyStore"
-            }
-          ],
-          "metrics": [
-            "SQLCipher AES-256",
-            "Hardware KeyStore",
-            "119 Dart Tests"
-          ]
-        },
-        "description": [
-          "تطبيق جوال Offline-First عالي الأداء لإدارة المهام مطور بـ Flutter و Dart وفق Clean Architecture الصارمة وإدارة حالة BLoC وحقن التبعيات عبر GetIt DI.",
-          "تخزين محلي ACID مؤمّن بتشفير SQLCipher AES-256 في حالة السكون مع إدارة مفاتيح عتادية عبر Android KeyStore و iOS Keychain.",
-          "موثّق بـ 33 ملف اختبار و 119 اختبار Dart مؤتمت، دون اعتماد على زمن استجابة السحابة، مع إصدارات APK v1.0.0 وأداء ثابت 60 FPS."
-        ],
-        "techStack": [
-          "Flutter",
-          "Dart",
-          "BLoC Pattern",
-          "SQLCipher AES-256",
-          "Hardware KeyStore",
-          "GetIt DI",
-          "Clean Architecture"
+          "PostgreSQL"
         ]
       },
       {
         "id": "edgenet-platform",
         "featured": false,
-        "title": "EdgeNet — منصة متكاملة للتحكم بالوصول وإدارة شبكات Multi-WAN الطرفية",
+        "title": "EdgeNet",
         "shortTitle": "EdgeNet",
-        "domainLabel": "الشبكات الطرفية و Multi-WAN",
-        "role": "مهندس معماري رئيسي ومطور متكامل (Full-Stack)",
-        "organization": "منصة إدارة الشبكات الطرفية",
+        "domainLabel": "إدارة الشبكات وصلاحيات المستخدمين",
         "githubUrl": null,
         "liveUrl": null,
         "releaseUrl": null,
-        "repoCtaType": "none",
-        "secondaryActionType": "walkthrough",
-        "secondarySlideIndex": null,
-        "statusBadge": "تشغيلي · نواة تجارية خاصة",
+        "repoCtaType": "contact",
+        "secondaryActionType": "gallery",
+        "secondarySlideIndex": 0,
         "statusTone": "emerald",
-        "kpis": [],
+        "summary": "لوحة ويب خفيفة لإدارة الاتصال بالإنترنت وحصص المستخدمين وخطوط الشبكة المتعددة على أجهزة التوجيه. صُمّمت باستهلاك منخفض للذاكرة لتعمل باستقرار على مدار الساعة فوق العتاد الصغير.",
         "gallery": [
           {
             "src": "/images/projects/edgenet/admin-overview.png",
-            "alt": "لقطة من لوحة تحكم EdgeNet تعرض حالة روابط Multi-WAN والمنافذ والقياس عن بعد في الوقت الفعلي",
-            "caption": "نظرة شاملة للوحة الإدارة — مؤشر صحة الشبكة، حالة منافذ الإيثرنت، قياس روابط Multi-WAN الاحتياطية والتحكم بالشبكات اللاسلكية.",
+            "alt": "لوحة مدير الشبكة في EdgeNet تعرض حالة خطوط الإنترنت والمنافذ",
+            "caption": "لوحة مدير الشبكة — متابعة حية لسلامة خطوط الاتصال وحالة المنافذ وموارد الجهاز.",
             "width": 2545,
             "height": 1279,
             "orientation": "desktop",
@@ -510,8 +315,8 @@
           },
           {
             "src": "/images/projects/edgenet/portal-home.png",
-            "alt": "بوابة مستخدم EdgeNet تعرض رصيد الحصة واختيار مسار Multi-WAN وتفعيل VPN",
-            "caption": "بوابة المستخدم — عرض حصة الاستهلاك، سرعة الاتصال الفورية، اختيار مسار Multi-WAN وتبديل نفق VPN المشفر.",
+            "alt": "بوابة المستخدم في EdgeNet لعرض الحصة المتبقية واختيار خط الاتصال",
+            "caption": "بوابة المستخدم — عرض الرصيد المتبقي والسرعة الحالية واختيار خط الاتصال ومفتاح VPN.",
             "width": 2559,
             "height": 1064,
             "orientation": "desktop",
@@ -519,8 +324,8 @@
           },
           {
             "src": "/images/projects/edgenet/portal-usage.png",
-            "alt": "لوحة تحليل الاستهلاك خلال 30 يوماً لكل جهاز والجلسات النشطة في EdgeNet",
-            "caption": "تحليلات الاستهلاك والجلسات — تفصيل استهلاك 30 يوماً لكل جهاز، مخطط حركة البيانات وإنهاء الجلسات الفوري.",
+            "alt": "تقرير استهلاك البيانات خلال 30 يوماً لكل جهاز في EdgeNet",
+            "caption": "تقرير الاستهلاك والأجهزة — توزيع استهلاك 30 يوماً حسب الجهاز وإدارة الجلسات المتصلة.",
             "width": 2551,
             "height": 1271,
             "orientation": "desktop",
@@ -528,27 +333,179 @@
           },
           {
             "src": "/images/projects/edgenet/portal-support.png",
-            "alt": "لوحة الدعم الفني ودليل تثبيت تطبيق PWA السريع في EdgeNet",
-            "caption": "الدعم وتثبيت PWA دون اتصال — مراسلة مدير الشبكة مباشرة ودليل التثبيت السريع على Android و iOS وسطح المكتب.",
+            "alt": "صفحة مراسلة الدعم ودليل تثبيت التطبيق السريع في EdgeNet",
+            "caption": "الدعم والتثبيت السريع — مراسلة مدير الشبكة مباشرة ودليل إضافة التطبيق إلى شاشة الهاتف أو الحاسوب.",
             "width": 2481,
             "height": 1244,
             "orientation": "desktop",
             "fit": "cover"
           }
         ],
-        "blueprint": null,
         "description": [
-          "منصة مستقلة لإدارة الشبكات والتحكم بالوصول مطورة بلغة Go و React/TypeScript لموجهات الحافة محدودة الموارد؛ توفر بوابة مصادقة وإدارة حصص، وتنسيق Multi-WAN و VPN، ولوحات مراقبة فورية، والتحكم بالصلاحيات (RBAC) مع 2FA، وواجهة مستخدم تدعم العمل دون اتصال و (RTL/LTR)."
+          "بوابة دخول للمستخدمين مع تحكم دقيق بحصة البيانات ومدة الجلسة ومستوى الوصول",
+          "انتقال ذكي بين عدة خطوط إنترنت مع إدارة اتصالات VPN الآمنة",
+          "لوحة حية لحالة الشبكة مع تحقق بخطوتين وإمكانية التثبيت على الهاتف وسطح المكتب"
         ],
         "techStack": [
           "Go",
           "React",
-          "TypeScript",
-          "Tailwind CSS",
           "SQLite",
-          "REST & SSE",
-          "WireGuard",
-          "PWA (RTL/LTR)"
+          "WireGuard"
+        ]
+      },
+      {
+        "id": "iot-telemetry",
+        "featured": false,
+        "title": "IoT Elevator Telemetry",
+        "shortTitle": "IoT Elevator Telemetry",
+        "domainLabel": "عتاد وإنترنت أشياء وبحث علمي",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
+        "liveUrl": null,
+        "releaseUrl": null,
+        "repoCtaType": "showcase",
+        "secondaryActionType": "certificate",
+        "secondarySlideIndex": 0,
+        "statusTone": "cyan",
+        "summary": "نظام لمراقبة حالة المصعد لحظياً وتشخيص الأعطال عن بُعد دون إجراء أي تعديل على لوحة التحكم الأصلية. قُبل هذا العمل ونُشر كبحث علمي محكّم في مؤتمر DSEA 2026.",
+        "gallery": [
+          {
+            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
+            "alt": "مخطط دائرة العزل الضوئي بـ 8 قنوات ومحاكاة العتاد للمصعد",
+            "caption": "دائرة الالتقاط المعزولة — عزل ضوئي بـ 8 قنوات لإشارات 24 فولت ومعالجتها اللحظية بالمتحكم الدقيق.",
+            "width": 736,
+            "height": 697,
+            "orientation": "desktop",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
+            "alt": "قائمة المصاعد المتصلة وحالة الشبكة في تطبيق الجوال",
+            "caption": "قائمة المصاعد المتصلة — متابعة حالة الاتصال وسلامة الوحدات المراقبة في شاشة واحدة.",
+            "width": 645,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
+            "alt": "شاشة تشخيص الأعطال الفورية وتنبيه انقطاع استجابة العتاد",
+            "caption": "التشخيص الفوري للأعطال — عرض رمز العطل وإرشادات الإصلاح مع رصد انقطاع الإشارة تلقائياً.",
+            "width": 618,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
+            "alt": "إعدادات تنبيه الحرارة وبروتوكول الاتصال والنسخ الاحتياطي المشفر",
+            "caption": "الإعدادات والنسخ المشفر — ضبط حدود حرارة غرفة المحرك واختيار بروتوكول الاتصال وتصدير نسخة مشفرة.",
+            "width": 629,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
+            "alt": "شاشة التنبيهات الفورية ووضع التباين العالي للإضاءة القوية",
+            "caption": "التنبيهات والعمل الميداني — مراقبة في الخلفية مع وضع عرض عالي التباين لبيئات العمل الساطعة.",
+            "width": 620,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
+            "alt": "شهادة قبول وتقديم البحث العلمي في مؤتمر DSEA 2026",
+            "caption": "الشهادة الرسمية لمؤتمر DSEA 2026 — بحث مسجل ومفهرس برمز (ISC: 05260-86330) ومعرف DOR رسمي.",
+            "width": 1800,
+            "height": 1273,
+            "orientation": "desktop",
+            "fit": "contain"
+          }
+        ],
+        "description": [
+          "التقاط معزول وآمن لحالة الطوابق وإشارات الأعطال من لوحة التحكم خلال أجزاء من الألف من الثانية",
+          "بث فوري للبيانات إلى الخادم وعرض الحالة المباشرة على تطبيق الجوال وسطح المكتب",
+          "تشخيص تلقائي لـ 38 نوعاً من الأعطال مع إمكانية حفظ نسخ احتياطية مشفرة"
+        ],
+        "techStack": [
+          "C++ / Arduino",
+          "MQTT",
+          "FastAPI",
+          "Flutter"
+        ]
+      },
+      {
+        "id": "taskflow",
+        "featured": false,
+        "title": "TaskFlow",
+        "shortTitle": "TaskFlow",
+        "domainLabel": "تطبيق جوال مفتوح المصدر",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
+        "liveUrl": null,
+        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/latest",
+        "repoCtaType": "source",
+        "secondaryActionType": "release",
+        "secondarySlideIndex": null,
+        "statusTone": "gold",
+        "summary": "تطبيق جوال يعمل بالكامل دون إنترنت للتخطيط اليومي وإدارة جلسات التركيز وتسجيل المصروفات الشخصية. تُحفظ جميع بيانات المستخدم مشفّرة داخل الهاتف نفسه دون الحاجة إلى اتصال بالشبكة أو إنشاء حساب.",
+        "gallery": [
+          {
+            "src": "/images/projects/taskflow/01-dashboard-timeline.png",
+            "alt": "لوحة التخطيط اليومي في تطبيق TaskFlow مع زر بدء جلسة التركيز",
+            "caption": "لوحة التخطيط اليومي — استعراض مهام اليوم حسب الوقت وسلسلة الالتزام وبدء جلسة تركيز بضغطة واحدة.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/02-task-board.png",
+            "alt": "لوحة إدارة المهام في TaskFlow مع فلاتر الحالة والأولوية والمهام الفرعية",
+            "caption": "إدارة المهام وقوائم التحقق — تصفية المهام حسب الحالة والأولوية ونسبة إنجاز الخطوات الفرعية.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/03-pomodoro-focus.png",
+            "alt": "مؤقت التركيز العميق بومودورو في تطبيق TaskFlow",
+            "caption": "مؤقت التركيز (بومودورو) — جلسة عمل عميق مرتبطة بالمهمة الحالية مع مؤشر الإنجاز اليومي.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/04-financial-analytics.png",
+            "alt": "شاشة متابعة المصروفات الشخصية والميزانية الشهرية في TaskFlow",
+            "caption": "الميزانية والمصروفات الشخصية — متابعة الرصيد المتبقي للشهر ومخطط الإنفاق الأسبوعي والعمليات اليومية.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/05-settings-vault.png",
+            "alt": "إعدادات التطبيق والنسخ الاحتياطي وحالة قاعدة البيانات المحلية في TaskFlow",
+            "caption": "الإعدادات والنسخ الاحتياطي — وضع الإجازة وتصدير واستعادة البيانات وحالة التخزين المحلي بدون إنترنت.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
+        ],
+        "description": [
+          "جدول يومي وإدارة مهام ومؤقت تركيز (بومودورو) مع دعم التقويم الشمسي",
+          "تسجيل المصروفات الشخصية وتقارير مبسطة لمتابعة العادات والتقدم اليومي",
+          "حفظ آمن للبيانات بتشفير محلي على الهاتف مع نشر الكود المصدري مجاناً برخصة MIT"
+        ],
+        "techStack": [
+          "Flutter",
+          "Dart",
+          "BLoC",
+          "SQLCipher"
         ]
       }
     ]
@@ -557,40 +514,40 @@
     "header": {
       "title": "التواصل والتعاون",
       "accentWord": "والتعاون",
-      "subtitle": "تواصل معي للاستشارات التقنية أو مراجعات البنية التحتية أو بدء الشراكات المؤسسية."
+      "subtitle": "للتعاون عن بُعد أو الاستشارات المعمارية أو مناقشة مشروع جديد، يمكنك إرسال رسالة مباشرة عبر هذا النموذج. أرد عادةً خلال 24 ساعة."
     },
     "form": {
-      "nameLabel": "الاسم الكامل",
-      "namePlaceholder": "مثال: مهدي محبي نيا",
+      "nameLabel": "الاسم",
+      "namePlaceholder": "اسمك الكريم",
       "emailLabel": "البريد الإلكتروني",
-      "emailPlaceholder": "name@company.com",
-      "messageLabel": "الرسالة",
-      "messagePlaceholder": "تفاصيل حول نطاق المشروع أو المتطلبات الفنية أو جدول الاجتماع...",
+      "emailPlaceholder": "name@example.com",
+      "messageLabel": "رسالتك",
+      "messagePlaceholder": "اكتب نبذة مختصرة عن المشروع أو موضوع التواصل...",
       "submitBtn": "إرسال الرسالة",
       "submittingBtn": "جاري الإرسال..."
     },
     "validation": {
-      "nameMin": "يجب أن يتكون الاسم من حرفين على الأقل.",
+      "nameMin": "يرجى إدخال الاسم (حرفان على الأقل).",
       "nameMax": "لا يمكن أن يتجاوز الاسم 100 حرف.",
-      "emailValid": "يرجى إدخال عنوان بريد إلكتروني صحيح.",
-      "messageMin": "يجب أن تتكون الرسالة من 10 أحرف على الأقل.",
+      "emailValid": "يرجى إدخال بريد إلكتروني صحيح.",
+      "messageMin": "يرجى كتابة الرسالة (10 أحرف على الأقل).",
       "messageMax": "لا يمكن أن تتجاوز الرسالة 500 حرف."
     },
     "messages": {
-      "success": "تم إرسال رسالتك بنجاح، وسيتم الرد عليك في أقرب وقت ممكن.",
-      "error": "حدث خطأ أثناء معالجة الطلب. يرجى المحاولة مرة أخرى لاحقاً.",
-      "rateLimited": "تم إرسال عدد كبير من الرسائل مؤخراً. يرجى الانتظار بضع دقائق ثم المحاولة مجدداً.",
-      "serviceUnavailable": "خدمة إرسال البريد غير متوفرة مؤقتاً. يرجى المحاولة مرة أخرى لاحقاً.",
+      "success": "تم استلام رسالتك. سأرد عليك في أقرب فرصة.",
+      "error": "تعذر إرسال الرسالة حالياً. يرجى المحاولة بعد قليل.",
+      "rateLimited": "تم إرسال عدة رسائل مؤخراً. يرجى الانتظار بضع دقائق ثم المحاولة مجدداً.",
+      "serviceUnavailable": "خدمة المراسلة غير متاحة مؤقتاً. يرجى المحاولة لاحقاً.",
       "validationFailed": "يرجى مراجعة الحقول المحددة والمحاولة مرة أخرى."
     }
   },
   "footer": {
-    "kicker": "LET'S BUILD TOGETHER",
-    "title": "تطوير حلول برمجية بمستوى عالمي",
-    "accentWord": "عالمي",
-    "description": "تحويل تحديات الأعمال المعقدة إلى بنى تحتية آمنة وقابلة للتوسع وبلا أخطاء. نحن لا نكتفي بكتابة الكود؛ بل نبني معماريات برمجية مستدامة تضمن مستقبل منتجك.",
-    "ctaBtn": "بدء النقاش التقني",
-    "copyright": "© 2026 Mahdi Mohebi Nia",
-    "tagline": "Engineered with Next.js & Clean Architecture"
+    "kicker": "التعاون والاستشارات",
+    "title": "لنتحدث عن مشروعك القادم",
+    "accentWord": "مشروعك القادم",
+    "description": "إذا كنت تبحث عن تعاون عن بُعد أو استشارة معمارية أو تطوير نظام جديد يعتمد عليه، يسعدني قراءة رسالتك.",
+    "ctaBtn": "إرسال رسالة",
+    "copyright": "© 2026 مهدي محبي نيا",
+    "tagline": "Next.js · TypeScript · Tailwind CSS"
   }
 }

@@ -20,7 +20,7 @@ export interface ProjectGalleryLightboxProps {
   closeLabel: string;
   prevLabel: string;
   nextLabel: string;
-  isFlagship?: boolean;
+  isFeatured?: boolean;
 }
 
 export default function ProjectGalleryLightbox({
@@ -31,7 +31,7 @@ export default function ProjectGalleryLightbox({
   closeLabel,
   prevLabel,
   nextLabel,
-  isFlagship = false,
+  isFeatured = false,
 }: ProjectGalleryLightboxProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const titleId = useId();
@@ -168,6 +168,9 @@ export default function ProjectGalleryLightbox({
     return null;
   }
 
+  const isCoverMobile =
+    coverSlide.orientation === "mobile" ||
+    coverSlide.height > coverSlide.width;
   const isCoverContain = coverSlide.fit === "contain";
   const isActiveMobile =
     activeSlide.orientation === "mobile" ||
@@ -181,14 +184,18 @@ export default function ProjectGalleryLightbox({
         onClick={() => openDialog(0)}
         aria-label={`${previewLabel}: ${title}`}
         className={`group/preview relative block w-full min-w-0 overflow-hidden rounded-xl border bg-navy-dark/90 shadow-md shadow-navy-dark/60 transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold cursor-zoom-in text-start ${
-          isFlagship
+          isFeatured
             ? "border-gold/35 hover:border-gold/70 shadow-xl shadow-black/50"
             : "border-gold/20 hover:border-gold/50"
         }`}
       >
         <div
           className={`relative aspect-[16/10] w-full overflow-hidden ${
-            isCoverContain ? "bg-[#0d152a]" : "bg-navy-dark"
+            isCoverMobile
+              ? "bg-navy-dark"
+              : isCoverContain
+              ? "bg-[#0d152a]"
+              : "bg-navy-dark"
           }`}
         >
           <Image
@@ -197,13 +204,15 @@ export default function ProjectGalleryLightbox({
             width={coverSlide.width}
             height={coverSlide.height}
             sizes={
-              isFlagship
+              isFeatured
                 ? "(max-width: 1024px) 100vw, 680px"
                 : "(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 560px"
             }
-            priority={isFlagship}
+            priority={isFeatured}
             className={`block h-full w-full transition-transform duration-500 group-hover/preview:scale-[1.03] ${
-              isCoverContain
+              isCoverMobile
+                ? "object-contain p-2 bg-navy-dark"
+                : isCoverContain
                 ? "object-contain p-2 bg-[#e8e8df]/95"
                 : "object-cover object-top"
             }`}

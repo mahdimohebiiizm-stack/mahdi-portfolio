@@ -1,176 +1,140 @@
 {
   "seo": {
-    "title": "Mahdi Mohebi Nia | Principal Software Architect"
+    "title": "Mahdi Mohebi Nia | Software Engineer & Systems Architect"
   },
   "navbar": {
     "brand": "M.M.NIA",
     "skills": "Skills",
     "projects": "Projects",
-    "contact": "Contact Me",
+    "contact": "Contact",
     "allProjects": "All Projects",
-    "liveDemo": "Live Demo",
-    "sourceCode": "Source Code",
-    "architectureBtn": "Architecture Showcase",
+    "liveDemo": "Live Web Demo",
+    "sourceCode": "Source on GitHub",
+    "architectureBtn": "Details on GitHub",
     "viewDetails": "Details"
   },
   "hero": {
-    "statusBadge": "Available for Enterprise Projects",
-    "titlePrefix": "Software Architect & ",
-    "titleHighlight": "Full-Stack Developer",
-    "description": "Designing and implementing scalable, secure, and performance-driven systems based on Clean Architecture, specializing in enterprise Next.js, NestJS, Go, FastAPI, and Flutter ecosystems.",
+    "statusBadge": "Software Engineer & Systems Architect",
+    "titlePrefix": "Mahdi ",
+    "titleHighlight": "Mohebi Nia",
+    "description": "I design and build multi-tenant web platforms, offline-first mobile apps, and real-time industrial monitoring systems. My focus is software that stays reliable under real load, feels simple to use, and remains easy to maintain over time.",
     "projectsBtn": "View Projects",
     "resumeBtn": "Download Resume",
     "terminal": {
       "fileName": "architect-profile.ts",
-      "comment": "// Enterprise Software Architect Profile",
+      "comment": "// Software Engineer & Systems Architect",
       "name": "Mahdi Mohebi Nia",
-      "role": "Principal Architect",
-      "mindset": "Clean Architecture & Zero Tech Debt",
-      "statusText": "system initialized"
+      "role": "Systems Architect",
+      "mindset": "Reliable, Simple & Maintainable",
+      "statusText": "ready"
     }
   },
   "mindset": {
-    "sectionTitle": "Engineering Philosophy",
-    "subtitle": "Foundational architectural principles for designing resilient, scalable, and mission-critical systems",
-    "pillarLabel": "PILLAR",
-    "zeroDebtBadge": "Quality & Security",
-    "zeroDebtTitle": "Zero Technical Debt",
-    "zeroDebtDesc": "Commitment to Clean Architecture, strict type-safety, automated test verification, and defense-in-depth security for maintainable, zero-debt systems.",
-    "offlineFirstBadge": "Edge Reliability",
-    "offlineFirstTitle": "Offline-First Architecture",
-    "offlineFirstDesc": "Designing resilient mobile and edge systems that function seamlessly without connectivity and synchronize deterministically upon recovery.",
-    "hardwareCloudBadge": "End-to-End Synergy",
-    "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "End-to-end expertise from C++/Arduino low-level hardware telemetry to containerized Go, NestJS, FastAPI, and Next.js production deployments."
+    "sectionTitle": "How I Work",
+    "subtitle": "Three principles I apply when designing and building every project:",
+    "pillarLabel": "PRINCIPLE",
+    "zeroDebtBadge": "Architecture & Data",
+    "zeroDebtTitle": "Safety & Integrity at the Foundation",
+    "zeroDebtDesc": "Critical rules—such as tenant data isolation, duplicate prevention, and financial accuracy—are enforced directly in the database schema and system boundaries, not left to fragile UI checks.",
+    "offlineFirstBadge": "Real-World Quality",
+    "offlineFirstTitle": "Tested Under Real Conditions",
+    "offlineFirstDesc": "Before shipping, I test systems against concurrent load, dropped connections, and failure scenarios. Every change entering production passes through automated verification.",
+    "hardwareCloudBadge": "Clarity & Longevity",
+    "hardwareCloudTitle": "Simple on the Surface, Disciplined in Code",
+    "hardwareCloudDesc": "Technical complexity belongs behind the scenes. The final product stays straightforward for everyday users, while the codebase remains clean and predictable to extend."
   },
   "skills": {
     "header": {
-      "title": "Expertise & Skills",
-      "accentWord": "Skills",
-      "subtitle": "Mastery of modern software development toolchains with a Clean Architecture paradigm"
+      "title": "Domains & Tooling",
+      "accentWord": "Tooling",
+      "subtitle": "Core technologies and tools I use across web backends, mobile apps, networking, and hardware systems."
     },
     "domains": [
       {
+        "id": "backend-architecture",
+        "title": "Backend & Databases",
+        "description": "Designing web services, multi-tenant platforms, and reliable relational data models.",
+        "skills": [
+          "TypeScript",
+          "NestJS",
+          "Fastify",
+          "Go",
+          "FastAPI",
+          "PostgreSQL",
+          "Redis",
+          "SQLite",
+          "gRPC"
+        ]
+      },
+      {
         "id": "frontend-uiux",
-        "title": "Frontend & UI/UX",
-        "description": "Engineering modern user interfaces, optimizing rendering performance, and implementing scalable design systems aligned with contemporary standards.",
+        "title": "Web & Mobile Applications",
+        "description": "Building multilingual web interfaces, dashboards, and offline-first mobile apps.",
         "skills": [
           "Next.js",
           "React",
-          "TypeScript",
-          "Tailwind v4",
-          "Multi-Locale i18n",
+          "Tailwind CSS",
           "PWA",
-          "UI/UX Design"
-        ]
-      },
-      {
-        "id": "mobile-ecosystem",
-        "title": "Mobile Ecosystem",
-        "description": "Cross-platform application engineering with BLoC architecture, offline-first persistence, and Clean Architecture standards.",
-        "skills": [
           "Flutter",
           "Dart",
-          "BLoC Pattern",
-          "Offline-First",
-          "SQLite",
-          "Clean Architecture"
-        ]
-      },
-      {
-        "id": "backend-architecture",
-        "title": "Backend & Architecture",
-        "description": "High-availability service architecture, isolated relational databases, zero-trust security, distributed locking, and automated CI/CD pipelines.",
-        "skills": [
-          "Python",
-          "FastAPI",
-          "NestJS",
-          "Go",
-          "PostgreSQL",
-          "Redis",
-          "gRPC",
-          "Docker",
-          "Clean Architecture",
-          "Zero-Trust / RBAC",
-          "CI/CD"
+          "BLoC",
+          "SQLCipher"
         ]
       },
       {
         "id": "hardware-iot",
-        "title": "Hardware & IoT",
-        "description": "Embedded hardware engineering, microcontroller firmware, edge computing architectures, routing systems, and real-time telemetry protocols.",
+        "title": "Infrastructure, Networking & IoT",
+        "description": "Containerized deployments, service monitoring, network appliances, and hardware telemetry.",
         "skills": [
-          "C++",
-          "Arduino",
-          "ESP32",
-          "MQTT & WebSockets",
-          "Proteus VSM",
-          "Edge Computing",
-          "Network OS & Routing",
-          "Sensors & Telemetry"
+          "Docker",
+          "Nginx",
+          "Linux",
+          "GitHub Actions",
+          "k6",
+          "WireGuard",
+          "C++ / Arduino",
+          "MQTT"
         ]
       }
     ]
   },
   "projects": {
     "header": {
-      "title": "Featured Projects",
+      "title": "Selected Projects",
       "accentWord": "Projects",
-      "subtitle": "Audited enterprise architectures, governed AI platforms, published IoT research, and resilient edge systems"
+      "subtitle": "Five production and research systems spanning multi-tenant web software, field operations, network appliances, IoT, and open-source mobile."
     },
-    "flagshipLabel": "FEATURED FLAGSHIP",
-    "sourceCode": "Source Code",
-    "showcaseBtn": "Architecture Showcase",
-    "liveDemo": "Live Demo",
-    "releaseBtn": "Download v1.0.0 APK",
-    "inspectGalleryBtn": "Inspect UI Gallery",
-    "dseaCertBtn": "DSEA 2026 Gallery & Certificate",
-    "walkthroughBtn": "Request Technical Walkthrough",
-    "previewUi": "Inspect UI Gallery",
+    "sourceCode": "Source on GitHub",
+    "showcaseBtn": "Details on GitHub",
+    "liveDemo": "Live Web Demo",
+    "releaseBtn": "Download App",
+    "inspectGalleryBtn": "View Screenshots",
+    "dseaCertBtn": "Photos & Certificate",
+    "walkthroughBtn": "Request Details",
+    "previewUi": "View product screenshots",
     "closePreview": "Close preview",
-    "prevSlide": "Previous slide",
-    "nextSlide": "Next slide",
-    "blueprintBadge": "Architecture Blueprint",
+    "prevSlide": "Previous image",
+    "nextSlide": "Next image",
     "items": [
       {
         "id": "meridian",
         "featured": true,
-        "title": "Meridian — Multi-Tenant Enterprise Booking OS & Governed AI Copilot",
+        "title": "Meridian",
         "shortTitle": "Meridian",
-        "domainLabel": "Multi-Tenant SaaS & Governed AI",
-        "role": "Principal Systems Architect & Full-Stack Lead",
-        "organization": "Enterprise SaaS Platform (v4.1.0)",
+        "domainLabel": "Multi-Tenant Web Platform",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
         "liveUrl": null,
         "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "gallery",
         "secondarySlideIndex": 0,
-        "statusBadge": "Flagship Enterprise · Proprietary Core",
         "statusTone": "gold",
-        "kpis": [
-          {
-            "value": "55 FORCE RLS",
-            "label": "61 Tables · 23 Migrations"
-          },
-          {
-            "value": "384 Tests",
-            "label": "137 Files · CodeQL 0 Errors"
-          },
-          {
-            "value": "337× Write p95",
-            "label": "k6 6.89ms Read · 0 Leaks"
-          },
-          {
-            "value": "403 Checks",
-            "label": "OpenAPI 3.3 (157) · AEAD S3"
-          }
-        ],
+        "summary": "A web platform for clinics and service businesses to manage appointments, finances, and client communication in one place. Multiple organizations run on the same system simultaneously while keeping each organization's data and accounts strictly isolated.",
         "gallery": [
           {
             "src": "/images/projects/meridian/01-public-booking-portal.png",
-            "alt": "Meridian white-label booking portal desktop view with multi-step booking flow and bilingual RTL layout",
-            "caption": "White-Label Booking Portal (1440×900) — Multi-step service booking, deposit calculation, and bilingual Jalali/Gregorian scheduling.",
+            "alt": "Meridian customer booking portal desktop view with multi-step scheduling",
+            "caption": "Customer Booking Portal — Step-by-step service selection, deposit calculation, and bilingual calendar support.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -178,8 +142,8 @@
           },
           {
             "src": "/images/projects/meridian/02-operational-timeline.png",
-            "alt": "Meridian operational multi-provider booking timeline and walk-in scheduling board",
-            "caption": "Operational Timeline — Multi-provider daily/weekly schedule grid, Walk-in creation flow, and real-time slot conflict protection.",
+            "alt": "Meridian daily and weekly multi-specialist appointment timeline",
+            "caption": "Operational Schedule — Daily and weekly multi-specialist calendar, walk-in booking flow, and automatic conflict prevention.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -187,8 +151,8 @@
           },
           {
             "src": "/images/projects/meridian/03-governed-ai-copilot.png",
-            "alt": "Meridian Governed AI Copilot dashboard showing explainable No-Show risk scoring and FinOps budget governance",
-            "caption": "Governed AI Copilot — RLS-isolated pg_trgm RAG, pre-egress PII redactor, explainable No-Show risk (84/100), and FinOps budget lock.",
+            "alt": "Meridian internal support AI assistant with budget controls",
+            "caption": "Support Assistant — Organization-scoped answers, no-show risk indicators, and clear monthly cost limits.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -196,8 +160,8 @@
           },
           {
             "src": "/images/projects/meridian/04-financial-reports.png",
-            "alt": "Meridian multi-currency financial analytics dashboard backed by materialized tenant metrics",
-            "caption": "Immutable Multi-Currency Reports — Zero-float bigint MoneyAmount ledger charts powered by mv_daily_tenant_metrics.",
+            "alt": "Meridian financial reports and transaction ledger overview",
+            "caption": "Financial Reporting — Clear revenue charts, settlement summaries, and an immutable transaction history per organization.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -205,8 +169,8 @@
           },
           {
             "src": "/images/projects/meridian/05-enterprise-settings-vault.png",
-            "alt": "Meridian enterprise settings with write-only AES-256-GCM secret vault, TOTP MFA, and outbound webhooks",
-            "caption": "Enterprise Security & Vault — Write-only AES-256-GCM secret vault, RFC 6238 TOTP MFA, and dual-stage SSRF-guarded webhooks.",
+            "alt": "Meridian security settings, two-factor authentication, and integration vault",
+            "caption": "Security & Integrations — Encrypted credential storage, two-factor authentication, and outbound webhook settings.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -214,8 +178,8 @@
           },
           {
             "src": "/images/projects/meridian/06-super-admin-plane.png",
-            "alt": "Meridian isolated SaaS super-admin control plane showing FinOps MRR and tenant governance",
-            "caption": "Isolated SaaS Control Plane — Separate JWT audience & cookie plane for platform FinOps MRR, tenant plans, and immutable audit logs.",
+            "alt": "Meridian central administration console for tenant subscriptions and audit logs",
+            "caption": "Platform Administration — Dedicated console for managing organization plans, usage metrics, and system audit logs.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -223,53 +187,45 @@
           },
           {
             "src": "/images/projects/meridian/01b-public-booking-mobile-rtl.png",
-            "alt": "Meridian mobile RTL responsive booking portal view at 360x800",
-            "caption": "Mobile RTL Customer PWA (360×800) — Zero horizontal overflow, per-request Nonce CSP, and zero browser storage footprint.",
+            "alt": "Meridian responsive mobile booking view",
+            "caption": "Mobile Booking Experience — Clean responsive layout designed for quick appointment booking on phones.",
             "width": 360,
             "height": 800,
             "orientation": "mobile",
             "fit": "contain"
           }
         ],
-        "blueprint": null,
         "description": [
-          "v4.1.0 Multi-Tenant Enterprise Booking OS & Governed AI Copilot engineered as a strict TypeScript monorepo (NestJS 11, Fastify 5, Next.js 15 / React 19, PostgreSQL 16, PgBouncer, Redis 7, Nginx TLS 1.3) with trilingual fa/en/ar WCAG 2.2 AA UX.",
-          "Fail-closed DB isolation across 61 tables (55 FORCE RLS + 6 control-plane), 23 Pure-LF migrations, 10 immutability triggers (SQLSTATE 55000), 2 btree_gist zero double-booking constraints, and OpenAPI 3.3.0 (145 public / 157 total paths, 173 operations).",
-          "Enterprise OIDC SSO (7/7 Red-Team closed) + Partner API Keys, Governed AI Copilot (pg_trgm RLS RAG + pg_advisory_xact_lock FinOps), live k6 proof (6.89ms read p95, 0 leaks, 337× write p95 speedup), live DR drill (18/18 MD5 parity), v4.1.0 Turnkey Launch Kit (403 infra checks, dual-channel tmpfs Alertmanager, 3-2-1-1-0 AES-256-GCM dual-S3 backup), and 137 test files / 384 tests with green CI & CodeQL SAST."
+          "Conflict-free appointment scheduling paired with a transparent, auditable financial ledger",
+          "Built-in AI assistant to help support teams while keeping usage costs strictly controlled",
+          "Trilingual interface (Persian, English, Arabic), enterprise sign-in, and encrypted backups"
         ],
         "techStack": [
-          "NestJS 11",
-          "Fastify 5",
-          "Next.js 15",
-          "React 19",
-          "PostgreSQL 16",
-          "PgBouncer",
-          "Redis 7",
-          "Nginx TLS 1.3"
+          "NestJS",
+          "Next.js",
+          "PostgreSQL",
+          "Redis"
         ]
       },
       {
         "id": "elevator-ecosystem",
         "featured": false,
-        "title": "Elevator Ecosystem Monorepo",
+        "title": "Elevator Ecosystem",
         "shortTitle": "Elevator Ecosystem",
-        "domainLabel": "Enterprise ERP & Commerce",
-        "role": "Lead Full-Stack Developer & System Architect",
-        "organization": "Commercial Monorepo (v1.1.0)",
+        "domainLabel": "Commerce, Field Service & Mobile",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
         "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "live",
         "secondarySlideIndex": null,
-        "statusBadge": "Production · Proprietary Core",
         "statusTone": "emerald",
-        "kpis": [],
+        "summary": "A connected suite of web and mobile applications for elevator parts suppliers and maintenance teams. Customers place orders via the website or messaging bots, while field technicians log inspections on mobile even in basements without signal.",
         "gallery": [
           {
             "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
-            "alt": "Elevator Ecosystem desktop storefront showing maintenance contract positioning and engineering services",
-            "caption": "Next.js 14 Web Storefront — Commercial hero positioning, 24/7 maintenance contracts, and elevator engineering catalog.",
+            "alt": "Elevator Ecosystem web storefront for parts and maintenance contracts",
+            "caption": "Web Storefront — Public catalog for elevator parts alongside recurring maintenance service plans.",
             "width": 1440,
             "height": 914,
             "orientation": "desktop",
@@ -277,8 +233,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/01-web-admin-orders.png",
-            "alt": "Web ERP order management showing 4-stage lifecycle stepper and itemized parts invoice",
-            "caption": "ERP Order Lifecycle — 4-stage workflow stepper, itemized parts invoice, and ZarinPal v4 checkout integration.",
+            "alt": "Order management panel with status tracking and itemized invoices",
+            "caption": "Order Management — Clear fulfillment stages, itemized parts invoicing, and online payment status.",
             "width": 1440,
             "height": 1225,
             "orientation": "desktop",
@@ -286,8 +242,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/05-web-admin-command-center.png",
-            "alt": "Central ERP and CRM command center KPI dashboard",
-            "caption": "Central ERP & CRM Command Center — Real-time operational KPIs, contract tracking, and rapid dispatch controls.",
+            "alt": "Operations dashboard showing active contracts and dispatch overview",
+            "caption": "Operations Overview — Active maintenance contracts, service health metrics, and technician dispatch.",
             "width": 1440,
             "height": 1223,
             "orientation": "desktop",
@@ -295,8 +251,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/03-mobile-admin-panel.png",
-            "alt": "Flutter mobile admin panel with RBAC controls for staff, buildings, and contracts",
-            "caption": "Flutter Mobile Admin Hub — Env-bootstrapped ADMIN RBAC workspace for managing staff, buildings, and service contracts.",
+            "alt": "Flutter mobile management view for staff, buildings, and contracts",
+            "caption": "Mobile Admin View — Role-based access for managing staff members, building records, and contracts.",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
@@ -304,8 +260,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/04-mobile-technician-workbench.png",
-            "alt": "Flutter mobile field technician workbench with cabin QR scan and offline pending sync counter",
-            "caption": "Offline-First Technician Workbench — Daily field assignments, cabin QR scan launch, emergency dispatch, and offline sync queue.",
+            "alt": "Mobile technician app with cabin QR scan and offline sync queue",
+            "caption": "Field Technician App — Daily inspection queue, cabin QR scanning, and automatic offline report syncing.",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
@@ -313,196 +269,45 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/06-mobile-finance-dashboard.png",
-            "alt": "Flutter mobile finance dashboard displaying receivables ledger and 30-day revenue metrics",
-            "caption": "Mobile Finance & Receivables Ledger — 30-day revenue metrics, contract receivables tracking, and instant payment registration.",
+            "alt": "Mobile receivables ledger and monthly revenue summary",
+            "caption": "Receivables & Billing — Monthly revenue summary, contract payment tracking, and quick receipt logging.",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
             "fit": "contain"
           }
         ],
-        "blueprint": null,
         "description": [
-          "Polyglot commercial monorepo unifying Next.js 14 Web Portal, Flutter Offline-First Field App, FastAPI Core ERP, and Telegram/Bale Bot Service.",
-          "Isolated Dual-DB PostgreSQL 16 (elevator_db & shopbot_db — 0 cross-DB SQL queries, 17 Alembic migrations) bridged via Zero-Trust S2S REST Bridge (bcrypt-only Staff Sync, hmac.compare_digest & Env-Driven Admin Bootstrap).",
-          "High-concurrency resilience powered by Redis 7 Redlock (atomic Lua), Transactional Outbox (SKIP LOCKED), 83+ REST endpoints + 2 gRPC RPCs, and 40 automated test files (146 test cases)."
+          "Online parts storefront paired with an admin panel for orders, inventory, and service contracts",
+          "Offline-capable mobile app for field technicians with automatic sync once back online",
+          "Strict separation between public commerce and core operations for reliability and safety"
         ],
         "techStack": [
-          "Next.js 14",
           "FastAPI",
+          "Next.js",
           "Flutter",
-          "PostgreSQL 16",
-          "Redis 7",
-          "gRPC",
-          "Zero-Trust S2S"
-        ]
-      },
-      {
-        "id": "elevator-iot-telemetry",
-        "featured": false,
-        "title": "IoT Elevator Telemetry",
-        "shortTitle": "IoT Elevator Telemetry",
-        "domainLabel": "DSEA 2026 Research & IoT",
-        "role": "Hardware & IoT Systems Engineer",
-        "organization": "DSEA 2026 • Hardware-to-Cloud",
-        "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
-        "liveUrl": null,
-        "releaseUrl": null,
-        "repoCtaType": "showcase",
-        "secondaryActionType": "certificate",
-        "secondarySlideIndex": 5,
-        "statusBadge": "DSEA 2026 Research · Proprietary Core",
-        "statusTone": "cyan",
-        "kpis": [],
-        "gallery": [
-          {
-            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
-            "alt": "Proteus VSM Hardware-in-the-Loop schematic with 8-channel PC817 galvanic opto-isolation and Arduino UNO edge sniffer",
-            "caption": "Proteus VSM HIL Schematic — Non-intrusive 8-channel PC817 galvanic opto-isolation (24V to 5V), LM7805 power stage, Arduino UNO edge sniffer, and DHT11 sensor.",
-            "width": 736,
-            "height": 697,
-            "orientation": "desktop",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
-            "alt": "Flutter mobile Dark NOC fleet overview showing monitored elevator units and MQTT status",
-            "caption": "Flutter Dark NOC Fleet Overview — Live elevator health KPIs, status filters, and pooled MQTT/TLS unit monitoring.",
-            "width": 645,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
-            "alt": "Flutter mobile dashboard showing active HARDWARE TIMEOUT watchdog diagnostic state",
-            "caption": "Operational Watchdog Diagnostics — Real-time HARDWARE TIMEOUT detection, 7-segment fault state readout, and diagnostic guidance.",
-            "width": 618,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
-            "alt": "Flutter mobile settings with thermal thresholds, MQTT/WebSocket protocol switch, and encrypted .iotbak vault",
-            "caption": "Protocol Switch & Encrypted Vault — Configurable thermal thresholds, MQTT/WebSocket selection, and PBKDF2 + AES-256-HMAC .iotbak backup vault.",
-            "width": 629,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
-            "alt": "Flutter mobile alerts screen with Background Monitor, Outdoor Mode, and live hardware watchdog notification",
-            "caption": "Field Operations & Alerting — Background monitor, Outdoor High-Contrast Mode, critical alerts, and live Watchdog notification banner.",
-            "width": 620,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
-            "alt": "Official DSEA 2026 ISC/DOR verified conference presentation certificate",
-            "caption": "DSEA 2026 Conference Certificate — Published & ISC-registered research (ISC: 05260-86330 · DOR verified).",
-            "width": 1800,
-            "height": 1273,
-            "orientation": "desktop",
-            "fit": "contain"
-          }
-        ],
-        "blueprint": null,
-        "description": [
-          "Published DSEA 2026 Hardware-to-Cloud telemetry architecture combining 8-channel PC817 galvanic opto-isolation and C++ Arduino edge bit-masking (< 2 ms decoding, 0% extraction error) with 15–45 ms local WebSocket HIL telemetry and pooled MQTT/TLS streaming.",
-          "Containerized Mosquitto, FastAPI, and non-root Nginx edge stack paired with a cross-platform Flutter 3 Dark NOC client featuring a 38-code fault dictionary, 30 s operational Watchdog, and Non-blocking I/O.",
-          "Encrypt-then-MAC .iotbak backup vault (PBKDF2-100k + AES-256-CBC + HMAC-SHA256) and Hardware-in-the-Loop circuit verification in Proteus VSM."
-        ],
-        "techStack": [
-          "C++",
-          "Arduino",
-          "Flutter",
-          "MQTT / TLS",
-          "WebSockets",
-          "Proteus VSM"
-        ]
-      },
-      {
-        "id": "taskflow-app",
-        "featured": false,
-        "title": "TaskFlow Workspace",
-        "shortTitle": "TaskFlow Workspace",
-        "domainLabel": "Open-Source Offline-First Mobile",
-        "role": "Mobile Application Architect",
-        "organization": "Open-Source Productivity App (v1.0.0)",
-        "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
-        "liveUrl": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/tag/v1.0.0",
-        "repoCtaType": "source",
-        "secondaryActionType": "release",
-        "secondarySlideIndex": null,
-        "statusBadge": "Open Source · Offline-First",
-        "statusTone": "gold",
-        "kpis": [],
-        "gallery": [],
-        "blueprint": {
-          "heading": "TaskFlow Clean Architecture Blueprint",
-          "tag": "CLEAN ARCH · SQLCIPHER",
-          "layers": [
-            {
-              "name": "Presentation",
-              "detail": "Flutter UI · BLoC"
-            },
-            {
-              "name": "Domain",
-              "detail": "UseCases · GetIt DI"
-            },
-            {
-              "name": "Data Layer",
-              "detail": "SQLCipher AES-256 · KeyStore"
-            }
-          ],
-          "metrics": [
-            "SQLCipher AES-256",
-            "Hardware KeyStore",
-            "119 Dart Tests"
-          ]
-        },
-        "description": [
-          "High-performance offline-first task management mobile application engineered with Flutter and Dart under strict Clean Architecture, BLoC state management, and GetIt dependency injection.",
-          "Secured local ACID persistence backed by SQLCipher AES-256 encryption at rest with cryptographic key management via Android KeyStore and iOS Keychain.",
-          "Verified by 33 test files / 119 automated Dart tests, delivering zero cloud-latency dependency, automated v1.0.0 APK releases, and Zero Frame Drops at 60 FPS."
-        ],
-        "techStack": [
-          "Flutter",
-          "Dart",
-          "BLoC Pattern",
-          "SQLCipher AES-256",
-          "Hardware KeyStore",
-          "GetIt DI",
-          "Clean Architecture"
+          "PostgreSQL"
         ]
       },
       {
         "id": "edgenet-platform",
         "featured": false,
-        "title": "EdgeNet — Edge Network Access Control & Multi-WAN Management Platform",
+        "title": "EdgeNet",
         "shortTitle": "EdgeNet",
-        "domainLabel": "Edge Network & Multi-WAN",
-        "role": "Lead Systems Architect & Full-Stack Engineer",
-        "organization": "Edge Networking Platform",
+        "domainLabel": "Network & User Access Management",
         "githubUrl": null,
         "liveUrl": null,
         "releaseUrl": null,
-        "repoCtaType": "none",
-        "secondaryActionType": "walkthrough",
-        "secondarySlideIndex": null,
-        "statusBadge": "Operational · Proprietary Core",
+        "repoCtaType": "contact",
+        "secondaryActionType": "gallery",
+        "secondarySlideIndex": 0,
         "statusTone": "emerald",
-        "kpis": [],
+        "summary": "A lightweight web panel for managing internet access, user quotas, and multiple concurrent WAN links on network appliances. Designed with a minimal memory footprint so it runs reliably around the clock on compact hardware.",
         "gallery": [
           {
             "src": "/images/projects/edgenet/admin-overview.png",
-            "alt": "EdgeNet sanitized administration dashboard overview showing multi-WAN link health, port telemetry, and system metrics",
-            "caption": "Admin Control Overview — Real-time network health score, physical port status, dual-WAN failover telemetry, and wireless controls.",
+            "alt": "EdgeNet administrator dashboard showing multi-WAN link status and port health",
+            "caption": "Administrator Dashboard — Live WAN link health, physical port status, and appliance resource usage.",
             "width": 2545,
             "height": 1279,
             "orientation": "desktop",
@@ -510,8 +315,8 @@
           },
           {
             "src": "/images/projects/edgenet/portal-home.png",
-            "alt": "EdgeNet captive portal home showing active quota, multi-WAN route selector, and VPN tunnel toggle",
-            "caption": "User Captive Portal — Quota balance, live throughput meter, interactive multi-WAN route selection, and encrypted VPN toggle.",
+            "alt": "EdgeNet user portal displaying remaining quota, connection route, and VPN toggle",
+            "caption": "User Access Portal — Remaining data allowance, live throughput, connection line selection, and VPN switch.",
             "width": 2559,
             "height": 1064,
             "orientation": "desktop",
@@ -519,8 +324,8 @@
           },
           {
             "src": "/images/projects/edgenet/portal-usage.png",
-            "alt": "EdgeNet usage analytics view with 30-day per-device bandwidth breakdown and active sessions list",
-            "caption": "Telemetry & Session Analytics — 30-day per-device bandwidth breakdown, live traffic timeline, and instant session revocation.",
+            "alt": "EdgeNet 30-day usage breakdown per device and active session controls",
+            "caption": "Usage & Active Devices — 30-day traffic breakdown by device with one-click session management.",
             "width": 2551,
             "height": 1271,
             "orientation": "desktop",
@@ -528,27 +333,179 @@
           },
           {
             "src": "/images/projects/edgenet/portal-support.png",
-            "alt": "EdgeNet support messaging panel and offline-first PWA quick-install guide",
-            "caption": "Support & Offline PWA Onboarding — Integrated admin support messaging and cross-platform PWA shortcut installation guide.",
+            "alt": "EdgeNet built-in support messaging and web app installation guide",
+            "caption": "Support & Quick Install — Direct administrator messaging and step-by-step phone/desktop shortcut setup.",
             "width": 2481,
             "height": 1244,
             "orientation": "desktop",
             "fit": "cover"
           }
         ],
-        "blueprint": null,
         "description": [
-          "A self-contained network management and access-control platform built with Go and React/TypeScript for resource-constrained edge routers, delivering captive-portal authentication, multi-WAN and VPN orchestration, real-time telemetry, RBAC with 2FA, and an offline-first RTL/LTR interface."
+          "User sign-in portal with fine-grained control over data quota, session time, and permissions",
+          "Smart failover across multiple internet lines alongside secure VPN tunnel management",
+          "Live network status dashboard with two-factor sign-in and installable mobile/desktop web app"
         ],
         "techStack": [
           "Go",
           "React",
-          "TypeScript",
-          "Tailwind CSS",
           "SQLite",
-          "REST & SSE",
-          "WireGuard",
-          "PWA (RTL/LTR)"
+          "WireGuard"
+        ]
+      },
+      {
+        "id": "iot-telemetry",
+        "featured": false,
+        "title": "IoT Elevator Telemetry",
+        "shortTitle": "IoT Elevator Telemetry",
+        "domainLabel": "Hardware, IoT & Research",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
+        "liveUrl": null,
+        "releaseUrl": null,
+        "repoCtaType": "showcase",
+        "secondaryActionType": "certificate",
+        "secondarySlideIndex": 0,
+        "statusTone": "cyan",
+        "summary": "A non-intrusive monitoring system that tracks live elevator status and diagnoses faults remotely without altering the main control board. Accepted and published as a peer-reviewed paper at the DSEA 2026 conference.",
+        "gallery": [
+          {
+            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
+            "alt": "8-channel optically isolated sensing circuit and hardware-in-the-loop schematic",
+            "caption": "Isolated Sensing Circuit — Non-intrusive 8-channel optical isolation stepping 24V controller signals to 5V logic.",
+            "width": 736,
+            "height": 697,
+            "orientation": "desktop",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
+            "alt": "Mobile monitoring app listing connected elevator units and online status",
+            "caption": "Monitored Units View — Live connection health and status filters across all monitored elevators.",
+            "width": 645,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
+            "alt": "Live fault diagnostic view with hardware timeout detection",
+            "caption": "Live Fault Diagnostics — Instant timeout detection, 7-segment fault code readout, and troubleshooting tips.",
+            "width": 618,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
+            "alt": "Thermal threshold configuration, protocol switch, and encrypted backup export",
+            "caption": "Settings & Encrypted Backup — Configurable temperature alerts, MQTT/WebSocket toggle, and encrypted backup files.",
+            "width": 629,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
+            "alt": "Mobile alert notifications and high-contrast outdoor display mode",
+            "caption": "Field Alerts & Outdoor Mode — Background fault notifications and a high-contrast mode for bright machine rooms.",
+            "width": 620,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
+            "alt": "Official DSEA 2026 conference acceptance and presentation certificate",
+            "caption": "Official DSEA 2026 Certificate — Indexed research paper (ISC: 05260-86330) with verified DOR identifier.",
+            "width": 1800,
+            "height": 1273,
+            "orientation": "desktop",
+            "fit": "contain"
+          }
+        ],
+        "description": [
+          "Optically isolated, millisecond-level capture of floor states and fault signals from the controller",
+          "Real-time telemetry streaming to a live diagnostic app across mobile and desktop",
+          "Automatic recognition of 38 fault types paired with encrypted local backup files"
+        ],
+        "techStack": [
+          "C++ / Arduino",
+          "MQTT",
+          "FastAPI",
+          "Flutter"
+        ]
+      },
+      {
+        "id": "taskflow",
+        "featured": false,
+        "title": "TaskFlow",
+        "shortTitle": "TaskFlow",
+        "domainLabel": "Open-Source Mobile App",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
+        "liveUrl": null,
+        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/latest",
+        "repoCtaType": "source",
+        "secondaryActionType": "release",
+        "secondarySlideIndex": null,
+        "statusTone": "gold",
+        "summary": "A fully offline mobile app for daily planning, focus sessions, and personal expense tracking. All user data is stored encrypted directly on the phone, requiring no internet connection or account sign-up for everyday use.",
+        "gallery": [
+          {
+            "src": "/images/projects/taskflow/01-dashboard-timeline.png",
+            "alt": "TaskFlow daily planning dashboard with streak tracker and quick focus button",
+            "caption": "Daily Planning Dashboard — Chronological schedule for today's tasks, habit streak, and one-tap focus timer.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/02-task-board.png",
+            "alt": "TaskFlow task board with status tabs, priority tags, and subtask progress",
+            "caption": "Task Board & Checklists — Filter tasks by status, priority level, due date, and subtask completion progress.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/03-pomodoro-focus.png",
+            "alt": "TaskFlow Pomodoro deep-work timer with daily completion ring",
+            "caption": "Deep-Work Focus Timer — Dedicated Pomodoro countdown linked to active tasks and daily focus totals.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/04-financial-analytics.png",
+            "alt": "TaskFlow personal expense tracker showing remaining monthly budget and weekly spend",
+            "caption": "Personal Expense Tracker — Monthly remaining budget, weekly spending bar chart, and daily expense entries.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/05-settings-vault.png",
+            "alt": "TaskFlow settings screen with vacation mode, local backup, and offline database status",
+            "caption": "Settings & Local Backup — Streak vacation mode, backup export/restore, and encrypted offline storage status.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
+        ],
+        "description": [
+          "Daily timeline, task checklists, and Pomodoro focus timer with Jalali calendar support",
+          "Simple personal expense logging and clear habit/progress summaries",
+          "Encrypted on-device storage paired with openly published MIT-licensed source code"
+        ],
+        "techStack": [
+          "Flutter",
+          "Dart",
+          "BLoC",
+          "SQLCipher"
         ]
       }
     ]
@@ -557,40 +514,40 @@
     "header": {
       "title": "Contact & Collaboration",
       "accentWord": "Collaboration",
-      "subtitle": "Reach out for technical consultations, architectural reviews, or enterprise partnerships."
+      "subtitle": "For remote roles, architectural consulting, or discussing a new project, send a message below. Messages come directly to me and I typically reply within 24 hours."
     },
     "form": {
-      "nameLabel": "Full Name",
-      "namePlaceholder": "e.g. Mahdi Mohebi Nia",
-      "emailLabel": "Email Address",
-      "emailPlaceholder": "name@company.com",
-      "messageLabel": "Message",
-      "messagePlaceholder": "Details regarding project scope, technical requirements, or consultation...",
+      "nameLabel": "Name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "name@example.com",
+      "messageLabel": "Your Message",
+      "messagePlaceholder": "Tell me briefly about your project or how we can work together...",
       "submitBtn": "Send Message",
-      "submittingBtn": "Sending Message..."
+      "submittingBtn": "Sending..."
     },
     "validation": {
-      "nameMin": "Name must be at least 2 characters.",
+      "nameMin": "Please enter your name (at least 2 characters).",
       "nameMax": "Name cannot exceed 100 characters.",
-      "emailValid": "Please enter a valid email address.",
-      "messageMin": "Message must be at least 10 characters.",
+      "emailValid": "Please enter a valid email.",
+      "messageMin": "Please write a brief message (at least 10 characters).",
       "messageMax": "Message cannot exceed 500 characters."
     },
     "messages": {
-      "success": "Your message has been sent successfully. I will respond as soon as possible.",
-      "error": "An error occurred while processing your request. Please try again later.",
-      "rateLimited": "Too many messages sent recently. Please wait a few minutes before trying again.",
-      "serviceUnavailable": "The contact email service is temporarily unavailable. Please try again later.",
-      "validationFailed": "Please review the highlighted fields and try again."
+      "success": "Your message has been received. I will get back to you shortly.",
+      "error": "Could not send your message right now. Please try again in a moment.",
+      "rateLimited": "Too many messages sent recently. Please wait a few minutes and try again.",
+      "serviceUnavailable": "The messaging service is temporarily unavailable. Please try again later.",
+      "validationFailed": "Please check the highlighted fields and try again."
     }
   },
   "footer": {
-    "kicker": "LET'S BUILD TOGETHER",
-    "title": "Engineering World-Class Software Solutions",
-    "accentWord": "World-Class",
-    "description": "Transforming complex business challenges into secure, scalable, and resilient infrastructures. We don't just write code; we craft sustainable architectures that safeguard your product's future.",
-    "ctaBtn": "Start Technical Discussion",
+    "kicker": "COLLABORATION",
+    "title": "Let's Talk About Your Next Project",
+    "accentWord": "Next Project",
+    "description": "Whether you need remote engineering support, architectural consulting, or a new software product built reliably, I am glad to hear from you.",
+    "ctaBtn": "Send a Message",
     "copyright": "© 2026 Mahdi Mohebi Nia",
-    "tagline": "Engineered with Next.js & Clean Architecture"
+    "tagline": "Next.js · TypeScript · Tailwind CSS"
   }
 }

@@ -1,113 +1,99 @@
 {
   "seo": {
-    "title": "Mahdi Mohebi Nia | 首席软件架构师与全栈系统工程师"
+    "title": "Mahdi Mohebi Nia | 软件工程师与系统架构师"
   },
   "navbar": {
     "brand": "M.M.NIA",
-    "skills": "专业技能",
-    "projects": "代表作品",
-    "contact": "联系我",
+    "skills": "专业领域",
+    "projects": "项目",
+    "contact": "联系",
     "allProjects": "全部项目",
-    "liveDemo": "在线演示",
-    "sourceCode": "源代码 (GitHub)",
-    "architectureBtn": "架构展示仓库 (GitHub)",
+    "liveDemo": "在线网页演示",
+    "sourceCode": "GitHub 源码",
+    "architectureBtn": "GitHub 详情",
     "viewDetails": "详情"
   },
   "hero": {
-    "statusBadge": "可承接企业级项目",
-    "titlePrefix": "软件架构师 & ",
-    "titleHighlight": "全栈开发工程师",
-    "description": "基于整洁架构（Clean Architecture）设计与实现高扩展、高安全与高性能系统，深耕企业级 Next.js、NestJS、Go、FastAPI 与 Flutter 生态。",
+    "statusBadge": "软件工程师与系统架构师",
+    "titlePrefix": "Mahdi ",
+    "titleHighlight": "Mohebi Nia",
+    "description": "我致力于设计和开发多租户 Web 平台、离线优先移动应用以及实时工业监控系统。我的目标是打造在真实负载下依然稳定可靠、上手简单，并且长期易于维护的软件产品。",
     "projectsBtn": "查看项目",
     "resumeBtn": "下载简历",
     "terminal": {
       "fileName": "architect-profile.ts",
-      "comment": "// Enterprise Software Architect Profile",
+      "comment": "// Software Engineer & Systems Architect",
       "name": "Mahdi Mohebi Nia",
-      "role": "Principal Architect",
-      "mindset": "Clean Architecture & Zero Tech Debt",
-      "statusText": "system initialized"
+      "role": "Systems Architect",
+      "mindset": "Reliable, Simple & Maintainable",
+      "statusText": "ready"
     }
   },
   "mindset": {
-    "sectionTitle": "工程哲学与核心理念",
-    "subtitle": "构建高可用、高扩展及具备极致韧性系统的底层架构原则",
-    "pillarLabel": "核心支柱",
-    "zeroDebtBadge": "质量与安全",
-    "zeroDebtTitle": "Zero Technical Debt",
-    "zeroDebtDesc": "恪守整洁架构（Clean Architecture）、严格类型安全、自动化测试验证与纵深防御安全理念，打造高可维护、零技术债务的企业级系统。",
-    "offlineFirstBadge": "边缘高可用",
-    "offlineFirstTitle": "Offline-First Architecture",
-    "offlineFirstDesc": "构建离线优先的高韧性移动与边缘系统，在断网环境下无缝运行并在网络恢复后实现确定性同步。",
-    "hardwareCloudBadge": "端云一体化",
-    "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "全栈打通从 C++/Arduino 底层硬件遥测到 Go、NestJS、FastAPI 与 Next.js 容器化生产部署。"
+    "sectionTitle": "工作方式",
+    "subtitle": "我在设计和实现每个项目时始终遵循的三条原则：",
+    "pillarLabel": "工作原则",
+    "zeroDebtBadge": "架构与数据",
+    "zeroDebtTitle": "把安全与稳定落实在底层",
+    "zeroDebtDesc": "像客户数据隔离、防止重复提交和财务账目准确这类关键规则，我会直接在数据库结构与系统架构层面加以约束，而不是依赖容易因改动而失效的表层判断。",
+    "offlineFirstBadge": "真实场景验证",
+    "offlineFirstTitle": "在真实场景下充分验证",
+    "offlineFirstDesc": "在交付上线前，我会测试系统在并发压力、网络中断和异常情况下的表现；每一次进入正式版本的改动都必须通过自动化测试。",
+    "hardwareCloudBadge": "简洁与可维护",
+    "hardwareCloudTitle": "界面简洁直观，代码清晰有序",
+    "hardwareCloudDesc": "技术复杂度应当留在幕后。最终呈现给普通用户的产品要简单好懂，而底层代码则保持整洁规范，方便未来长期演进与维护。"
   },
   "skills": {
     "header": {
-      "title": "技术栈与专长",
-      "accentWord": "专长",
-      "subtitle": "精通现代软件工程工具链，严格遵循整洁架构规范"
+      "title": "工作领域与常用工具",
+      "accentWord": "常用工具",
+      "subtitle": "我在 Web 后端、移动应用、网络设备及硬件监控项目中常用的技术栈。"
     },
     "domains": [
       {
+        "id": "backend-architecture",
+        "title": "后端与数据库",
+        "description": "设计 Web 服务、多用户业务系统与高可靠数据库结构。",
+        "skills": [
+          "TypeScript",
+          "NestJS",
+          "Fastify",
+          "Go",
+          "FastAPI",
+          "PostgreSQL",
+          "Redis",
+          "SQLite",
+          "gRPC"
+        ]
+      },
+      {
         "id": "frontend-uiux",
-        "title": "Frontend & UI/UX",
-        "description": "构建现代化交互界面，优化渲染性能，基于前沿标准打造高扩展设计系统。",
+        "title": "Web 与移动应用",
+        "description": "构建多语言网站与管理后台，以及离线优先的移动应用程序。",
         "skills": [
           "Next.js",
           "React",
-          "TypeScript",
-          "Tailwind v4",
-          "Multi-Locale i18n",
+          "Tailwind CSS",
           "PWA",
-          "UI/UX Design"
-        ]
-      },
-      {
-        "id": "mobile-ecosystem",
-        "title": "Mobile Ecosystem",
-        "description": "基于 BLoC 架构的跨平台应用研发、离线优先持久化及整洁架构设计。",
-        "skills": [
           "Flutter",
           "Dart",
-          "BLoC Pattern",
-          "Offline-First",
-          "SQLite",
-          "Clean Architecture"
-        ]
-      },
-      {
-        "id": "backend-architecture",
-        "title": "Backend & Architecture",
-        "description": "高可用服务架构设计、隔离关系型数据库工程、零信任安全、分布式锁与自动化 CI/CD 流水线。",
-        "skills": [
-          "Python",
-          "FastAPI",
-          "NestJS",
-          "Go",
-          "PostgreSQL",
-          "Redis",
-          "gRPC",
-          "Docker",
-          "Clean Architecture",
-          "Zero-Trust / RBAC",
-          "CI/CD"
+          "BLoC",
+          "SQLCipher"
         ]
       },
       {
         "id": "hardware-iot",
-        "title": "Hardware & IoT",
-        "description": "嵌入式硬件工程、微控制器固件开发、边缘计算（Edge Computing）、路由系统与实时遥测协议。",
+        "title": "基础设施、网络与硬件",
+        "description": "容器化安全部署、服务监控、网络管理与物联网数据采集。",
         "skills": [
-          "C++",
-          "Arduino",
-          "ESP32",
-          "MQTT & WebSockets",
-          "Proteus VSM",
-          "Edge Computing",
-          "Network OS & Routing",
-          "Sensors & Telemetry"
+          "Docker",
+          "Nginx",
+          "Linux",
+          "GitHub Actions",
+          "k6",
+          "WireGuard",
+          "C++ / Arduino",
+          "MQTT"
         ]
       }
     ]
@@ -116,61 +102,39 @@
     "header": {
       "title": "精选项目",
       "accentWord": "精选",
-      "subtitle": "经过审计的企业级架构、治理型 AI 平台、已发表物联网研究与高韧性边缘系统"
+      "subtitle": "涵盖多租户业务平台、现场运维软件、网络管理面板、物联网硬件监控与开源移动应用的五个实际系统。"
     },
-    "flagshipLabel": "旗舰代表作品",
-    "sourceCode": "源代码 (GitHub)",
-    "showcaseBtn": "架构展示仓库 (GitHub)",
-    "liveDemo": "在线演示",
-    "releaseBtn": "下载 v1.0.0 APK",
-    "inspectGalleryBtn": "查看界面画廊",
-    "dseaCertBtn": "DSEA 2026 证书与画廊",
-    "walkthroughBtn": "预约技术演示与交流",
-    "previewUi": "放大预览界面画廊",
+    "sourceCode": "GitHub 源码",
+    "showcaseBtn": "GitHub 详情",
+    "liveDemo": "在线网页演示",
+    "releaseBtn": "下载应用程序",
+    "inspectGalleryBtn": "查看界面截图",
+    "dseaCertBtn": "截图与论文证书",
+    "walkthroughBtn": "咨询项目详情",
+    "previewUi": "查看产品界面截图",
     "closePreview": "关闭预览",
     "prevSlide": "上一张",
     "nextSlide": "下一张",
-    "blueprintBadge": "架构蓝图",
     "items": [
       {
         "id": "meridian",
         "featured": true,
-        "title": "Meridian — 多租户企业级预约操作系统与治理型 AI 副驾驶",
+        "title": "Meridian",
         "shortTitle": "Meridian",
-        "domainLabel": "多租户 SaaS 与治理型 AI",
-        "role": "首席系统架构师与全栈负责人",
-        "organization": "企业级 SaaS 平台 (v4.1.0)",
+        "domainLabel": "多租户企业 Web 平台",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
         "liveUrl": null,
         "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "gallery",
         "secondarySlideIndex": 0,
-        "statusBadge": "企业级旗舰系统 · 专有商业核心",
         "statusTone": "gold",
-        "kpis": [
-          {
-            "value": "55 FORCE RLS",
-            "label": "61 张表 · 23 次迁移"
-          },
-          {
-            "value": "384 Tests",
-            "label": "137 测试文件 · CodeQL 0 错"
-          },
-          {
-            "value": "337× Write p95",
-            "label": "k6 读 6.89ms · 0 泄漏"
-          },
-          {
-            "value": "403 Checks",
-            "label": "OpenAPI 3.3 (157) · AEAD S3"
-          }
-        ],
+        "summary": "面向诊所与服务型企业的在线管理平台，将预约排期、财务账目与客户沟通整合在同一系统中。多家机构可同时在同一平台上运行，且每家机构的数据与账户彼此严格隔离。",
         "gallery": [
           {
             "src": "/images/projects/meridian/01-public-booking-portal.png",
-            "alt": "Meridian 白标预约门户桌面端界面，支持多步骤服务预订与 RTL 布局",
-            "caption": "白标预约门户（1440×900）— 多步骤服务预约、定金核算与波斯/公历双语排期。",
+            "alt": "Meridian 桌面端客户在线预约门户界面",
+            "caption": "客户预约门户 — 分步选择服务项目、自动核算预约定金并支持双历法排期。",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -178,8 +142,8 @@
           },
           {
             "src": "/images/projects/meridian/02-operational-timeline.png",
-            "alt": "Meridian 多服务人员运营时间轴与现场预约排程看板",
-            "caption": "运营排期时间轴 — 多专家日/周视图排班、到店快速建单与实时时段冲突防护。",
+            "alt": "Meridian 多人员日常预约排班时间轴界面",
+            "caption": "运营排班视图 — 多位专家的日/周排班管理、到店登记流程与时间冲突自动拦截。",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -187,8 +151,8 @@
           },
           {
             "src": "/images/projects/meridian/03-governed-ai-copilot.png",
-            "alt": "Meridian 治理型 AI 副驾驶面板，展示可解释爽约风险评分与 FinOps 预算管控",
-            "caption": "治理型 AI 副驾驶 — 基于 RLS 隔离的 pg_trgm RAG、出站 PII 脱敏、可解释爽约风险（84/100）与 FinOps 预算熔断。",
+            "alt": "Meridian 内置客服辅助面板与成本预算控制",
+            "caption": "客服辅助面板 — 基于本机构资料辅助回复、提示爽约风险并管控每月用量预算。",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -196,8 +160,8 @@
           },
           {
             "src": "/images/projects/meridian/04-financial-reports.png",
-            "alt": "Meridian 基于不可变多币种账本的财务分析仪表盘",
-            "caption": "不可变多币种财务报表 — 零浮点 bigint MoneyAmount 账本与 mv_daily_tenant_metrics 物化视图驱动图表。",
+            "alt": "Meridian 财务报表与交易流水概览",
+            "caption": "财务收支报表 — 直观查看每日营收趋势、结算状态与完整的历史账目记录。",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -205,8 +169,8 @@
           },
           {
             "src": "/images/projects/meridian/05-enterprise-settings-vault.png",
-            "alt": "Meridian 企业级设置与只写 AES-256-GCM 密钥库、TOTP MFA 及出站 Webhook",
-            "caption": "企业安全与密钥库 — 只写 AES-256-GCM 租户密钥库、RFC 6238 TOTP MFA 与双阶段 SSRF 防护 Webhook。",
+            "alt": "Meridian 安全设置、双因素认证与密钥管理页面",
+            "caption": "安全与集成配置 — 加密保存外部凭证、开启双因素登录并配置安全事件通知。",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -214,8 +178,8 @@
           },
           {
             "src": "/images/projects/meridian/06-super-admin-plane.png",
-            "alt": "Meridian 隔离的 SaaS 超级管理员控制平面与 FinOps 审计台",
-            "caption": "隔离 SaaS 控制平面 — 独立 JWT 受众与 Cookie 域，统管平台 FinOps MRR、租户套餐与不可变审计日志。",
+            "alt": "Meridian 平台级管理后台，查看机构套餐与审计记录",
+            "caption": "平台运营管理台 — 独立管理入驻机构套餐、资源用量与系统操作审计记录。",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -223,53 +187,45 @@
           },
           {
             "src": "/images/projects/meridian/01b-public-booking-mobile-rtl.png",
-            "alt": "Meridian 360x800 移动端 RTL 响应式预约界面",
-            "caption": "移动端 RTL 客户 PWA（360×800）— 零横向溢出、逐请求 Nonce CSP 与零浏览器本地存储痕迹。",
+            "alt": "Meridian 手机端在线预约自适应视图",
+            "caption": "手机端预约界面 — 针对移动屏幕优化的清晰操作流程，方便客户随时预约。",
             "width": 360,
             "height": 800,
             "orientation": "mobile",
             "fit": "contain"
           }
         ],
-        "blueprint": null,
         "description": [
-          "v4.1.0 多租户企业级预约操作系统与治理型 AI 副驾驶，采用严格 TypeScript Monorepo 架构（NestJS 11、Fastify 5、Next.js 15 / React 19、PostgreSQL 16、PgBouncer、Redis 7 与 Nginx TLS 1.3），提供 fa/en/ar 三语与 WCAG 2.2 AA 体验。",
-          "失效闭环数据库隔离：61 张表（55 张 FORCE RLS + 6 张控制平面表）、23 次 Pure-LF SQL 迁移、10 个不可变触发器（SQLSTATE 55000）、2 个 btree_gist 零冲突预约约束，以及 OpenAPI 3.3.0（145 个公开 / 157 个总路径、173 个操作）。",
-          "集成企业级 OIDC SSO（7/7 红队缺陷关闭）与 Partner API Keys、治理型 AI 副驾驶（pg_trgm RLS RAG + pg_advisory_xact_lock FinOps 预算锁）、实测 k6 压测（读 p95 6.89ms、0 跨租户泄漏、写 p95 提速 337×）、实测 DR 容灾演练（18/18 表 MD5 校验一致）、v4.1.0 交钥匙发布套件（403 项基建校验、双通道 tmpfs Alertmanager 与 3-2-1-1-0 AES-256-GCM 双 S3 备份），137 个测试文件 / 384 项自动化测试与 CI、CodeQL SAST 全绿。"
+          "无冲突的预约排班机制，配合清晰可追溯的财务流水账本",
+          "内置智能客服助手协助团队处理日常咨询，并精确控制月度调用成本",
+          "支持波斯语、英语、阿拉伯语三语界面、企业单点登录与加密备份"
         ],
         "techStack": [
-          "NestJS 11",
-          "Fastify 5",
-          "Next.js 15",
-          "React 19",
-          "PostgreSQL 16",
-          "PgBouncer",
-          "Redis 7",
-          "Nginx TLS 1.3"
+          "NestJS",
+          "Next.js",
+          "PostgreSQL",
+          "Redis"
         ]
       },
       {
         "id": "elevator-ecosystem",
         "featured": false,
-        "title": "Elevator Ecosystem Monorepo",
-        "shortTitle": "智能电梯生态",
-        "domainLabel": "企业级 ERP 与电商",
-        "role": "全栈开发负责人兼系统架构师",
-        "organization": "Commercial Monorepo (v1.1.0)",
+        "title": "Elevator Ecosystem",
+        "shortTitle": "Elevator Ecosystem",
+        "domainLabel": "配件商城、维保服务与移动协同",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
         "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "live",
         "secondarySlideIndex": null,
-        "statusBadge": "生产系统 · 专有商业核心",
         "statusTone": "emerald",
-        "kpis": [],
+        "summary": "面向电梯配件销售与维保公司的 Web 及移动端软件套件。客户可通过网站或聊天机器人下单，现场维保技术人员即使在无信号的地下机房也能用手机记录巡检报告。",
         "gallery": [
           {
             "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
-            "alt": "智能电梯生态桌面端门户主页，展示维保合同与工程服务",
-            "caption": "Next.js 14 商业 Web 门户 — 24/7 电梯维保合同展示与工程服务目录。",
+            "alt": "电梯配件与日常维保服务门户首页",
+            "caption": "在线商城与维保门户 — 展示定期维保服务方案与电梯常用配件目录。",
             "width": 1440,
             "height": 914,
             "orientation": "desktop",
@@ -277,8 +233,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/01-web-admin-orders.png",
-            "alt": "ERP 订单管理界面，包含四阶段流程步进器与配件明细发票",
-            "caption": "ERP 订单生命周期 — 四阶段进度追踪、配件明细账单与 ZarinPal v4 支付集成。",
+            "alt": "Web 后台订单处理与配件明细账单页面",
+            "caption": "订单流程管理 — 跟踪订单处理阶段、配件账单明细与在线支付状态。",
             "width": 1440,
             "height": 1225,
             "orientation": "desktop",
@@ -286,8 +242,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/05-web-admin-command-center.png",
-            "alt": "中央 ERP 与 CRM 指挥中心 KPI 仪表盘",
-            "caption": "中央 ERP & CRM 指挥中心 — 实时业务 KPI 监控、合同状态总览与快速调度入口。",
+            "alt": "业务运营总览面板，查看合同状态与工单派发",
+            "caption": "运营管理总览 — 实时查看在执行合同、维保进度与人员派单情况。",
             "width": 1440,
             "height": 1223,
             "orientation": "desktop",
@@ -295,8 +251,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/03-mobile-admin-panel.png",
-            "alt": "Flutter 移动端管理员面板，支持员工、楼宇与合同 RBAC 管理",
-            "caption": "Flutter 移动管理中心 — 基于环境变量引导的 ADMIN RBAC 控制台，管理员工、楼宇与服务合同。",
+            "alt": "Flutter 移动端管理界面，管理员工、楼宇与维保合同",
+            "caption": "手机端管理视图 — 按权限管理团队人员、楼宇档案与维保合同信息。",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
@@ -304,8 +260,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/04-mobile-technician-workbench.png",
-            "alt": "Flutter 现场工程师工作台，支持轿厢二维码扫描与离线待同步计数",
-            "caption": "离线优先工程师工作台 — 日常巡检工单、轿厢二维码扫描、应急调度与离线同步队列。",
+            "alt": "现场技术人员手机端工作台，支持扫码与离线待同步记录",
+            "caption": "现场技术人员工作台 — 查看每日巡检任务、扫描轿厢二维码并离线保存维保记录。",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
@@ -313,196 +269,45 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/06-mobile-finance-dashboard.png",
-            "alt": "Flutter 移动财务仪表盘，展示合同应收账款与 30 天营收指标",
-            "caption": "移动财务与应收账款总账 — 30 天营收统计、合同回款追踪与即时收款登记。",
+            "alt": "手机端合同应收款项与月度营收统计页面",
+            "caption": "账款与营收概览 — 查看近 30 天收入汇总、合同回款进度与收款登记。",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
             "fit": "contain"
           }
         ],
-        "blueprint": null,
         "description": [
-          "多语言商业 Monorepo，统一整合 Next.js 14 Web 门户、Flutter 离线优先现场运维应用、FastAPI 核心 ERP 与 Telegram/Bale 机器人服务。",
-          "PostgreSQL 16 双库隔离架构（elevator_db 与 shopbot_db — 0 条跨库 SQL 查询、17 次 Alembic 迁移），通过零信任 S2S REST Bridge 桥接（纯 bcrypt 员工同步、hmac.compare_digest 校验与环境变量驱动管理员引导）。",
-          "高并发韧性由 Redis 7 Redlock（原子 Lua 脚本）、Transactional Outbox（SKIP LOCKED）、83+ 个 REST 接口 + 2 个 gRPC RPC 与 40 个自动化测试文件（146 个测试用例）共同保障。"
+          "在线配件商城与后台管理面板，统一处理订单、库存与维保合同",
+          "支持离线使用的现场技术人员手机应用，恢复联网后自动同步记录",
+          "将对外商城与核心管理数据库隔离部署，提升运行稳定性与安全性"
         ],
         "techStack": [
-          "Next.js 14",
           "FastAPI",
+          "Next.js",
           "Flutter",
-          "PostgreSQL 16",
-          "Redis 7",
-          "gRPC",
-          "Zero-Trust S2S"
-        ]
-      },
-      {
-        "id": "elevator-iot-telemetry",
-        "featured": false,
-        "title": "IoT Elevator Telemetry",
-        "shortTitle": "电梯 IoT 遥测",
-        "domainLabel": "DSEA 2026 研究与 IoT",
-        "role": "软硬件与物联网系统工程师",
-        "organization": "DSEA 2026 • Hardware-to-Cloud",
-        "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
-        "liveUrl": null,
-        "releaseUrl": null,
-        "repoCtaType": "showcase",
-        "secondaryActionType": "certificate",
-        "secondarySlideIndex": 5,
-        "statusBadge": "DSEA 2026 论文研究 · 专有商业核心",
-        "statusTone": "cyan",
-        "kpis": [],
-        "gallery": [
-          {
-            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
-            "alt": "Proteus VSM 硬件在环原理图，包含 8 通道 PC817 光电隔离与 Arduino UNO 边缘嗅探器",
-            "caption": "Proteus VSM 硬件在环原理图 — 非侵入式 8 通道 PC817 光电隔离（24V 转 5V）、LM7805 稳压电路、Arduino UNO 边缘嗅探器与 DHT11 传感器。",
-            "width": 736,
-            "height": 697,
-            "orientation": "desktop",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
-            "alt": "Flutter 移动端深色 NOC 电梯集群总览与 MQTT 状态",
-            "caption": "Flutter 深色 NOC 集群总览 — 实时电梯健康指标、状态筛选器与池化 MQTT/TLS 设备监控。",
-            "width": 645,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
-            "alt": "Flutter 移动仪表盘显示 Watchdog 硬件超时诊断状态",
-            "caption": "运行期 Watchdog 诊断 — 实时 HARDWARE TIMEOUT 检测、七段数码管状态展示与故障排查指引。",
-            "width": 618,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
-            "alt": "温度告警阈值、MQTT/WebSocket 协议切换与加密 .iotbak 备份库界面",
-            "caption": "协议切换与加密保险库 — 可配置温控阈值、MQTT/WebSocket 切换及 PBKDF2 + AES-256-HMAC 加密 .iotbak 备份。",
-            "width": 629,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
-            "alt": "移动端后台监控、户外高对比度模式与实时 Watchdog 告警横幅",
-            "caption": "现场运维与告警 — 后台持续监控、户外高对比度模式（Outdoor Mode）与实时 Watchdog 告警横幅。",
-            "width": 620,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
-            "alt": "DSEA 2026 国际会议官方报告证书（ISC 与 DOR 认证）",
-            "caption": "DSEA 2026 官方学术会议证书 — 已发表并通过 ISC（05260-86330）及 DOR 官方认证。",
-            "width": 1800,
-            "height": 1273,
-            "orientation": "desktop",
-            "fit": "contain"
-          }
-        ],
-        "blueprint": null,
-        "description": [
-          "发表于 DSEA 2026 的端到云（Hardware-to-Cloud）电梯遥测架构，融合 8 通道 PC817 光电隔离与 C++/Arduino 位掩码边缘解码（< 2 ms 延迟、0% 提取误差），实现 15–45 ms 本地 WebSocket HIL 遥测与池化 MQTT/TLS 传输。",
-          "容器化 Mosquitto、FastAPI 与非 root Nginx 边缘服务栈，配套 Flutter 3 深色 NOC 客户端，内置 38 种工业故障词典、30 s 运行期 Watchdog 与非阻塞 I/O。",
-          "集成 Encrypt-then-MAC 加密 .iotbak 备份保险库（PBKDF2-100k + AES-256-CBC + HMAC-SHA256）及 Proteus VSM 硬件在环电路仿真验证。"
-        ],
-        "techStack": [
-          "C++",
-          "Arduino",
-          "Flutter",
-          "MQTT / TLS",
-          "WebSockets",
-          "Proteus VSM"
-        ]
-      },
-      {
-        "id": "taskflow-app",
-        "featured": false,
-        "title": "TaskFlow Workspace",
-        "shortTitle": "TaskFlow Workspace",
-        "domainLabel": "开源离线优先移动应用",
-        "role": "移动应用架构师",
-        "organization": "Open-Source Productivity App (v1.0.0)",
-        "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
-        "liveUrl": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/tag/v1.0.0",
-        "repoCtaType": "source",
-        "secondaryActionType": "release",
-        "secondarySlideIndex": null,
-        "statusBadge": "开源项目 · Offline-First",
-        "statusTone": "gold",
-        "kpis": [],
-        "gallery": [],
-        "blueprint": {
-          "heading": "TaskFlow 整洁架构蓝图",
-          "tag": "CLEAN ARCH · SQLCIPHER",
-          "layers": [
-            {
-              "name": "Presentation",
-              "detail": "Flutter UI · BLoC"
-            },
-            {
-              "name": "Domain",
-              "detail": "UseCases · GetIt DI"
-            },
-            {
-              "name": "Data Layer",
-              "detail": "SQLCipher AES-256 · KeyStore"
-            }
-          ],
-          "metrics": [
-            "SQLCipher AES-256",
-            "Hardware KeyStore",
-            "119 Dart Tests"
-          ]
-        },
-        "description": [
-          "基于 Flutter 与 Dart 严格遵循整洁架构（Clean Architecture）、BLoC 状态管理与 GetIt 依赖注入构建的离线优先高性能任务应用。",
-          "本地 ACID 关系型存储采用 SQLCipher AES-256 静态加密，并结合 Android KeyStore 与 iOS Keychain 实现硬件级密钥保护。",
-          "通过 33 个测试文件 / 119 项自动化 Dart 测试验证，零云端延迟依赖，提供 v1.0.0 APK 发布包与 60 FPS 零掉帧体验。"
-        ],
-        "techStack": [
-          "Flutter",
-          "Dart",
-          "BLoC Pattern",
-          "SQLCipher AES-256",
-          "Hardware KeyStore",
-          "GetIt DI",
-          "Clean Architecture"
+          "PostgreSQL"
         ]
       },
       {
         "id": "edgenet-platform",
         "featured": false,
-        "title": "EdgeNet — 边缘网络访问控制与 Multi-WAN 统一管理平台",
+        "title": "EdgeNet",
         "shortTitle": "EdgeNet",
-        "domainLabel": "边缘网络与 Multi-WAN",
-        "role": "首席系统架构师与全栈工程师",
-        "organization": "边缘网络管理平台",
+        "domainLabel": "网络接入与多线路管理面板",
         "githubUrl": null,
         "liveUrl": null,
         "releaseUrl": null,
-        "repoCtaType": "none",
-        "secondaryActionType": "walkthrough",
-        "secondarySlideIndex": null,
-        "statusBadge": "运行中 · 专有商业核心",
+        "repoCtaType": "contact",
+        "secondaryActionType": "gallery",
+        "secondarySlideIndex": 0,
         "statusTone": "emerald",
-        "kpis": [],
+        "summary": "部署在网络设备上的轻量级 Web 面板，用于管理上网认证、用户流量配额以及多条宽带线路并行连接。针对低内存小型硬件优化，适合长期全天候稳定运行。",
         "gallery": [
           {
             "src": "/images/projects/edgenet/admin-overview.png",
-            "alt": "EdgeNet 管理控制台概览界面，展示 Multi-WAN 链路健康度、端口状态与实时遥测数据",
-            "caption": "管理员控制总览 — 实时网络健康评分、物理端口速率、双 WAN 故障切换遥测与无线开关控制。",
+            "alt": "EdgeNet 管理员后台展示多线路连接状态与网口速率",
+            "caption": "网络管理员面板 — 直观查看多条宽带健康度、物理网口状态与设备负载。",
             "width": 2545,
             "height": 1279,
             "orientation": "desktop",
@@ -510,8 +315,8 @@
           },
           {
             "src": "/images/projects/edgenet/portal-home.png",
-            "alt": "EdgeNet 强制门户主页，展示流量配额、Multi-WAN 路由选择与 VPN 切换",
-            "caption": "用户认证门户 — 流量配额状态、实时吞吐率、交互式 Multi-WAN 线路选择与加密 VPN 开关。",
+            "alt": "EdgeNet 用户门户展示剩余流量额度与线路切换开关",
+            "caption": "用户上网门户 — 查看剩余流量、实时网速、切换出口线路与开启 VPN。",
             "width": 2559,
             "height": 1064,
             "orientation": "desktop",
@@ -519,8 +324,8 @@
           },
           {
             "src": "/images/projects/edgenet/portal-usage.png",
-            "alt": "EdgeNet 30 天按设备流量分布图表与活跃会话管理界面",
-            "caption": "流量遥测与会话审计 — 30 天按设备带宽拆分、实时流量趋势曲线与一键下线活跃会话。",
+            "alt": "EdgeNet 近 30 天按设备统计的流量报表与在线设备管理",
+            "caption": "流量统计与设备管理 — 按终端查看近 30 天用量明细并随时管理在线会话。",
             "width": 2551,
             "height": 1271,
             "orientation": "desktop",
@@ -528,27 +333,179 @@
           },
           {
             "src": "/images/projects/edgenet/portal-support.png",
-            "alt": "EdgeNet 门户内置支持消息与离线 PWA 快捷安装向导",
-            "caption": "内置支持与离线 PWA 引导 — 管理员直连工单消息与跨平台 PWA 桌面快捷方式安装指南。",
+            "alt": "EdgeNet 内置管理员留言面板与桌面快捷方式安装指南",
+            "caption": "内置支持与快捷安装 — 直接向网络管理员发送消息，并提供手机与桌面安装指引。",
             "width": 2481,
             "height": 1244,
             "orientation": "desktop",
             "fit": "cover"
           }
         ],
-        "blueprint": null,
         "description": [
-          "基于 Go 与 React/TypeScript 为资源受限边缘路由器打造的独立网络管理与访问控制平台，集成了强制门户认证、Multi-WAN 与 VPN 编排、实时遥测监控、支持 2FA 的 RBAC 权限体系，以及离线优先的 RTL/LTR 交互界面。"
+          "用户上网登录门户，精细管理每人的流量额度、在线时长与访问权限",
+          "多条宽带线路智能故障切换，并统一管理安全的 VPN 连接",
+          "实时网络状态面板，支持双因素登录并可安装到手机和电脑桌面"
         ],
         "techStack": [
           "Go",
           "React",
-          "TypeScript",
-          "Tailwind CSS",
           "SQLite",
-          "REST & SSE",
-          "WireGuard",
-          "PWA (RTL/LTR)"
+          "WireGuard"
+        ]
+      },
+      {
+        "id": "iot-telemetry",
+        "featured": false,
+        "title": "IoT Elevator Telemetry",
+        "shortTitle": "IoT Elevator Telemetry",
+        "domainLabel": "硬件、物联网与学术研究",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
+        "liveUrl": null,
+        "releaseUrl": null,
+        "repoCtaType": "showcase",
+        "secondaryActionType": "certificate",
+        "secondarySlideIndex": 0,
+        "statusTone": "cyan",
+        "summary": "一套无需改动电梯原有主控板即可远程查看实时运行状态并快速定位故障的监控系统。该方案已作为学术论文被 DSEA 2026 会议录用并发表。",
+        "gallery": [
+          {
+            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
+            "alt": "8 通道光电隔离采集电路与硬件在环仿真原理图",
+            "caption": "光电隔离采集电路 — 非侵入式转换 24V 控制板信号，保障原有电梯电路安全。",
+            "width": 736,
+            "height": 697,
+            "orientation": "desktop",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
+            "alt": "手机监控应用中的电梯设备列表与在线状态",
+            "caption": "设备状态列表 — 一屏查看所有纳管电梯的实时在线情况与健康状态。",
+            "width": 645,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
+            "alt": "实时故障诊断与硬件断连超时提醒界面",
+            "caption": "实时故障诊断 — 同步显示控制板故障代码、排查建议与设备超时告警。",
+            "width": 618,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
+            "alt": "温度阈值配置、通信协议切换与加密备份界面",
+            "caption": "参数设置与安全备份 — 设置机房温度告警线、切换传输协议并导出加密备份。",
+            "width": 629,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
+            "alt": "异常告警通知列表与强光环境高对比度模式",
+            "caption": "现场告警与户外模式 — 支持后台持续提醒，并提供适合强光环境的清晰显示模式。",
+            "width": 620,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
+            "alt": "DSEA 2026 学术会议官方论文录用与报告证书",
+            "caption": "DSEA 2026 官方学术证书 — 已收录于 ISC（05260-86330）并具备官方 DOR 编号。",
+            "width": 1800,
+            "height": 1273,
+            "orientation": "desktop",
+            "fit": "contain"
+          }
+        ],
+        "description": [
+          "通过光电隔离电路在毫秒级安全采集楼层状态与控制板故障信号",
+          "实时将数据推送至服务器，在手机与电脑应用上同步展示运行状态",
+          "自动识别 38 类常见电梯故障，并支持导出加密的本地备份文件"
+        ],
+        "techStack": [
+          "C++ / Arduino",
+          "MQTT",
+          "FastAPI",
+          "Flutter"
+        ]
+      },
+      {
+        "id": "taskflow",
+        "featured": false,
+        "title": "TaskFlow",
+        "shortTitle": "TaskFlow",
+        "domainLabel": "开源移动应用",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
+        "liveUrl": null,
+        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/latest",
+        "repoCtaType": "source",
+        "secondaryActionType": "release",
+        "secondarySlideIndex": null,
+        "statusTone": "gold",
+        "summary": "一款完全离线运行的手机应用，用于日常日程规划、专注计时与个人开销记录。所有数据均加密保存在手机本地，日常使用无需联网也无需注册账号。",
+        "gallery": [
+          {
+            "src": "/images/projects/taskflow/01-dashboard-timeline.png",
+            "alt": "TaskFlow 每日日程首页，展示今日待办、连续打卡与专注入口",
+            "caption": "每日日程面板 — 按时间顺序梳理今日任务、连续打卡天数与一键开启 25 分钟专注。",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/02-task-board.png",
+            "alt": "TaskFlow 任务管理看板，支持状态筛选、优先级与子任务清单",
+            "caption": "任务看板与子清单 — 按完成状态与优先级筛选任务，清晰追踪每个子步骤进度。",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/03-pomodoro-focus.png",
+            "alt": "TaskFlow 番茄钟深度专注倒计时界面",
+            "caption": "深度专注计时器 — 绑定当前待办事项的番茄钟倒计时与每日专注完成度。",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/04-financial-analytics.png",
+            "alt": "TaskFlow 个人开销与月度剩余预算统计界面",
+            "caption": "个人收支记录 — 清晰展示本月剩余预算、每周支出分布与每日消费明细。",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/05-settings-vault.png",
+            "alt": "TaskFlow 系统设置、休假模式、本地备份与离线存储状态界面",
+            "caption": "系统设置与本地备份 — 连续打卡休假保护、数据导入导出与纯离线本地数据库状态。",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
+        ],
+        "description": [
+          "每日时间线、任务清单与番茄钟专注计时器，支持波斯历显示",
+          "简洁记录日常开销，直观查看习惯养成与任务完成进度",
+          "采用手机本地加密保护数据隐私，并以 MIT 开源协议免费公开源码"
+        ],
+        "techStack": [
+          "Flutter",
+          "Dart",
+          "BLoC",
+          "SQLCipher"
         ]
       }
     ]
@@ -557,40 +514,40 @@
     "header": {
       "title": "联系与合作",
       "accentWord": "合作",
-      "subtitle": "欢迎就技术咨询、架构评审或企业级合作项目进行沟通洽谈。"
+      "subtitle": "无论是远程协作、架构咨询，还是探讨新的软件项目，都欢迎通过此表单直接留言。通常在 24 小时内回复。"
     },
     "form": {
       "nameLabel": "姓名",
-      "namePlaceholder": "例如：Mahdi Mohebi Nia",
-      "emailLabel": "电子邮箱",
-      "emailPlaceholder": "name@company.com",
+      "namePlaceholder": "您的姓名",
+      "emailLabel": "邮箱",
+      "emailPlaceholder": "name@example.com",
       "messageLabel": "留言内容",
-      "messagePlaceholder": "关于项目规模、技术诉求或会议议程的详细说明...",
+      "messagePlaceholder": "请简要介绍您的项目需求或希望沟通的内容...",
       "submitBtn": "发送留言",
       "submittingBtn": "正在发送..."
     },
     "validation": {
-      "nameMin": "姓名至少包含 2 个字符。",
-      "nameMax": "姓名不能超过 100 个字符。",
-      "emailValid": "请输入有效的电子邮箱地址。",
-      "messageMin": "留言内容至少需要 10 个字符。",
+      "nameMin": "请输入您的姓名（至少 2 个字符）。",
+      "nameMax": "姓名长度不能超过 100 个字符。",
+      "emailValid": "请输入有效的电子邮箱。",
+      "messageMin": "请输入留言内容（至少 10 个字符）。",
       "messageMax": "留言内容不能超过 500 个字符。"
     },
     "messages": {
-      "success": "您的信息已成功送达，我将尽快回复。",
-      "error": "处理邮件时出现错误，请稍后重试。",
-      "rateLimited": "近期提交次数过多，请稍候几分钟后再试。",
-      "serviceUnavailable": "邮件服务暂时不可用，请稍后再试。",
-      "validationFailed": "请检查标红字段并重新提交。"
+      "success": "您的留言已收到，我会尽快回复您。",
+      "error": "留言发送失败，请稍后再试。",
+      "rateLimited": "近期发送次数过多，请稍等几分钟后再试。",
+      "serviceUnavailable": "留言服务暂时不可用，请稍后再试。",
+      "validationFailed": "请检查表单中提示的字段后再提交。"
     }
   },
   "footer": {
-    "kicker": "LET'S BUILD TOGETHER",
-    "title": "打造世界级软件解决方案",
-    "accentWord": "世界级",
-    "description": "将复杂的商业挑战转化为安全、高扩展且无懈可击的基础设施。我们不仅是编写代码，更是雕琢守护产品未来的可持续架构。",
-    "ctaBtn": "开启技术洽谈",
+    "kicker": "项目协作",
+    "title": "聊聊你的下一个项目",
+    "accentWord": "下一个项目",
+    "description": "无论您需要远程开发支持、架构评审，还是从零构建一套稳定易用的软件系统，欢迎随时联系交流。",
+    "ctaBtn": "发送留言",
     "copyright": "© 2026 Mahdi Mohebi Nia",
-    "tagline": "Engineered with Next.js & Clean Architecture"
+    "tagline": "Next.js · TypeScript · Tailwind CSS"
   }
 }

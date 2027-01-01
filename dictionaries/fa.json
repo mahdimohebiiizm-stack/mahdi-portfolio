@@ -1,176 +1,140 @@
 {
   "seo": {
-    "title": "مهدی محبی نیا | معمار ارشد نرم‌افزار و توسعه‌دهنده فول‌استک"
+    "title": "مهدی محبی‌نیا | مهندس نرم‌افزار و معمار سیستم"
   },
   "navbar": {
     "brand": "M.M.NIA",
     "skills": "مهارت‌ها",
     "projects": "پروژه‌ها",
-    "contact": "تماس با من",
+    "contact": "تماس",
     "allProjects": "همه پروژه‌ها",
-    "liveDemo": "پیش‌نمایش زنده",
-    "sourceCode": "کد منبع (GitHub)",
-    "architectureBtn": "ویترین معماری (GitHub)",
-    "viewDetails": "جزییات"
+    "liveDemo": "دموی زنده وب",
+    "sourceCode": "سورس‌کد در گیت‌هاب",
+    "architectureBtn": "جزئیات در گیت‌هاب",
+    "viewDetails": "جزئیات"
   },
   "hero": {
-    "statusBadge": "آماده همکاری در پروژه‌های سازمانی",
-    "titlePrefix": "معمار نرم‌افزار و ",
-    "titleHighlight": "توسعه‌دهنده فول‌استک",
-    "description": "طراحی و پیاده‌سازی سیستم‌های مقیاس‌پذیر، امن و پرفورمنس‌محور مبتنی بر Clean Architecture، با تمرکز بر اکوسیستم‌های Next.js، NestJS، Go، FastAPI و Flutter در کلاس سازمانی.",
+    "statusBadge": "مهندس نرم‌افزار و معمار سیستم",
+    "titlePrefix": "مهدی ",
+    "titleHighlight": "محبی‌نیا",
+    "description": "سامانه‌های وب چندکاربره، اپلیکیشن‌های موبایل آفلاین و سیستم‌های مانیتورینگ صنعتی طراحی و پیاده‌سازی می‌کنم. هدفم ساخت نرم‌افزارهایی است که زیر فشار واقعی قابل اعتماد بمانند، کار با آن‌ها ساده باشد و نگه‌داری‌شان در بلندمدت بدون دردسر پیش برود.",
     "projectsBtn": "مشاهده پروژه‌ها",
     "resumeBtn": "دانلود رزومه",
     "terminal": {
       "fileName": "architect-profile.ts",
-      "comment": "// Enterprise Software Architect Profile",
+      "comment": "// Software Engineer & Systems Architect",
       "name": "Mahdi Mohebi Nia",
-      "role": "Principal Architect",
-      "mindset": "Clean Architecture & Zero Tech Debt",
-      "statusText": "system initialized"
+      "role": "Systems Architect",
+      "mindset": "Reliable, Simple & Maintainable",
+      "statusText": "ready"
     }
   },
   "mindset": {
-    "sectionTitle": "فلسفه و رویکرد مهندسی",
-    "subtitle": "اصول معماری زیربنایی در طراحی و پیاده‌سازی سیستم‌های مقیاس‌پذیر، تاب‌آور و پایدار",
-    "pillarLabel": "اصل مهندسی",
-    "zeroDebtBadge": "کیفیت و امنیت",
-    "zeroDebtTitle": "Zero Technical Debt",
-    "zeroDebtDesc": "تعهد به معماری تمیز (Clean Architecture)، Type-Safety سخت‌گیرانه، راستی‌آزمایی با تست‌های خودکار و امنیت دفاع در عمق برای خلق سیستم‌های پایدار و بدون بدهی فنی.",
-    "offlineFirstBadge": "پایداری لبه",
-    "offlineFirstTitle": "Offline-First Architecture",
-    "offlineFirstDesc": "طراحی سیستم‌های موبایل و کلاینت تاب‌آور که در شرایط قطع اتصال شبکه بدون اختلال عمل کرده و پس از بازگشت ارتباط، همگام‌سازی قطعی دارند.",
-    "hardwareCloudBadge": "هم‌افزایی End-to-End",
-    "hardwareCloudTitle": "Hardware-to-Cloud Mastery",
-    "hardwareCloudDesc": "تسلط یکپارچه End-to-End از پردازش سیگنال‌های سطح‌پایین سخت‌افزار با C++ و Arduino تا استقرار کانتینری Go، NestJS، FastAPI و Next.js در کلاس سازمانی."
+    "sectionTitle": "رویکرد کار",
+    "subtitle": "سه اصلی که در طراحی و پیاده‌سازی هر پروژه رعایت می‌کنم:",
+    "pillarLabel": "اصل کاری",
+    "zeroDebtBadge": "معماری و دیتابیس",
+    "zeroDebtTitle": "پایداری و امنیت در لایه پایه",
+    "zeroDebtDesc": "قواعد حساس مثل تفکیک اطلاعات مشتریان، جلوگیری از ثبت تکراری و سلامت داده‌های مالی را مستقیم در ساختار دیتابیس و معماری پیاده می‌کنم؛ نه به‌صورت شرط‌هایی که با یک تغییر ساده از کار بیفتند.",
+    "offlineFirstBadge": "کیفیت و پایداری",
+    "offlineFirstTitle": "آزمایش در شرایط واقعی",
+    "offlineFirstDesc": "پیش از تحویل، عملکرد سیستم را زیر فشار هم‌زمان، قطعی اینترنت و سناریوهای خطا بررسی می‌کنم. هر تغییری که وارد نسخه نهایی می‌شود باید از تست‌های خودکار عبور کند.",
+    "hardwareCloudBadge": "سادگی و نگهداری",
+    "hardwareCloudTitle": "سادگی در ظاهر، نظم در کد",
+    "hardwareCloudDesc": "پیچیدگی فنی باید پشت صحنه بماند. محصول نهایی برای کاربر عادی ساده و قابل فهم است و کد آن طوری نوشته می‌شود که در آینده بدون دردسر قابل توسعه و نگهداری باشد."
   },
   "skills": {
     "header": {
-      "title": "تخصص و مهارت‌ها",
-      "accentWord": "مهارت‌ها",
-      "subtitle": "تسلط بر مدرن‌ترین ابزارهای توسعه نرم‌افزار با رویکرد Clean Architecture"
+      "title": "حوزه‌های کار و ابزارها",
+      "accentWord": "ابزارها",
+      "subtitle": "فناوری‌ها و ابزارهایی که در طراحی و اجرای پروژه‌های وب، موبایل، شبکه و سخت‌افزار به کار می‌برم."
     },
     "domains": [
       {
+        "id": "backend-architecture",
+        "title": "بک‌اند و دیتابیس",
+        "description": "طراحی سرویس‌های تحت وب، سیستم‌های چندکاربره و بهینه‌سازی دیتابیس.",
+        "skills": [
+          "TypeScript",
+          "NestJS",
+          "Fastify",
+          "Go",
+          "FastAPI",
+          "PostgreSQL",
+          "Redis",
+          "SQLite",
+          "gRPC"
+        ]
+      },
+      {
         "id": "frontend-uiux",
-        "title": "Frontend & UI/UX",
-        "description": "طراحی رابط‌های کاربری مدرن، بهینه‌سازی پرفورمنس رندرینگ و پیاده‌سازی دیزاین سیستم‌های مقیاس‌پذیر بر پایه استانداردهای روز.",
+        "title": "وب و اپلیکیشن موبایل",
+        "description": "ساخت وب‌سایت‌ها و پنل‌های چندزبانه، و اپلیکیشن‌های موبایل آفلاین‌محور.",
         "skills": [
           "Next.js",
           "React",
-          "TypeScript",
-          "Tailwind v4",
-          "Multi-Locale i18n",
+          "Tailwind CSS",
           "PWA",
-          "UI/UX Design"
-        ]
-      },
-      {
-        "id": "mobile-ecosystem",
-        "title": "Mobile Ecosystem",
-        "description": "توسعه اپلیکیشن‌های چندسکویی با معماری BLoC، عملکرد آفلاین (Offline-First) و مهندسی سیستم‌های مقیاس‌پذیر.",
-        "skills": [
           "Flutter",
           "Dart",
-          "BLoC Pattern",
-          "Offline-First",
-          "SQLite",
-          "Clean Architecture"
-        ]
-      },
-      {
-        "id": "backend-architecture",
-        "title": "Backend & Architecture",
-        "description": "طراحی سرویس‌های با پایداری بالا، دیتابیس‌های رابطه‌ای ایزوله، امنیت Zero-Trust، قفل توزیع‌شده و پایپ‌لاین‌های خودکار CI/CD.",
-        "skills": [
-          "Python",
-          "FastAPI",
-          "NestJS",
-          "Go",
-          "PostgreSQL",
-          "Redis",
-          "gRPC",
-          "Docker",
-          "Clean Architecture",
-          "Zero-Trust / RBAC",
-          "CI/CD"
+          "BLoC",
+          "SQLCipher"
         ]
       },
       {
         "id": "hardware-iot",
-        "title": "Hardware & IoT",
-        "description": "مهندسی سیستم‌های امبدد، برنامه‌نویسی میکروکنترلرها، رایانش لبه‌ای (Edge Computing)، سیستم‌های مسیریابی و پروتکل‌های تله‌متری بی‌درنگ.",
+        "title": "زیرساخت، شبکه و سخت‌افزار",
+        "description": "استقرار امن با کانتینر، پایش سرویس‌ها، مدیریت شبکه و اینترنت اشیا.",
         "skills": [
-          "C++",
-          "Arduino",
-          "ESP32",
-          "MQTT & WebSockets",
-          "Proteus VSM",
-          "Edge Computing",
-          "Network OS & Routing",
-          "Sensors & Telemetry"
+          "Docker",
+          "Nginx",
+          "Linux",
+          "GitHub Actions",
+          "k6",
+          "WireGuard",
+          "C++ / Arduino",
+          "MQTT"
         ]
       }
     ]
   },
   "projects": {
     "header": {
-      "title": "پروژه‌های برجسته",
-      "accentWord": "برجسته",
-      "subtitle": "معماری‌های سازمانی ممیزی‌شده، دستیار هوشمند حاکمیتی، پژوهش‌های منتشرشده IoT و سامانه‌های تاب‌آور لبه"
+      "title": "پروژه‌های منتخب",
+      "accentWord": "منتخب",
+      "subtitle": "پنج سامانه واقعی در حوزه‌های وب سازمانی، عملیات میدانی، مدیریت شبکه، اینترنت اشیا و موبایل متن‌باز."
     },
-    "flagshipLabel": "پروژه شاخص پرچم‌دار",
-    "sourceCode": "کد منبع (GitHub)",
-    "showcaseBtn": "ویترین معماری (GitHub)",
-    "liveDemo": "پیش‌نمایش زنده",
-    "releaseBtn": "دانلود نسخه v1.0.0",
-    "inspectGalleryBtn": "مشاهده گالری رابط کاربری",
-    "dseaCertBtn": "گالری و گواهی DSEA 2026",
-    "walkthroughBtn": "درخواست جلسه فنی و دمو",
-    "previewUi": "بزرگ‌نمایی پیش‌نمایش رابط کاربری",
+    "sourceCode": "سورس‌کد در گیت‌هاب",
+    "showcaseBtn": "جزئیات در گیت‌هاب",
+    "liveDemo": "دموی زنده وب",
+    "releaseBtn": "دانلود اپلیکیشن",
+    "inspectGalleryBtn": "مشاهده تصاویر",
+    "dseaCertBtn": "تصاویر و گواهی مقاله",
+    "walkthroughBtn": "درخواست توضیحات",
+    "previewUi": "مشاهده تصاویر محصول",
     "closePreview": "بستن پیش‌نمایش",
-    "prevSlide": "اسلاید قبلی",
-    "nextSlide": "اسلاید بعدی",
-    "blueprintBadge": "معماری و مشخصات فنی",
+    "prevSlide": "تصویر قبلی",
+    "nextSlide": "تصویر بعدی",
     "items": [
       {
         "id": "meridian",
         "featured": true,
-        "title": "Meridian — سیستم‌عامل رزرواسیون سازمانی چندمستأجری و دستیار هوش مصنوعی حاکمیتی",
+        "title": "Meridian",
         "shortTitle": "Meridian",
-        "domainLabel": "SaaS چندمستأجری و AI حاکمیتی",
-        "role": "معمار ارشد سیستم‌ها و راهبر فول‌استک",
-        "organization": "پلتفرم سازمانی SaaS (v4.1.0)",
+        "domainLabel": "پلتفرم تحت وب سازمانی",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/meridian-architecture",
         "liveUrl": null,
         "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "gallery",
         "secondarySlideIndex": 0,
-        "statusBadge": "پرچم‌دار سازمانی · هسته تجاری خصوصی",
         "statusTone": "gold",
-        "kpis": [
-          {
-            "value": "55 FORCE RLS",
-            "label": "61 جدول · 23 مایگریشن"
-          },
-          {
-            "value": "384 Tests",
-            "label": "137 فایل · CodeQL صفر خطا"
-          },
-          {
-            "value": "337× Write p95",
-            "label": "k6 خواندن 6.89ms · صفر نشت"
-          },
-          {
-            "value": "403 Checks",
-            "label": "OpenAPI 3.3 (157) · بکاپ AEAD S3"
-          }
-        ],
+        "summary": "یک سامانه تحت وب برای کلینیک‌ها و کسب‌وکارهای خدماتی که می‌خواهند نوبت‌دهی، امور مالی و ارتباط با مشتریان خود را یک‌جا مدیریت کنند. چندین مجموعه می‌توانند هم‌زمان روی این سیستم کار کنند، در حالی که اطلاعات و حساب‌های هر مجموعه کاملاً از بقیه جدا و محفوظ می‌ماند.",
         "gallery": [
           {
             "src": "/images/projects/meridian/01-public-booking-portal.png",
-            "alt": "نمای دسکتاپ پورتال رزرواسیون اختصاصی Meridian با گردش کار چندمرحله‌ای و تقویم جلالی",
-            "caption": "پورتال رزرواسیون White-Label (1440×900) — انتخاب چندمرحله‌ای خدمات، محاسبه بیعانه و زمان‌بندی دوزبانه جلالی و میلادی.",
+            "alt": "نمای دسکتاپ پورتال نوبت‌دهی آنلاین Meridian با تقویم شمسی و میلادی",
+            "caption": "پورتال نوبت‌دهی مشتریان — انتخاب مرحله‌به‌مرحله خدمات، محاسبه بیعانه و تقویم دوزبانه شمسی و میلادی.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -178,8 +142,8 @@
           },
           {
             "src": "/images/projects/meridian/02-operational-timeline.png",
-            "alt": "تایم‌لاین عملیاتی رزرواسیون چندمتخصصی و ثبت نوبت حضوری در Meridian",
-            "caption": "تایم‌لاین عملیاتی نوبت‌ها — نمای روزانه و هفتگی چندمتخصصی، ثبت سریع نوبت حضوری و جلوگیری قطعی از تداخل زمانی.",
+            "alt": "تایم‌لاین عملیاتی مدیریت نوبت‌ها و ثبت مراجعین حضوری در Meridian",
+            "caption": "تایم‌لاین روزانه و هفتگی — مدیریت هم‌زمان برنامه چند متخصص، ثبت مراجعه‌کننده حضوری و جلوگیری از تداخل نوبت‌ها.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -187,8 +151,8 @@
           },
           {
             "src": "/images/projects/meridian/03-governed-ai-copilot.png",
-            "alt": "پنل دستیار هوشمند حاکمیتی Meridian شامل تحلیل شفاف ریسک عدم حضور و کنترل بودجه FinOps",
-            "caption": "دستیار هوش مصنوعی حاکمیتی — RAG ایزوله‌شده با pg_trgm و RLS، حذف PII پیش از ارسال، تحلیل شفاف ریسک عدم حضور و قفل بودجه FinOps.",
+            "alt": "پنل دستیار هوشمند داخلی Meridian برای پشتیبانی و کنترل هزینه‌ها",
+            "caption": "دستیار هوشمند تیم پشتیبانی — پاسخ‌گویی بر اساس داده‌های هر مجموعه، تخمین احتمال عدم حضور و سقف مصرف ماهانه.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -196,8 +160,8 @@
           },
           {
             "src": "/images/projects/meridian/04-financial-reports.png",
-            "alt": "گزارش‌های مالی چندارزی مبتنی بر دفترکل تغییرناپذیر در Meridian",
-            "caption": "گزارش‌های مالی چندارزی تغییرناپذیر — نمودارهای درآمدی بر پایه MoneyAmount از نوع bigint بدون خطای اعشار و نمای mv_daily_tenant_metrics.",
+            "alt": "داشبورد گزارش‌های مالی و دفتر ثبت تراکنش‌ها در Meridian",
+            "caption": "گزارش‌های مالی شفاف — مرور درآمدهای روزانه، وضعیت تسویه‌ها و سابقه کامل تراکنش‌های هر مجموعه.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -205,8 +169,8 @@
           },
           {
             "src": "/images/projects/meridian/05-enterprise-settings-vault.png",
-            "alt": "تنظیمات سازمانی Meridian شامل گاوصندوق AES-256-GCM، احراز هویت TOTP و وب‌هوک‌های امن",
-            "caption": "تنظیمات امنیتی و گاوصندوق — مخزن کلیدهای Write-Only با AES-256-GCM، احراز هویت دوعاملی TOTP و وب‌هوک‌های محافظت‌شده با SSRF Guard.",
+            "alt": "صفحه تنظیمات امنیتی، ورود دو مرحله‌ای و مدیریت کلیدها در Meridian",
+            "caption": "تنظیمات امنیتی مجموعه — مدیریت کلیدهای ارتباطی رمزنگاری‌شده، ورود دومرحله‌ای و وب‌هوک‌های خروجی.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -214,8 +178,8 @@
           },
           {
             "src": "/images/projects/meridian/06-super-admin-plane.png",
-            "alt": "کنسول ایزوله سوپرادمین SaaS در Meridian شامل نمای FinOps و ممیزی سراسری",
-            "caption": "کنترل‌پلین ایزوله سوپرادمین — لایه مجزای JWT و کوکی برای پایش درآمد FinOps، مدیریت پلن مستأجران و لاگ‌های ممیزی تغییرناپذیر.",
+            "alt": "پنل مدیریت مرکزی مجموعه‌ها و اشتراک‌ها در Meridian",
+            "caption": "پنل مدیریت مرکزی پلتفرم — نظارت بر وضعیت اشتراک مجموعه‌ها، مصرف منابع و گزارش‌های ممیزی.",
             "width": 1440,
             "height": 900,
             "orientation": "desktop",
@@ -223,53 +187,45 @@
           },
           {
             "src": "/images/projects/meridian/01b-public-booking-mobile-rtl.png",
-            "alt": "نمای موبایل RTL پورتال رزرواسیون Meridian در عرض 360 پیکسل",
-            "caption": "اپلیکیشن PWA موبایل RTL (360×800) — بدون سرریز افقی، دارای Nonce CSP اختصاصی به ازای هر درخواست و صفر ذخیره در مرورگر.",
+            "alt": "نمای موبایل فارسی پورتال نوبت‌دهی Meridian",
+            "caption": "نسخه موبایل نوبت‌دهی — طراحی راست‌به‌چپ روان برای رزرو سریع نوبت روی گوشی‌های همراه.",
             "width": 360,
             "height": 800,
             "orientation": "mobile",
             "fit": "contain"
           }
         ],
-        "blueprint": null,
         "description": [
-          "نسخه v4.1.0 سیستم‌عامل رزرواسیون سازمانی چندمستأجری و دستیار هوش مصنوعی حاکمیتی در مونوریپوی سخت‌گیرانه TypeScript با NestJS 11، Fastify 5، Next.js 15، React 19، PostgreSQL 16، PgBouncer، Redis 7 و Nginx TLS 1.3 همراه با رابط سه‌زبانه fa/en/ar استاندارد WCAG 2.2 AA.",
-          "ایزولاسیون fail-closed روی 61 جدول شامل 55 جدول FORCE RLS و 6 جدول کنترل‌پلین، 23 مایگریشن Pure-LF، تعداد 10 تریگر تغییرناپذیری SQLSTATE 55000، تعداد 2 قید btree_gist ضد رزرو مضاعف و قرارداد OpenAPI 3.3.0 با 145 مسیر عمومی، 157 مسیر کل و 173 عملیات.",
-          "احراز هویت Enterprise OIDC SSO با بستن 7/7 یافته Red-Team و Partner API Keys، دستیار AI حاکمیتی با RAG ایزوله pg_trgm و قفل بودجه pg_advisory_xact_lock، اثبات زنده k6 با p95 خواندن 6.89ms، صفر نشت و بهبود 337× در p95 نوشتن، تمرین زنده DR با برابری MD5 در 18/18 جدول، کیت لانچ v4.1.0 با 403 چک زیرساخت، Alertmanager دوکاناله روی tmpfs و بکاپ 3-2-1-1-0 با AES-256-GCM دوگانه S3 به همراه 137 فایل تست و 384 تست خودکار با CI و CodeQL SAST سبز."
+          "زمان‌بندی دقیق نوبت‌ها بدون تداخل، همراه با ثبت شفاف و قابل پیگیری تراکنش‌های مالی",
+          "دستیار هوشمند داخلی برای کمک به تیم پشتیبانی با کنترل دقیق هزینه‌ها",
+          "رابط سه‌زبانه (فارسی، انگلیسی و عربی)، ورود سازمانی و بکاپ‌گیری رمزنگاری‌شده"
         ],
         "techStack": [
-          "NestJS 11",
-          "Fastify 5",
-          "Next.js 15",
-          "React 19",
-          "PostgreSQL 16",
-          "PgBouncer",
-          "Redis 7",
-          "Nginx TLS 1.3"
+          "NestJS",
+          "Next.js",
+          "PostgreSQL",
+          "Redis"
         ]
       },
       {
         "id": "elevator-ecosystem",
         "featured": false,
-        "title": "Elevator Ecosystem Monorepo",
-        "shortTitle": "اکوسیستم آسانرو",
-        "domainLabel": "ERP سازمانی و تجارت الکترونیک",
-        "role": "Lead Full-Stack Developer & System Architect",
-        "organization": "Commercial Monorepo (v1.1.0)",
+        "title": "Elevator Ecosystem",
+        "shortTitle": "Elevator Ecosystem",
+        "domainLabel": "سامانه فروش، خدمات و موبایل",
         "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-ecosystem",
         "liveUrl": "https://web-portal-ivory-nine.vercel.app/",
         "releaseUrl": null,
         "repoCtaType": "showcase",
         "secondaryActionType": "live",
         "secondarySlideIndex": null,
-        "statusBadge": "پروداکشن · هسته تجاری خصوصی",
         "statusTone": "emerald",
-        "kpis": [],
+        "summary": "مجموعه‌ای از نرم‌افزارهای وب و موبایل برای شرکت‌های فروش قطعات و نگهداری آسانسور. مشتری‌ها از طریق وب‌سایت و پیام‌رسان‌ها سفارش می‌دهند و تکنسین‌ها حتی در مکان‌های بدون آنتن، گزارش سرویس و بازدید خود را با اپلیکیشن موبایل ثبت می‌کنند.",
         "gallery": [
           {
             "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
-            "alt": "نمای صفحه اصلی پورتال وب اکوسیستم آسانرو شامل قراردادهای سرویس و خدمات مهندسی",
-            "caption": "پورتال وب تجاری Next.js 14 — معرفی قراردادهای سرویس و نگهداری شبانه‌روزی و کاتالوگ تخصصی قطعات آسانسور.",
+            "alt": "صفحه اصلی وب‌سایت فروش قطعات و قراردادهای سرویس آسانسور",
+            "caption": "وب‌سایت فروش و خدمات — معرفی قراردادهای سرویس دوره‌ای و کاتالوگ قطعات آسانسور.",
             "width": 1440,
             "height": 914,
             "orientation": "desktop",
@@ -277,8 +233,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/01-web-admin-orders.png",
-            "alt": "صفحه مدیریت سفارش‌ها در پنل ERP با گردش کار ۴ مرحله‌ای و فاکتور ریزقطعات",
-            "caption": "چرخه مدیریت سفارش‌های ERP — گام‌شمار ۴ مرحله‌ای، فاکتور تفکیکی قطعات و یکپارچه‌سازی پرداخت ZarinPal v4.",
+            "alt": "پنل مدیریت سفارش‌ها و صدور فاکتور قطعات در سامانه وب",
+            "caption": "مدیریت سفارش‌ها — پیگیری مراحل آماده‌سازی سفارش، فاکتور ریزقطعات و وضعیت پرداخت آنلاین.",
             "width": 1440,
             "height": 1225,
             "orientation": "desktop",
@@ -286,8 +242,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/05-web-admin-command-center.png",
-            "alt": "مرکز فرماندهی ERP و CRM با شاخص‌های کلیدی عملکرد لحظه‌ای",
-            "caption": "مرکز فرماندهی ERP و CRM — پایش شاخص‌های کلیدی عملیات، وضعیت قراردادها و دسترسی سریع اعزام نیرو.",
+            "alt": "داشبورد مدیریتی قراردادها، سرویس‌ها و اعزام تکنسین",
+            "caption": "داشبورد مدیریت عملیات — نمای کلی قراردادهای فعال، وضعیت سرویس‌ها و هماهنگی اعزام نیرو.",
             "width": 1440,
             "height": 1223,
             "orientation": "desktop",
@@ -295,8 +251,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/03-mobile-admin-panel.png",
-            "alt": "پنل مدیریت موبایل Flutter با کنترل دسترسی RBAC برای پرسنل، ساختمان‌ها و قراردادها",
-            "caption": "هاب مدیریت موبایل Flutter — محیط ADMIN مبتنی بر RBAC و بوت‌استرپ متغیرمحیطی برای مدیریت پرسنل، ساختمان‌ها و قراردادها.",
+            "alt": "پنل مدیریت موبایل برای تعریف ساختمان‌ها، قراردادها و پرسنل",
+            "caption": "پنل مدیریت روی موبایل — مدیریت دسترسی پرسنل، پرونده ساختمان‌ها و قراردادهای نگهداری.",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
@@ -304,8 +260,8 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/04-mobile-technician-workbench.png",
-            "alt": "میز کار تکنسین میدانی در اپلیکیشن Flutter با اسکن QR کابین و شمارنده همگام‌سازی آفلاین",
-            "caption": "میز کار تکنسین Offline-First — لیست ماموریت‌های روزانه، اسکن QR کابین، اعزام اضطراری و شمارنده صف همگام‌سازی آفلاین.",
+            "alt": "اپلیکیشن موبایل تکنسین آسانسور با اسکن کد کابین و ثبت آفلاین گزارش",
+            "caption": "اپلیکیشن تکنسین میدانی — فهرست بازدیدهای روزانه، اسکن QR کابین و صف ارسال خودکار گزارش‌های آفلاین.",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
@@ -313,196 +269,45 @@
           },
           {
             "src": "/images/projects/elevator-ecosystem/06-mobile-finance-dashboard.png",
-            "alt": "داشبورد مالی موبایل شامل دفتر مطالبات قراردادها و شاخص درآمد ۳۰ روزه",
-            "caption": "داشبورد مالی و دفتر مطالبات — تحلیل درآمد ۳۰ روزه، پیگیری مطالبات قراردادهای سرویس و ثبت سریع پرداخت‌ها.",
+            "alt": "داشبورد مالی موبایل برای پیگیری مطالبات قراردادها و پرداخت‌ها",
+            "caption": "نمای مالی و مطالبات — مرور درآمد ماهانه، وضعیت تسویه قراردادها و ثبت سریع پرداخت.",
             "width": 460,
             "height": 956,
             "orientation": "mobile",
             "fit": "contain"
           }
         ],
-        "blueprint": null,
         "description": [
-          "مونوریپوی تجاری چندزبانه یکپارچه‌کننده پورتال وب Next.js 14، اپلیکیشن موبایل Offline-First با Flutter برای تکنسین‌های میدانی، هسته ERP با FastAPI و سرویس ربات Telegram/Bale.",
-          "معماری ایزوله Dual-DB روی PostgreSQL 16 با دو پایگاه‌داده مجزای elevator_db و shopbot_db، صفر کوئری بین‌دیتابیسی و 17 مایگریشن Alembic؛ متصل‌شده از طریق پل Zero-Trust S2S REST Bridge با همگام‌سازی پرسنل مبتنی بر bcrypt، مقایسه امن hmac.compare_digest و بوت‌استرپ ادمین از محیط.",
-          "تاب‌آوری هم‌زمانی بالا با قفل توزیع‌شده Redis 7 Redlock مبتنی بر اسکریپت اتمیک Lua، الگوی Transactional Outbox با قفل ردیفی SKIP LOCKED، مجموعاً 83+ اندپوینت REST به همراه 2 سرویس gRPC و 40 فایل تست خودکار شامل 146 کیس تست."
+          "فروشگاه آنلاین قطعات و پنل مدیریت سفارش‌ها، انبار و قراردادهای سرویس",
+          "اپلیکیشن موبایل آفلاین برای تکنسین‌های میدانی با همگام‌سازی خودکار پس از اتصال",
+          "جداسازی کامل بخش فروش از هسته مدیریتی برای پایداری و امنیت بیشتر"
         ],
         "techStack": [
-          "Next.js 14",
           "FastAPI",
+          "Next.js",
           "Flutter",
-          "PostgreSQL 16",
-          "Redis 7",
-          "gRPC",
-          "Zero-Trust S2S"
-        ]
-      },
-      {
-        "id": "elevator-iot-telemetry",
-        "featured": false,
-        "title": "IoT Elevator Telemetry",
-        "shortTitle": "تله‌متری IoT آسانسور",
-        "domainLabel": "پژوهش DSEA 2026 و IoT",
-        "role": "Hardware & IoT Systems Engineer",
-        "organization": "DSEA 2026 • Hardware-to-Cloud",
-        "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
-        "liveUrl": null,
-        "releaseUrl": null,
-        "repoCtaType": "showcase",
-        "secondaryActionType": "certificate",
-        "secondarySlideIndex": 5,
-        "statusBadge": "پژوهش DSEA 2026 · هسته تجاری خصوصی",
-        "statusTone": "cyan",
-        "kpis": [],
-        "gallery": [
-          {
-            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
-            "alt": "شماتیک سخت‌افزار در حلقه Proteus VSM با ایزولاسیون گالوانیک ۸کاناله PC817 و اسنیفر Arduino UNO",
-            "caption": "شماتیک HIL در Proteus VSM — ایزولاسیون گالوانیک غیرتهاجمی ۸کاناله PC817 (تبدیل 24V به 5V)، تغذیه LM7805، اسنیفر Arduino UNO و حسگر DHT11.",
-            "width": 736,
-            "height": 697,
-            "orientation": "desktop",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
-            "alt": "نمای ناوگان دستگاه‌ها در کلاینت موبایل Flutter با تم تاریک NOC و وضعیت MQTT",
-            "caption": "نمای ناوگان Dark NOC در Flutter — شاخص‌های سلامت آسانسورها، فیلترهای وضعیت و پایش زنده اتصال استخر MQTT/TLS.",
-            "width": 645,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
-            "alt": "داشبورد موبایل در وضعیت تشخیص تایم‌اوت سخت‌افزار Watchdog",
-            "caption": "تایمر نگهبان عملیاتی (Watchdog) — تشخیص خودکار HARDWARE TIMEOUT، نمایشگر کد خطای ۷-سگمنت و راهنمای عیب‌یابی فارسی.",
-            "width": 618,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
-            "alt": "تنظیمات آستانه دمایی، انتخاب پروتکل MQTT/WebSocket و گاوصندوق رمزنگاری‌شده .iotbak",
-            "caption": "سوییچ پروتکل و گاوصندوق رمزنگاری‌شده — تنظیم آستانه دما، انتخاب MQTT/WebSocket و پشتیبان امن .iotbak با PBKDF2 و AES-256-HMAC.",
-            "width": 629,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
-            "alt": "صفحه اعلان‌های موبایل شامل پایش پس‌زمینه، حالت فضای باز و بنر زنده Watchdog",
-            "caption": "عملیات میدانی و هشداردهی — پایش پس‌زمینه، حالت پُرکنتراست فضای باز (Outdoor Mode) و بنر زنده اعلان Watchdog.",
-            "width": 620,
-            "height": 1280,
-            "orientation": "mobile",
-            "fit": "contain"
-          },
-          {
-            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
-            "alt": "گواهی رسمی ارائه مقاله در کنفرانس بین‌المللی DSEA 2026 با شناسه ISC و DOR",
-            "caption": "گواهی رسمی کنفرانس DSEA 2026 — پژوهش منتشرشده و ثبت‌شده در ISC با مجوز 05260-86330 و شناسه DOR تاییدشده.",
-            "width": 1800,
-            "height": 1273,
-            "orientation": "desktop",
-            "fit": "contain"
-          }
-        ],
-        "blueprint": null,
-        "description": [
-          "معماری تله‌متری Hardware-to-Cloud منتشرشده در کنفرانس DSEA 2026 با ایزولاسیون گالوانیک ۸کاناله PC817، رمزگشایی بیتی C++ در Arduino با تاخیر زیر 2 ms و نرخ خطای 0%، تله‌متری WebSocket محلی 15–45 ms در HIL و انتقال دوپروتکله MQTT/TLS.",
-          "استک کانتینری لبه متشکل از Mosquitto، FastAPI و Nginx غیرریشه‌ای در کنار کلاینت Flutter 3 با فرهنگ 38 کد خطا، Watchdog تولیدی 30 s و روتین‌های (Non-blocking I/O).",
-          "گاوصندوق پشتیبان Encrypt-then-MAC با فرمت .iotbak مبتنی بر PBKDF2-100k، AES-256-CBC و HMAC-SHA256 به همراه راستی‌آزمایی سخت‌افزار در حلقه در محیط Proteus VSM."
-        ],
-        "techStack": [
-          "C++",
-          "Arduino",
-          "Flutter",
-          "MQTT / TLS",
-          "WebSockets",
-          "Proteus VSM"
-        ]
-      },
-      {
-        "id": "taskflow-app",
-        "featured": false,
-        "title": "TaskFlow Workspace",
-        "shortTitle": "TaskFlow Workspace",
-        "domainLabel": "اپلیکیشن متن‌باز Offline-First",
-        "role": "Mobile Application Architect",
-        "organization": "Open-Source Productivity App (v1.0.0)",
-        "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
-        "liveUrl": null,
-        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/tag/v1.0.0",
-        "repoCtaType": "source",
-        "secondaryActionType": "release",
-        "secondarySlideIndex": null,
-        "statusBadge": "متن‌باز · آفلاین‌فرست",
-        "statusTone": "gold",
-        "kpis": [],
-        "gallery": [],
-        "blueprint": {
-          "heading": "بلوپرینت معماری تمیز TaskFlow",
-          "tag": "CLEAN ARCH · SQLCIPHER",
-          "layers": [
-            {
-              "name": "Presentation",
-              "detail": "Flutter UI · BLoC"
-            },
-            {
-              "name": "Domain",
-              "detail": "UseCases · GetIt DI"
-            },
-            {
-              "name": "Data Layer",
-              "detail": "SQLCipher AES-256 · KeyStore"
-            }
-          ],
-          "metrics": [
-            "SQLCipher AES-256",
-            "Hardware KeyStore",
-            "119 Dart Tests"
-          ]
-        },
-        "description": [
-          "اپلیکیشن موبایل Offline-First مدیریت هوشمند وظایف مبتنی بر Flutter و Dart با معماری سخت‌گیرانه Clean Architecture، مدیریت وضعیت BLoC و تزریق وابستگی GetIt DI.",
-          "ماندگاری محلی ACID ایمن‌شده با رمزنگاری SQLCipher AES-256 در حالت سکون و مدیریت کلید مبتنی بر Android KeyStore و iOS Keychain.",
-          "راستی‌آزمایی‌شده با 33 فایل تست و 119 تست خودکار Dart؛ بدون وابستگی به تاخیر ابری، همراه با انتشار APK نسخه v1.0.0 و اجرای روان 60 FPS."
-        ],
-        "techStack": [
-          "Flutter",
-          "Dart",
-          "BLoC Pattern",
-          "SQLCipher AES-256",
-          "Hardware KeyStore",
-          "GetIt DI",
-          "Clean Architecture"
+          "PostgreSQL"
         ]
       },
       {
         "id": "edgenet-platform",
         "featured": false,
-        "title": "EdgeNet — سامانه یکپارچه مدیریت شبکه، کنترل دسترسی و ارکستراسیون چند-WAN",
+        "title": "EdgeNet",
         "shortTitle": "EdgeNet",
-        "domainLabel": "شبکه لبه و ارکستراسیون چند-WAN",
-        "role": "معمار ارشد سیستم‌ها و توسعه‌دهنده فول‌استک",
-        "organization": "پلتفرم مدیریت شبکه لبه",
+        "domainLabel": "مدیریت شبکه و دسترسی کاربران",
         "githubUrl": null,
         "liveUrl": null,
         "releaseUrl": null,
-        "repoCtaType": "none",
-        "secondaryActionType": "walkthrough",
-        "secondarySlideIndex": null,
-        "statusBadge": "عملیاتی · هسته تجاری خصوصی",
+        "repoCtaType": "contact",
+        "secondaryActionType": "gallery",
+        "secondarySlideIndex": 0,
         "statusTone": "emerald",
-        "kpis": [],
+        "summary": "یک پنل تحت وب سبک برای مدیریت اینترنت، سهمیه کاربران و چندین خط اتصال هم‌زمان روی تجهیزات شبکه. این سامانه طوری طراحی شده که با حداقل مصرف حافظه روی سخت‌افزارهای کوچک به‌صورت پایدار و تمام‌وقت کار کند.",
         "gallery": [
           {
             "src": "/images/projects/edgenet/admin-overview.png",
-            "alt": "نمای کلی داشبورد مدیریت EdgeNet شامل وضعیت سلامت لینک‌های چند-WAN، پورت‌های شبکه و تله‌متری لحظه‌ای",
-            "caption": "نمای کلی پنل مدیریت — امتیاز سلامت شبکه، وضعیت پورت‌های اترنت، پایش لینک اصلی و پشتیبان چند-WAN و کنترل‌های بی‌سیم.",
+            "alt": "داشبورد مدیریت شبکه EdgeNet با وضعیت خطوط اینترنت و پورت‌های سخت‌افزار",
+            "caption": "داشبورد مدیر شبکه — نمایش زنده سلامت خطوط اینترنت، وضعیت پورت‌ها و مصرف منابع سیستم.",
             "width": 2545,
             "height": 1279,
             "orientation": "desktop",
@@ -510,8 +315,8 @@
           },
           {
             "src": "/images/projects/edgenet/portal-home.png",
-            "alt": "صفحه اصلی پورتال کاربران EdgeNet شامل سهمیه حجم، انتخاب مسیر چند-WAN و کلید VPN",
-            "caption": "پورتال احراز هویت و کنترل کاربران — نمایش سهمیه مصرف، سرعت لحظه‌ای، انتخاب مسیر چند-WAN و سوییچ تونل امن VPN.",
+            "alt": "صفحه کاربری EdgeNet برای مشاهده سهمیه باقی‌مانده و انتخاب مسیر اتصال",
+            "caption": "پنل کاربری اینترنت — مشاهده حجم باقی‌مانده، سرعت لحظه‌ای، انتخاب خط اتصال و کلید ارتباط امن VPN.",
             "width": 2559,
             "height": 1064,
             "orientation": "desktop",
@@ -519,8 +324,8 @@
           },
           {
             "src": "/images/projects/edgenet/portal-usage.png",
-            "alt": "نمای تحلیل مصرف ۳۰ روزه به تفکیک دستگاه و نمودار ترافیک لحظه‌ای در EdgeNet",
-            "caption": "تحلیل مصرف و مدیریت نشست‌ها — تفکیک مصرف ۳۰ روزه به تفکیک هر دستگاه، نمودار زمانی ترافیک و قطع فوری دسترسی نشست‌ها.",
+            "alt": "گزارش مصرف ۳۰ روزه کاربران به تفکیک دستگاه‌ها در EdgeNet",
+            "caption": "گزارش مصرف و نشست‌ها — نمودار مصرف ۳۰ روزه به تفکیک هر دستگاه و امکان مدیریت دستگاه‌های متصل.",
             "width": 2551,
             "height": 1271,
             "orientation": "desktop",
@@ -528,69 +333,221 @@
           },
           {
             "src": "/images/projects/edgenet/portal-support.png",
-            "alt": "بخش پشتیبانی درون‌پورتالی و راهنمای نصب سریع PWA در EdgeNet",
-            "caption": "پشتیبانی و نصب آفلاین PWA — ارسال پیام مستقیم به مدیر شبکه و راهنمای افزودن میانبر PWA روی اندروید، iOS و دسکتاپ.",
+            "alt": "بخش پیام به مدیر شبکه و راهنمای نصب وب‌اپلیکیشن EdgeNet",
+            "caption": "پشتیبانی و نصب سریع — ارتباط مستقیم با مدیر شبکه و راهنمای نصب میانبر برنامه روی گوشی و دسکتاپ.",
             "width": 2481,
             "height": 1244,
             "orientation": "desktop",
             "fit": "cover"
           }
         ],
-        "blueprint": null,
         "description": [
-          "سامانه یکپارچه مدیریت شبکه و کنترل دسترسی تحت وب با Go و React/TypeScript برای تجهیزات لبه شبکه با منابع محدود؛ شامل پورتال احراز هویت و مدیریت سهمیه، ارکستراسیون چند-WAN و VPN، داشبوردهای پایش لحظه‌ای، کنترل دسترسی (RBAC) و 2FA و رابط کاربری آفلاین (RTL/LTR)."
+          "صفحه ورود کاربران و مدیریت دقیق حجم، زمان و سطح دسترسی هر نفر",
+          "جابه‌جایی هوشمند بین چند خط اینترنت و مدیریت ارتباطات امن VPN",
+          "داشبورد زنده وضعیت شبکه با ورود دومرحله‌ای و قابلیت نصب روی موبایل و دسکتاپ"
         ],
         "techStack": [
           "Go",
           "React",
-          "TypeScript",
-          "Tailwind CSS",
           "SQLite",
-          "REST & SSE",
-          "WireGuard",
-          "PWA (RTL/LTR)"
+          "WireGuard"
+        ]
+      },
+      {
+        "id": "iot-telemetry",
+        "featured": false,
+        "title": "IoT Elevator Telemetry",
+        "shortTitle": "IoT Elevator Telemetry",
+        "domainLabel": "سخت‌افزار، اینترنت اشیا و پژوهش",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry",
+        "liveUrl": null,
+        "releaseUrl": null,
+        "repoCtaType": "showcase",
+        "secondaryActionType": "certificate",
+        "secondarySlideIndex": 0,
+        "statusTone": "cyan",
+        "summary": "سیستمی برای مشاهده وضعیت لحظه‌ای آسانسور و تشخیص سریع خطاها از راه دور، بدون اینکه کوچک‌ترین تغییری در تابلوفرمان اصلی ایجاد شود. این طرح به‌عنوان مقاله علمی در کنفرانس DSEA 2026 پذیرفته و منتشر شده است.",
+        "gallery": [
+          {
+            "src": "/images/projects/iot-telemetry/01-proteus-hil-schematic.png",
+            "alt": "مدار ایزولاسیون نوری ۸ کاناله و شبیه‌سازی سخت‌افزار در حلقه آسانسور",
+            "caption": "مدار نمونه‌برداری ایزوله — جداسازی نوری سیگنال‌های ۲۴ ولت تابلوفرمان و پردازش لحظه‌ای با میکروکنترلر.",
+            "width": 736,
+            "height": 697,
+            "orientation": "desktop",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/02-mobile-devices-fleet.jpg",
+            "alt": "فهرست آسانسورهای تحت پوشش و وضعیت اتصال در اپلیکیشن موبایل",
+            "caption": "نمای کلی دستگاه‌ها — مشاهده وضعیت آنلاین بودن و سلامت آسانسورهای تحت پوشش در یک نگاه.",
+            "width": 645,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/03-mobile-dashboard-watchdog.jpg",
+            "alt": "صفحه عیب‌یابی زنده و هشدار قطع ارتباط سخت‌افزار در اپلیکیشن موبایل",
+            "caption": "عیب‌یابی و پایش زنده — نمایش کد خطای تابلوفرمان، راهنمای رفع ایراد و تشخیص فوری قطع ارتباط.",
+            "width": 618,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/04-mobile-settings-vault.jpg",
+            "alt": "تنظیمات هشدار دما، پروتکل ارتباطی و فایل پشتیبان رمزنگاری‌شده",
+            "caption": "تنظیمات و پشتیبان‌گیری امن — تعیین سقف دمای موتورخانه، انتخاب پروتکل ارتباطی و ذخیره فایل پشتیبان رمزنگاری‌شده.",
+            "width": 629,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/05-mobile-alerts-and-modes.jpg",
+            "alt": "صفحه هشدارهای فوری و حالت نمایش پرکنتراست برای محیط‌های پرنور",
+            "caption": "اعلان‌ها و کار در محیط واقعی — پایش پس‌زمینه، اعلان فوری خرابی و حالت نمایش خوانا در نور محیط.",
+            "width": 620,
+            "height": 1280,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/iot-telemetry/dsea-2026-certificate.png",
+            "alt": "گواهی رسمی پذیرش و ارائه مقاله علمی در کنفرانس DSEA 2026",
+            "caption": "گواهی رسمی کنفرانس DSEA 2026 — ثبت‌شده در پایگاه استنادی علوم (ISC: 05260-86330) با شناسه DOR.",
+            "width": 1800,
+            "height": 1273,
+            "orientation": "desktop",
+            "fit": "contain"
+          }
+        ],
+        "description": [
+          "دریافت ایزوله و ایمن وضعیت طبقات و خطاها از تابلوفرمان در چند میلی‌ثانیه",
+          "ارسال لحظه‌ای داده‌ها به سرور و نمایش وضعیت زنده در اپلیکیشن موبایل و دسکتاپ",
+          "تشخیص خودکار ۳۸ نوع خطا همراه با امکان تهیه فایل پشتیبان رمزنگاری‌شده"
+        ],
+        "techStack": [
+          "C++ / Arduino",
+          "MQTT",
+          "FastAPI",
+          "Flutter"
+        ]
+      },
+      {
+        "id": "taskflow",
+        "featured": false,
+        "title": "TaskFlow",
+        "shortTitle": "TaskFlow",
+        "domainLabel": "اپلیکیشن موبایل متن‌باز",
+        "githubUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app",
+        "liveUrl": null,
+        "releaseUrl": "https://github.com/mahdimohebiiizm-stack/taskflow-app/releases/latest",
+        "repoCtaType": "source",
+        "secondaryActionType": "release",
+        "secondarySlideIndex": null,
+        "statusTone": "gold",
+        "summary": "یک اپلیکیشن موبایل کاملاً آفلاین برای برنامه‌ریزی روزانه، مدیریت زمان تمرکز و ثبت مخارج شخصی. تمام اطلاعات کاربر به‌صورت رمزنگاری‌شده روی خود گوشی ذخیره می‌شود و برای استفاده روزمره هیچ نیازی به اینترنت یا ثبت‌نام نیست.",
+        "gallery": [
+          {
+            "src": "/images/projects/taskflow/01-dashboard-timeline.png",
+            "alt": "صفحه داشبورد روزانه اپلیکیشن TaskFlow با تقویم شمسی و شروع سریع تمرکز",
+            "caption": "داشبورد برنامه‌ریزی روزانه — مرور کارهای امروز به ترتیب ساعت، پیوستگی عادت‌ها و شروع سریع جلسه تمرکز.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/02-task-board.png",
+            "alt": "تخته مدیریت کارها در TaskFlow با فیلتر وضعیت، اولویت و چک‌لیست زیرکارها",
+            "caption": "مدیریت کارها و چک‌لیست‌ها — دسته‌بندی بر اساس وضعیت انجام، سطح اولویت، تاریخ شمسی و درصد پیشرفت زیرکارها.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/03-pomodoro-focus.png",
+            "alt": "تایمر تمرکز عمیق پومودورو در اپلیکیشن TaskFlow",
+            "caption": "تایمر تمرکز (پومودورو) — ثبت زمان تمرکز عمیق روی هر کار همراه با نمودار پیشرفت روزانه.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/04-financial-analytics.png",
+            "alt": "بخش مدیریت مخارج شخصی و بودجه ماهانه در اپلیکیشن TaskFlow",
+            "caption": "تراز مالی و مخارج شخصی — مشاهده بودجه باقی‌مانده ماه، نمودار هزینه هفتگی و فهرست تراکنش‌های روزانه.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          },
+          {
+            "src": "/images/projects/taskflow/05-settings-vault.png",
+            "alt": "تنظیمات سامانه، پشتیبان‌گیری و وضعیت پایگاه‌داده آفلاین در TaskFlow",
+            "caption": "تنظیمات و پشتیبان‌گیری محلی — حالت استراحت، تهیه خروجی پشتیبان از داده‌ها و ذخیره کاملاً آفلاین روی گوشی.",
+            "width": 907,
+            "height": 1963,
+            "orientation": "mobile",
+            "fit": "contain"
+          }
+        ],
+        "description": [
+          "زمان‌بندی روزانه، مدیریت کارها و تایمر تمرکز (پومودورو) با تقویم شمسی",
+          "ثبت هزینه‌ها و گزارش‌گیری ساده از روند پیشرفت و عادت‌ها",
+          "ذخیره امن داده‌ها با رمزنگاری داخلی گوشی و انتشار رایگان سورس‌کد با مجوز MIT"
+        ],
+        "techStack": [
+          "Flutter",
+          "Dart",
+          "BLoC",
+          "SQLCipher"
         ]
       }
     ]
   },
   "contact": {
     "header": {
-      "title": "ارتباط و همکاری",
+      "title": "تماس و همکاری",
       "accentWord": "همکاری",
-      "subtitle": "برای تبادل نظر فنی، مشاوره معماری یا آغاز پروژه‌های سازمانی، پیام بگذارید."
+      "subtitle": "برای همکاری ریموت، مشاوره معماری یا صحبت درباره یک پروژه جدید می‌توانید از طریق این فرم پیام بفرستید. پیام‌ها مستقیم بررسی می‌شوند و معمولاً ظرف ۲۴ ساعت پاسخ می‌دهم."
     },
     "form": {
-      "nameLabel": "نام و نام خانوادگی",
-      "namePlaceholder": "مثلاً: مهدی محبی نیا",
-      "emailLabel": "آدرس ایمیل",
-      "emailPlaceholder": "name@company.com",
-      "messageLabel": "متن پیام",
-      "messagePlaceholder": "توضیحات در خصوص نیازمندی‌ها، ابعاد پروژه یا محوریت جلسه...",
+      "nameLabel": "نام",
+      "namePlaceholder": "نام شما",
+      "emailLabel": "ایمیل",
+      "emailPlaceholder": "name@example.com",
+      "messageLabel": "پیام شما",
+      "messagePlaceholder": "کمی درباره پروژه یا موضوع مورد نظرتان بنویسید...",
       "submitBtn": "ارسال پیام",
-      "submittingBtn": "در حال ارسال پیام..."
+      "submittingBtn": "در حال ارسال..."
     },
     "validation": {
-      "nameMin": "نام باید حداقل شامل ۲ کاراکتر باشد.",
-      "nameMax": "نام نمی‌تواند بیشتر از ۱۰۰ کاراکتر باشد.",
-      "emailValid": "لطفاً یک آدرس ایمیل معتبر وارد کنید.",
-      "messageMin": "پیام باید حداقل شامل ۱۰ کاراکتر باشد.",
-      "messageMax": "پیام نمی‌تواند بیشتر از ۵۰۰ کاراکتر باشد."
+      "nameMin": "لطفاً نام خود را وارد کنید (حداقل ۲ حرف).",
+      "nameMax": "نام نمی‌تواند بیشتر از ۱۰۰ حرف باشد.",
+      "emailValid": "لطفاً یک ایمیل معتبر وارد کنید.",
+      "messageMin": "لطفاً متن پیام را بنویسید (حداقل ۱۰ حرف).",
+      "messageMax": "متن پیام نمی‌تواند بیشتر از ۵۰۰ حرف باشد."
     },
     "messages": {
-      "success": "پیام شما با موفقیت ارسال شد و در اسرع وقت پاسخ داده خواهد شد.",
-      "error": "خطایی در پردازش و ارسال ایمیل رخ داد. لطفاً بعداً تلاش فرمایید.",
-      "rateLimited": "تعداد درخواست‌های ارسال پیام بیش از حد مجاز بوده است. لطفاً چند دقیقه دیگر مجدداً تلاش کنید.",
-      "serviceUnavailable": "سرویس ارسال ایمیل به‌طور موقت در دسترس نیست. لطفاً بعداً تلاش فرمایید.",
-      "validationFailed": "لطفاً فیلدهای مشخص‌شده را بررسی کرده و دوباره ارسال کنید."
+      "success": "پیام شما ثبت شد. در اولین فرصت پاسخ می‌دهم.",
+      "error": "ارسال پیام با خطا مواجه شد. لطفاً کمی بعد دوباره تلاش کنید.",
+      "rateLimited": "تعداد پیام‌های ارسالی زیاد بوده است. لطفاً چند دقیقه دیگر دوباره تلاش کنید.",
+      "serviceUnavailable": "سرویس ارسال پیام موقتاً در دسترس نیست. لطفاً کمی بعد تلاش کنید.",
+      "validationFailed": "لطفاً موارد مشخص‌شده در فرم را بررسی کنید."
     }
   },
   "footer": {
-    "kicker": "LET'S BUILD TOGETHER",
-    "title": "توسعه راهکارهای نرم‌افزاری در کلاس جهانی",
-    "accentWord": "جهانی",
-    "description": "تبدیل چالش‌های پیچیده‌ی کسب‌وکار به زیرساخت‌های امن، مقیاس‌پذیر و بی‌نقص. ما صرفاً کد نمی‌نویسیم؛ معماری‌های پایداری خلق می‌کنیم که آینده‌ی محصول شما را تضمین می‌کنند.",
-    "ctaBtn": "آغاز مذاکره فنی",
-    "copyright": "© 2026 Mahdi Mohebi Nia",
-    "tagline": "Engineered with Next.js & Clean Architecture"
+    "kicker": "همکاری و مشاوره",
+    "title": "درباره پروژه بعدی صحبت کنیم",
+    "accentWord": "پروژه بعدی",
+    "description": "اگر به دنبال همکاری ریموت، مشاوره معماری یا طراحی و پیاده‌سازی یک سامانه جدید هستید، خوشحال می‌شوم پیام شما را بخوانم.",
+    "ctaBtn": "ارسال پیام",
+    "copyright": "© ۲۰۲۶ مهدی محبی‌نیا",
+    "tagline": "Next.js · TypeScript · Tailwind CSS"
   }
 }

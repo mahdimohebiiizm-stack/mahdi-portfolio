@@ -140,7 +140,7 @@ export default function Mindset({ dict }: MindsetProps) {
                   </div>
 
                   <h3 className="text-xl font-bold text-white tracking-tight group-hover:text-gold transition-colors">
-                    <bdi dir="ltr">{pillar.title}</bdi>
+                    {pillar.title}
                   </h3>
 
                   <p className="text-sm text-slate-300 leading-relaxed">

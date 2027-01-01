@@ -105,7 +105,7 @@ export default function Skills({ dict }: SkillsProps) {
           />
         </FadeInUp>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-16 min-w-0 max-w-full">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-16 min-w-0 max-w-full">
           {dict.domains.map((domain, index) => (
             <FadeInUp
               key={domain.id}
@@ -118,7 +118,7 @@ export default function Skills({ dict }: SkillsProps) {
                     {DOMAIN_ICONS[domain.id]}
                   </div>
                   <h3 className="text-xl font-bold text-white tracking-tight">
-                    <bdi dir="ltr">{domain.title}</bdi>
+                    {domain.title}
                   </h3>
                   <p className="text-sm text-slate-300 leading-relaxed">
                     <HighlightedText text={domain.description} />
