@@ -158,19 +158,19 @@ export default function Hero({ dict }: HeroProps) {
                 </p>
                 <p className="ps-8">
                   <span className="text-emerald-400">&quot;Next.js&quot;</span>,{" "}
-                  <span className="text-emerald-400">&quot;TypeScript&quot;</span>,{" "}
                   <span className="text-emerald-400">&quot;NestJS&quot;</span>,{" "}
-                  <span className="text-emerald-400">&quot;Go&quot;</span>,
+                  <span className="text-emerald-400">&quot;Go&quot;</span>,{" "}
+                  <span className="text-emerald-400">&quot;FastAPI&quot;</span>,
                 </p>
                 <p className="ps-8">
-                  <span className="text-emerald-400">&quot;Python / FastAPI&quot;</span>,{" "}
                   <span className="text-emerald-400">&quot;Flutter&quot;</span>,{" "}
-                  <span className="text-emerald-400">&quot;PostgreSQL 16&quot;</span>,
+                  <span className="text-emerald-400">&quot;PostgreSQL&quot;</span>,{" "}
+                  <span className="text-emerald-400">&quot;Redis&quot;</span>,{" "}
+                  <span className="text-emerald-400">&quot;Docker&quot;</span>,
                 </p>
                 <p className="ps-8">
-                  <span className="text-emerald-400">&quot;Redis&quot;</span>,{" "}
-                  <span className="text-emerald-400">&quot;Docker&quot;</span>,{" "}
-                  <span className="text-emerald-400">&quot;Edge &amp; IoT&quot;</span>
+                  <span className="text-emerald-400">&quot;AI Agents &amp; RAG&quot;</span>,{" "}
+                  <span className="text-emerald-400">&quot;Telegram &amp; Bale Bots&quot;</span>
                 </p>
                 <p className="ps-4">],</p>
                 <p className="ps-4">

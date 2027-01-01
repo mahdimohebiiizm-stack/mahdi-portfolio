@@ -53,7 +53,7 @@
       {
         "id": "backend-architecture",
         "title": "Backend & Databases",
-        "description": "Designing web services, multi-tenant platforms, and reliable relational data models.",
+        "description": "Designing web services, multi-tenant platforms, governed AI agents, and reliable relational data models.",
         "skills": [
           "TypeScript",
           "NestJS",
@@ -63,13 +63,14 @@
           "PostgreSQL",
           "Redis",
           "SQLite",
-          "gRPC"
+          "gRPC",
+          "AI Agents & RAG"
         ]
       },
       {
         "id": "frontend-uiux",
         "title": "Web & Mobile Applications",
-        "description": "Building multilingual web interfaces, dashboards, and offline-first mobile apps.",
+        "description": "Building multilingual web interfaces, messaging bots, dashboards, and offline-first mobile apps.",
         "skills": [
           "Next.js",
           "React",
@@ -78,7 +79,8 @@
           "Flutter",
           "Dart",
           "BLoC",
-          "SQLCipher"
+          "SQLCipher",
+          "Telegram & Bale Bots"
         ]
       },
       {
@@ -129,7 +131,7 @@
         "secondaryActionType": "gallery",
         "secondarySlideIndex": 0,
         "statusTone": "gold",
-        "summary": "A web platform for clinics and service businesses to manage appointments, finances, and client communication in one place. Multiple organizations run on the same system simultaneously while keeping each organization's data and accounts strictly isolated.",
+        "summary": "A web platform for clinics and service businesses that brings appointment scheduling, finances, an internal AI agent, and client messaging together in one place. Multiple organizations run on the same system simultaneously while keeping each organization's data and accounts strictly isolated.",
         "gallery": [
           {
             "src": "/images/projects/meridian/01-public-booking-portal.png",
@@ -197,14 +199,14 @@
         ],
         "description": [
           "Conflict-free appointment scheduling paired with a transparent, auditable financial ledger",
-          "Built-in AI assistant to help support teams while keeping usage costs strictly controlled",
-          "Trilingual interface (Persian, English, Arabic), enterprise sign-in, and encrypted backups"
+          "Built-in AI agent (RAG) for support answers and risk analysis with strict cost controls",
+          "Connected to messaging bots (Telegram and client channels), trilingual UI, enterprise sign-in, and encrypted backups"
         ],
         "techStack": [
           "NestJS",
           "Next.js",
           "PostgreSQL",
-          "Redis"
+          "AI Agents / RAG"
         ]
       },
       {
@@ -220,7 +222,7 @@
         "secondaryActionType": "live",
         "secondarySlideIndex": null,
         "statusTone": "emerald",
-        "summary": "A connected suite of web and mobile applications for elevator parts suppliers and maintenance teams. Customers place orders via the website or messaging bots, while field technicians log inspections on mobile even in basements without signal.",
+        "summary": "A connected suite of web software, Telegram and Bale bots, and a mobile app for elevator parts suppliers and maintenance teams. Customers order from the website or messaging bots, while technicians log service visits on mobile even without signal.",
         "gallery": [
           {
             "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
@@ -278,15 +280,15 @@
           }
         ],
         "description": [
-          "Online parts storefront paired with an admin panel for orders, inventory, and service contracts",
+          "Online parts storefront paired with dedicated Telegram and Bale bots for automated ordering and tracking",
           "Offline-capable mobile app for field technicians with automatic sync once back online",
-          "Strict separation between public commerce and core operations for reliability and safety"
+          "Inventory and service-contract management panel with strict separation between public commerce and core operations"
         ],
         "techStack": [
           "FastAPI",
           "Next.js",
           "Flutter",
-          "PostgreSQL"
+          "Telegram & Bale Bots"
         ]
       },
       {
@@ -510,11 +512,37 @@
       }
     ]
   },
+  "researchEducation": {
+    "header": {
+      "title": "Research & Education",
+      "accentWord": "Education",
+      "subtitle": "Peer-reviewed conference publication in industrial IoT alongside computer engineering education."
+    },
+    "research": {
+      "eyebrow": "Peer-Reviewed Paper · DSEA 2026 Conference",
+      "title": "Real-Time Elevator Monitoring and Fault Diagnostics Architecture with Hardware-in-the-Loop (HIL) Verification",
+      "iscId": "ISC: 05260-86330",
+      "dorId": "DOR: 20.1001.2.0526086330.1405.3.1.17.7",
+      "certBtn": "View Paper Certificate",
+      "docsBtn": "GitHub Documentation",
+      "docsUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry"
+    },
+    "education": {
+      "eyebrow": "University Education",
+      "title": "B.Sc. in Computer Engineering",
+      "note": "Focused on software architecture, distributed systems, computer networks, and IoT."
+    }
+  },
   "contact": {
     "header": {
       "title": "Contact & Collaboration",
       "accentWord": "Collaboration",
       "subtitle": "For remote roles, architectural consulting, or discussing a new project, send a message below. Messages come directly to me and I typically reply within 24 hours."
+    },
+    "quickAccess": {
+      "remoteLabel": "Remote & Project-Based (Remote-Ready)",
+      "githubLabel": "GitHub",
+      "resumeLabel": "Download Resume PDF (ATS)"
     },
     "form": {
       "nameLabel": "Name",

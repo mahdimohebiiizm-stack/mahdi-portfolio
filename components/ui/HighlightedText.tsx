@@ -30,7 +30,7 @@ export default function HighlightedText({
       <bdi
         key={match.index}
         dir="ltr"
-        className="inline-block text-gold/90 font-medium tracking-wide"
+        className="inline-block font-medium text-slate-200"
       >
         {match[0]}
       </bdi>

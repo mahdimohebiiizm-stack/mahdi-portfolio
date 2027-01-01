@@ -21,6 +21,7 @@ export interface ProjectGalleryLightboxProps {
   prevLabel: string;
   nextLabel: string;
   isFeatured?: boolean;
+  isBrightCover?: boolean;
 }
 
 export default function ProjectGalleryLightbox({
@@ -32,6 +33,7 @@ export default function ProjectGalleryLightbox({
   prevLabel,
   nextLabel,
   isFeatured = false,
+  isBrightCover = false,
 }: ProjectGalleryLightboxProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const titleId = useId();
@@ -209,7 +211,11 @@ export default function ProjectGalleryLightbox({
                 : "(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 560px"
             }
             priority={isFeatured}
-            className={`block h-full w-full transition-transform duration-500 group-hover/preview:scale-[1.03] ${
+            className={`block h-full w-full duration-500 group-hover/preview:scale-[1.03] ${
+              isBrightCover
+                ? "brightness-[0.95] group-hover/preview:brightness-100 transition-[filter,transform]"
+                : "transition-transform"
+            } ${
               isCoverMobile
                 ? "object-contain p-2 bg-navy-dark"
                 : isCoverContain
@@ -217,16 +223,19 @@ export default function ProjectGalleryLightbox({
                 : "object-cover object-top"
             }`}
           />
+          {isBrightCover && (
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-inset ring-black/15"
+            />
+          )}
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-dark/85 via-navy-dark/15 to-transparent opacity-85 transition-opacity duration-300 group-hover/preview:opacity-95"
           />
 
-          {/* Slide Count Badge */}
-          <span
-            dir="ltr"
-            className="pointer-events-none absolute top-2.5 start-2.5 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-navy-dark/90 px-2.5 py-1 text-[11px] font-mono font-semibold text-slate-200 backdrop-blur-md"
-          >
+          {/* Slide Count Badge (Top-Start: Top-Right in RTL, Top-Left in LTR) */}
+          <span className="pointer-events-none absolute top-3 start-3 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-navy-dark/90 px-2.5 py-1 text-[11px] font-mono font-semibold text-slate-200 backdrop-blur-md">
             <svg
               className="h-3.5 w-3.5 text-gold shrink-0"
               fill="none"
@@ -242,7 +251,7 @@ export default function ProjectGalleryLightbox({
                 d="M7 3h12a2 2 0 012 2v12"
               />
             </svg>
-            <span>1 / {totalSlides}</span>
+            <bdi dir="ltr">1 / {totalSlides}</bdi>
           </span>
 
           {/* Localized Inspect CTA Pill */}

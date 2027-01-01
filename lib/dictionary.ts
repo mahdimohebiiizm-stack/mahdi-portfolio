@@ -70,5 +70,6 @@ export type ProjectsDict = Omit<Dictionary["projects"], "items"> & {
   items: ProjectItem[];
 };
 
+export type ResearchEducationDict = Dictionary["researchEducation"];
 export type ContactDict = Dictionary["contact"];
 export type FooterDict = Dictionary["footer"];

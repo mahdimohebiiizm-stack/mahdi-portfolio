@@ -53,7 +53,7 @@
       {
         "id": "backend-architecture",
         "title": "后端与数据库",
-        "description": "设计 Web 服务、多用户业务系统与高可靠数据库结构。",
+        "description": "设计 Web 服务、多用户业务系统、智能体（AI Agent）与高可靠数据库结构。",
         "skills": [
           "TypeScript",
           "NestJS",
@@ -63,13 +63,14 @@
           "PostgreSQL",
           "Redis",
           "SQLite",
-          "gRPC"
+          "gRPC",
+          "AI Agents & RAG"
         ]
       },
       {
         "id": "frontend-uiux",
         "title": "Web 与移动应用",
-        "description": "构建多语言网站与管理后台，以及离线优先的移动应用程序。",
+        "description": "构建多语言网站与管理后台、即时通讯机器人以及离线优先的移动应用程序。",
         "skills": [
           "Next.js",
           "React",
@@ -78,7 +79,8 @@
           "Flutter",
           "Dart",
           "BLoC",
-          "SQLCipher"
+          "SQLCipher",
+          "Telegram & Bale Bots"
         ]
       },
       {
@@ -129,7 +131,7 @@
         "secondaryActionType": "gallery",
         "secondarySlideIndex": 0,
         "statusTone": "gold",
-        "summary": "面向诊所与服务型企业的在线管理平台，将预约排期、财务账目与客户沟通整合在同一系统中。多家机构可同时在同一平台上运行，且每家机构的数据与账户彼此严格隔离。",
+        "summary": "面向诊所与服务型企业的在线平台，将预约排期、财务账目、AI 智能体与客户沟通整合在一处。多家机构可同时在同一平台上运行，且每家机构的数据与账户彼此严格隔离。",
         "gallery": [
           {
             "src": "/images/projects/meridian/01-public-booking-portal.png",
@@ -197,14 +199,14 @@
         ],
         "description": [
           "无冲突的预约排班机制，配合清晰可追溯的财务流水账本",
-          "内置智能客服助手协助团队处理日常咨询，并精确控制月度调用成本",
-          "支持波斯语、英语、阿拉伯语三语界面、企业单点登录与加密备份"
+          "内置 AI 智能体（RAG）用于客服答疑与风险分析，并严格控制调用成本",
+          "接入 Telegram 等即时通讯机器人通道，提供三语界面、企业登录与加密备份"
         ],
         "techStack": [
           "NestJS",
           "Next.js",
           "PostgreSQL",
-          "Redis"
+          "AI Agents / RAG"
         ]
       },
       {
@@ -220,7 +222,7 @@
         "secondaryActionType": "live",
         "secondarySlideIndex": null,
         "statusTone": "emerald",
-        "summary": "面向电梯配件销售与维保公司的 Web 及移动端软件套件。客户可通过网站或聊天机器人下单，现场维保技术人员即使在无信号的地下机房也能用手机记录巡检报告。",
+        "summary": "面向电梯配件销售与维保公司的 Web 系统、Telegram 与 Bale 机器人及移动应用套件。客户可通过网站或聊天机器人下单，现场技术人员即使在无信号的机房也能用手机记录维保报告。",
         "gallery": [
           {
             "src": "/images/projects/elevator-ecosystem/02-web-storefront.png",
@@ -278,15 +280,15 @@
           }
         ],
         "description": [
-          "在线配件商城与后台管理面板，统一处理订单、库存与维保合同",
+          "在线配件商城与专属 Telegram 和 Bale 机器人，自动处理下单与进度查询",
           "支持离线使用的现场技术人员手机应用，恢复联网后自动同步记录",
-          "将对外商城与核心管理数据库隔离部署，提升运行稳定性与安全性"
+          "库存与维保合同管理面板，将对外商城与核心管理数据库完全隔离"
         ],
         "techStack": [
           "FastAPI",
           "Next.js",
           "Flutter",
-          "PostgreSQL"
+          "Telegram & Bale Bots"
         ]
       },
       {
@@ -510,11 +512,37 @@
       }
     ]
   },
+  "researchEducation": {
+    "header": {
+      "title": "学术研究与教育背景",
+      "accentWord": "教育背景",
+      "subtitle": "已录用的工业物联网会议论文以及计算机工程专业教育背景。"
+    },
+    "research": {
+      "eyebrow": "已录用学术论文 · DSEA 2026 会议",
+      "title": "基于硬件在环（HIL）方法的电梯实时状态监控与故障诊断架构",
+      "iscId": "ISC: 05260-86330",
+      "dorId": "DOR: 20.1001.2.0526086330.1405.3.1.17.7",
+      "certBtn": "查看论文证书",
+      "docsBtn": "GitHub 项目文档",
+      "docsUrl": "https://github.com/mahdimohebiiizm-stack/elevator-iot-telemetry"
+    },
+    "education": {
+      "eyebrow": "高等教育",
+      "title": "计算机工程学士",
+      "note": "专注于软件架构、分布式系统、计算机网络与物联网工程。"
+    }
+  },
   "contact": {
     "header": {
       "title": "联系与合作",
       "accentWord": "合作",
       "subtitle": "无论是远程协作、架构咨询，还是探讨新的软件项目，都欢迎通过此表单直接留言。通常在 24 小时内回复。"
+    },
+    "quickAccess": {
+      "remoteLabel": "远程协作与项目开发 (Remote-Ready)",
+      "githubLabel": "GitHub",
+      "resumeLabel": "下载简历 PDF (ATS)"
     },
     "form": {
       "nameLabel": "姓名",

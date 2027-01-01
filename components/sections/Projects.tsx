@@ -229,6 +229,10 @@ export default function Projects({ dict }: ProjectsProps) {
                               prevLabel={dict.prevSlide}
                               nextLabel={dict.nextSlide}
                               isFeatured
+                              isBrightCover={
+                                project.id === "meridian" ||
+                                project.id === "iot-telemetry"
+                              }
                             />
                           )}
                         </div>
@@ -340,6 +344,10 @@ export default function Projects({ dict }: ProjectsProps) {
                             closeLabel={dict.closePreview}
                             prevLabel={dict.prevSlide}
                             nextLabel={dict.nextSlide}
+                            isBrightCover={
+                              project.id === "meridian" ||
+                              project.id === "iot-telemetry"
+                            }
                           />
                         )}
                       </div>

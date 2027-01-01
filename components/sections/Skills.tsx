@@ -126,26 +126,15 @@ export default function Skills({ dict }: SkillsProps) {
                 </div>
 
                 <div className="flex flex-wrap gap-2 pt-4 border-t border-gold/10">
-                  {domain.skills.map((skill) => {
-                    const isProminent =
-                      skill === "Clean Architecture" ||
-                      skill === "Zero-Trust / RBAC" ||
-                      skill === "PWA";
-
-                    return (
-                      <span
-                        key={skill}
-                        dir="ltr"
-                        className={`inline-flex items-center px-3 py-1 rounded-full text-xs font-medium transition-all ${
-                          isProminent
-                            ? "bg-gold/15 border border-gold/40 text-gold font-bold shadow-sm shadow-gold/20"
-                            : "bg-navy border border-navy-light text-slate-300 hover:border-gold/30 hover:text-white"
-                        }`}
-                      >
-                        {skill}
-                      </span>
-                    );
-                  })}
+                  {domain.skills.map((skill) => (
+                    <span
+                      key={skill}
+                      dir="ltr"
+                      className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium transition-all bg-navy border border-navy-light text-slate-300 hover:border-gold/30 hover:text-white"
+                    >
+                      {skill}
+                    </span>
+                  ))}
                 </div>
               </GlassCard>
             </FadeInUp>
